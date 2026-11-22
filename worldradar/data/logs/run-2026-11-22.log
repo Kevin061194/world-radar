@@ -1,0 +1,127 @@
+2026-11-21 23:59:22,425 INFO === WORLD RADAR 2026-11-22 開始 ===
+2026-11-21 23:59:24,479 WARNING fetch 失敗 (1/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-11-21 23:59:25,504 WARNING fetch 失敗 (2/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-11-21 23:59:27,540 WARNING fetch 失敗 (3/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-11-21 23:59:27,540 ERROR 來源失敗 NHK WORLD: HTTP Error 404: Not Found
+2026-11-21 23:59:41,866 INFO 蒐集完成：563 篇，來源成功 13/14
+2026-11-21 23:59:41,994 INFO 事件 329 件，選出 10 則
+2026-11-21 23:59:43,072 WARNING fetch 失敗 (1/1) https://www.france24.com/en/man-convicted-of-starting-palisades-fire: HTTP Error 403: Forbidden
+2026-11-21 23:59:43,098 WARNING fetch 失敗 (1/1) https://www.france24.com/en/russia-launches-ballistic-missile-attack-on-zelensky-s-hometow: HTTP Error 403: Forbidden
+2026-11-21 23:59:43,125 WARNING fetch 失敗 (1/1) https://www.france24.com/en/fbi-criminal-database-hacked: HTTP Error 403: Forbidden
+2026-11-21 23:59:43,590 WARNING fetch 失敗 (1/1) https://www.france24.com/en/americas/20261121-mexico-captures-drug-cartel-boss-el-chapo-is: HTTP Error 403: Forbidden
+2026-11-21 23:59:43,677 WARNING fetch 失敗 (1/1) https://www.france24.com/en/endurance-athlete-swims-in-hormuz-strait: HTTP Error 403: Forbidden
+2026-11-21 23:59:43,678 INFO 取得全文：7/10 則
+2026-11-21 23:59:43,771 ERROR AI 分析失敗 (1) Trump orders federal contractors to notify White House befor: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-21 23:59:50,845 ERROR AI 分析失敗 (2) Trump orders federal contractors to notify White House befor: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:00:04,936 ERROR AI 分析失敗 (1) Federal jury convicts man of starting the deadly 2025 Palisa: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:00:12,020 ERROR AI 分析失敗 (2) Federal jury convicts man of starting the deadly 2025 Palisa: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:00:26,099 ERROR AI 分析失敗 (1) Ballistic missile attack on Zelenskyy's hometown in central : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:00:33,176 ERROR AI 分析失敗 (2) Ballistic missile attack on Zelenskyy's hometown in central : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:00:47,262 ERROR AI 分析失敗 (1) FBI's criminal information database hacked, CNN reports: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:00:54,335 ERROR AI 分析失敗 (2) FBI's criminal information database hacked, CNN reports: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:01:08,408 ERROR AI 分析失敗 (1) Bahrain says Iranian attack hits industrial facility as air : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:01:15,487 ERROR AI 分析失敗 (2) Bahrain says Iranian attack hits industrial facility as air : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:01:29,565 ERROR AI 分析失敗 (1) US denies Iranian account that missile damaged F-16 over Gul: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:01:36,638 ERROR AI 分析失敗 (2) US denies Iranian account that missile damaged F-16 over Gul: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:01:50,712 ERROR AI 分析失敗 (1) Alleged Mexican drug cartel boss ‘El Chapo Isidro’ arrested : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:01:57,791 ERROR AI 分析失敗 (2) Alleged Mexican drug cartel boss ‘El Chapo Isidro’ arrested : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:02:11,864 ERROR AI 分析失敗 (1) Israeli strike on vehicle in Gaza kills three, Gaza Health M: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:02:18,933 ERROR AI 分析失敗 (2) Israeli strike on vehicle in Gaza kills three, Gaza Health M: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:02:33,005 ERROR AI 分析失敗 (1) Mexico captures drug cartel boss ‘El Chapo Isidro’ after dea: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:02:40,057 ERROR AI 分析失敗 (2) Mexico captures drug cartel boss ‘El Chapo Isidro’ after dea: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:02:54,133 ERROR AI 分析失敗 (1) Endurance athlete swims in Strait of Hormuz to highlight Ira: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:03:01,188 ERROR AI 分析失敗 (2) Endurance athlete swims in Strait of Hormuz to highlight Ira: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:03:15,262 ERROR AI 摘要失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:03:22,331 ERROR AI 摘要失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:03:29,403 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:03:36,470 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:03:50,560 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:03:57,638 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:04:11,711 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:04:18,787 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-22 00:04:35,090 INFO Telegram 已傳送 2 則
+2026-11-22 00:04:35,092 INFO === 完成，狀態：ok ===
