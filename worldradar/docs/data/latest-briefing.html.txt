@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/11/22
+日期：2026/11/23
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Trump orders federal contractors to notify White House before giving Congress information</b>
-國家：美國｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump orders federal contractors to notify White House before giving Congress information
-<a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNcGJaYVIzb00tWkFac2pEaFdTRnVFYWFTRHVZeWtRU1ZuMUZCSXVnOTAyUU9WSHVmWHEtaTdSQlF0eUpoTHBVeXhUYTVseTY0SXZmX2pTVWNDR19fVlhBYlVxZzdHSURLekxjd3daXzZ2V0R5V0xiUXNCQ0ZoRWZHVDNpS0ZHSF9VTEVPVFAzWjI4Q2lzLW5TSElRa3FGTDlGR2xCU3VOTzB4MGtiaFRQOE9kbkxFbEJVYWw5c0dvRjlseG94?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEtlOEc3bjUwczg4dUlSVE5PNUpkelhpM2VtR2tCdGo1RHYzR0RzcHNaNElvb2dCUWVCb0pNVDF4Q3JEZ0toaXR2emhDai1nV29jcTZqUlNkaXdXVV9JalVVOW1OOFYzaENITTZZS0M3eTlfTzFTZ25YWFpKaTZReUlLcEVXVG93eWM3X1JPdF9kX2JiWnQtNE9venhxOHNOWUptcUE5S0d5Qm9IOUk5VU1MeXl2dw?oc=5">Reuters</a>｜<a href="https://www.theguardian.com/us-news/2026/nov/21/trump-contractors-congress-executive-order">The Guardian</a>
+<b>1. Explosion on Russian ship at Libya port caused by suspected drone attack, officials say</b>
+國家：俄羅斯｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Explosion on Russian ship at Libya port caused by suspected drone attack, officials say
+<a href="https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.france24.com/en/video/20261122-russian-ship-attacked-near-benghazi-in-suspected-drone-attack-ukraine">France 24</a>｜<a href="https://www.theguardian.com/world/2026/nov/22/blast-russian-ship-suspected-drone-attack-benghazi-libya">The Guardian</a>
 
-<b>2. Federal jury convicts man of starting the deadly 2025 Palisades Fire in Los Angeles</b>
+<b>2. Israel&#x27;s Eisenkot condemns arson attacks by Jewish settlers in West Bank</b>
+國家：以色列／加薩｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Israel&#x27;s Eisenkot condemns arson attacks by Jewish settlers in West Bank
+<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPV0NtOW83bnNaeXNoY0g0REh2Ym8yMU52U0FCaGVTRy1oeTRrM1dPclNpZTF4QWVtVE95eG9TUXJkT3JBZldRWDNjejBRcFpiWTVPV1ZqeEVZdS1qMVZ6QzVvNUtSRXY0RUxLX05pdlB3V0tvLXA1Nk0wQXhxT1dQYVNyMm1YYTZtX0pRZFI4VWNDTHctYVk2NnJMdDlWSmhxbWlzbVg5OWFacVhQUzdHSU5lNDdJTlBRZVhlVXZaUQ?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/middle-east/20261122-israel-s-eisenkot-slams-jewish-terrorism-after-attacks-by-settlers-in-west-bank">France 24</a>｜<a href="https://www.dw.com/en/israel-s-eisenkot-condemns-jewish-terrorism-in-west-bank/a-80013861?maca=en-rss-en-all-1573-rdf">DW</a>
+
+<b>3. US intelligence chief says Trump’s description of Putin as a ‘friend’ is ‘entirely appropriate’</b>
+國家：俄羅斯｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）US intelligence chief says Trump’s description of Putin as a ‘friend’ is ‘entirely appropriate’
+<a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQZWpJV2NIRGR6cWxPVGdqQWszakhRTTlqNTEzSHk3djgxdFI4ZE85UGZEWTJxUjVkWWFFNENlOWI2amsxaEJ1NWpYQW05UTZEYXVIQTg3M0pIZUZfWnJZT0I1YktQOFgycjNuVUdSUzRQR3diNTVJSlJuZGhHOWNpTEY5VjhXeHQ4MWVEY2ZqZU53OElO?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPNlR0aUswLUVNUWNuMk05NmJBSElCMzV6RWxDV2V4TmFicUFZWUFJR2pzQnd2VmNvQzhQTWtHTXZsMkkzcGMweEUyRE1FUlU1aXk5QkZCTk0tRE5fX1k2aU9jMmtOTndlTlVkaU5rT011UGgyMU1XX0JBQ3ZCb05qcEZYV3U2c003c3F3ZkRZamtvb3lDak8zR2o0dnJueWl6UkJ5RzBhTV9yUkpoaFVDVg?oc=5">Reuters</a>｜<a href="https://www.theguardian.com/us-news/2026/nov/22/intelligence-chief-jay-clayton-trump-putin-my-friend">The Guardian</a>
+
+<b>4. Democrats clinch a historic House majority of at least 258 seats, the largest since 1992</b>
+國家：全球｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Democrats clinch a historic House majority of at least 258 seats, the largest since 1992
+<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZzZjY0pNZnpnUmtsZ3RudXpZeDh4TnlWZDFIZHBvUk0tbVlxREhydk5zRTJhX0lYcjFXQTNNTzBtOFM4NlNhTE9DZnl3SUZiM3RpTzRzZTJ4aURMSUJCdDRGb0l2MWh5MFJmTWgwS1k4Ql9vTGh1eWVGbEw3WGVCS1UtTkNGVVoxS0EyZVl3Vmw0UThpTlVUWWN2WlNyaWR6a1FYYlJZaWl1MlAyQ01OSEcyY3hMai0zUWdfUUc3MkQ?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN0ZaSUxXY2RGTWZBcXdNRjV0eWhIZUdfWjFBSmI1OHBGZy1qRWFpNnJxZDJVOC14dVFGZGdSS3NfeFNsQm1IcmJIWGs4M0l5alZQZVhDek80S1lnQ3plUkRrbm9uaE44RWtNMTBDTWRLUmdGLWVVUDRJZ1J5TmR4QU5vWW5qT2NvOHB3dklzcFZ2ZFltMy1SYVdJQnNRZFBiaURJN2t0bjExaE0?oc=5">AP</a>｜<a href="https://www.bbc.co.uk/news/articles/c6vg29g7dlyno?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+
+<b>5. COP31 climate talks set to collapse without political deal</b>
 國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Federal jury convicts man of starting the deadly 2025 Palisades Fire in Los Angeles
-<a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNY3kwWjlJb09rSWVXbmtfSl9mWU5xOVFGQ2wxLTR6NUMyZnZVX1VNdXpTUU9HWldWQlZ2dk5yMzNtMWtjdTlBSWdVWXkyZV9PUlo3RTEwOGtULXZFVDFHend6Nm10Ul85TVFiUkhFdmJCaWRYYm5hQnV0TW1xaGVHWHlrVV8xRTlDa3JxRFFIVGZBQXhaMnc?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/c64gn0gy8rj3o?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.france24.com/en/man-convicted-of-starting-palisades-fire">France 24</a>
+摘要：（未翻譯）COP31 climate talks set to collapse without political deal
+<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQc3loZzVPSEw4YTN0RXZEdEpveVFkV0JoU0dtRTktZXR6LS1XVGRNVElxWHpWVUQ3eEhOMllBam9jYlNIX29HeW9ncUwyWkNhenBPcmRZeTNBNmt6MF96SkU5TS1zWUVBSEFOS0FMV1gwVmJoS3c3bGw4TjgwLUU5NTFOUEtzOWx3dy04NkhLMW9CMmJxM1dLeVRBRWMyVl9SY1A3THFB?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/cop31-climate-talks-end-without-consensus-on-how-to-fund-vulnerable-countries-or-move-the-world-away-from-coal-oil-and-gas-use/a-80003610?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.aljazeera.com/news/2026/11/22/countries-react-after-cop31-climate-talks-end-in-collapse?traffic_source=rss">Al Jazeera</a>
 
-<b>3. Ballistic missile attack on Zelenskyy&#x27;s hometown in central Ukraine kills 2 and wounds scores</b>
-國家：烏克蘭｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Ballistic missile attack on Zelenskyy&#x27;s hometown in central Ukraine kills 2 and wounds scores
-<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPdEdyR1RJcnpvbkdBNFFKbHQ3bWh2SzBfVnBfdklPRGlubDVuZjVOYUVrTUtaVGNQc2ZtM042TmpvWFNUZU1vNlRDeUhWbS0xUU5IWndHdlNZa3JIYm1OQm55YVNvbVpxaUhBNExXbS1NOU91ODdGa2d4elRXOWhIUXZCRHR5T3ZTei1fRWRyOVJvOXJRSXNIM25QT1JIOXFPa2VTcg?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/russia-launches-ballistic-missile-attack-on-zelensky-s-hometown-in-central-ukraine">France 24</a>
+<b>6. Suspected Ukrainian sea drones hit Russian warship at Benghazi naval base, Libyan officials say</b>
+國家：俄羅斯｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Suspected Ukrainian sea drones hit Russian warship at Benghazi naval base, Libyan officials say
+<a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNOEJrLWtkTl9ZY1lGN3JPaUNjSjVabFVGcnlERXpyYVdRNGN4OEtMOTVkczkzVDlhaWQxQ2xQdXdEak5oNkhBOWdrd01QV2hBYXlOZXV4Zl8weXpVNmxuMUlMM21sT2YwQjFqcjZIRlk4UmxQMUxPcTFRVjRQNFpqdzl4NjNodnZicldRLWRlV2R1allIR1BpM2x3?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/africa/20261122-russian-warship-hit-by-suspected-ukrainian-drone-at-libya-s-benghazi-naval-base">France 24</a>｜<a href="https://www.aljazeera.com/news/2026/11/22/suspected-drone-strike-hits-russian-vessel-in-libya?traffic_source=rss">Al Jazeera</a>
 
-<b>4. FBI&#x27;s criminal information database hacked, CNN reports</b>
-國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）FBI&#x27;s criminal information database hacked, CNN reports
-<a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNRE83U2NSQ2FlbllBaUxQUzl5UWdfWktnME85LVk1ZkJFczYwOUJEbXpoV0tzUXltYWhtTl8zT05jeW9yX29sREJwZkxCNWdxZWwxcGlUa2N1YzM4YjRZcVF6dWpNbGhfak5zWjNsdnpQcFAzVGdoSmZGLTN5R21KZlcxV2dUZU15czdSQU5fYXJLV1MzWTVuYkdTRi1weFU?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/fbi-criminal-database-hacked">France 24</a>
+<b>7. OpenAI scientist proposes industry AI limits tied to model intelligence metric</b>
+國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）OpenAI scientist proposes industry AI limits tied to model intelligence metric
+<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPa0ZQb0xtalJ5djRmZmkwQnhmdDBlMEtncDUtUEJsUFBtWmptbkdVQ3c5QjY2TzhKN0NFT2ZzYnZmenQxY1lrUWFFYjJsdS1KazdRUkJINEJRemQ1alh6TGtnNW1nRE92bTF3RW9FMTIyODB3UmpBaW5oSzFDWDFVT3FXdjZDVzQ0TVNVd29nQzZvY3ByWVpBLUlhRVg0bFZiRHUxVjhqclptLUMycDJlYVBsQXQ4a28tRnFnbQ?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/openai-scientist-proposes-industry-ai-limits-tied-model-intelligence-metric-6573461">CNA (Channel NewsAsia)</a>
 
-<b>5. Bahrain says Iranian attack hits industrial facility as air defences intercept attacks</b>
-國家：伊朗｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Bahrain says Iranian attack hits industrial facility as air defences intercept attacks
-<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzltZHhpNzJyRTg4dE5kYUJSOUJ4azFWY2txckEtQUlGQVVfTEtIUUpWN3dHZWlocXlZWGFidVRIMjN3ZDM4d2xQWVZ0UFAxRm81TGFfbFNZRzMxTXJOemdzOHRNeWJOLXhEWF83a3N0a1hiR0FjbUE1eGZVX002eVpMNHJyX2JoVXp5bFdjcDJBYkhOWFE4a1AzN0hSRE1wTDFmNGxvaFR6TkR6bkd4a3FSSUU1anZp?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/video/newsfeed/2026/11/21/bahrain-says-iranian-attack-hits-industrial-facility?traffic_source=rss">Al Jazeera</a>
+<b>8. China, ASEAN countries struggle over South China Sea code of conduct</b>
+國家：中國｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）China, ASEAN countries struggle over South China Sea code of conduct
+<a href="https://www.dw.com/en/china-asean-countries-struggle-over-south-china-sea-code-of-conduct/a-80009799?maca=en-rss-en-all-1573-rdf">原始新聞</a>｜<a href="https://www.channelnewsasia.com/commentary/south-china-sea-code-conduct-asean-singapore-6571406">CNA (Channel NewsAsia)</a>
 
-<b>6. US denies Iranian account that missile damaged F-16 over Gulf</b>
-國家：伊朗｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US denies Iranian account that missile damaged F-16 over Gulf
-<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMEdyaGtabnZRdHhGLWIzeGx0MkhleGZEYlVpTmFySVFYdlUtd3JfamE1YjlXQmwzWW1xTE83UzJRZ2lra1pEWmFsTXZMbDRlUm9CNTllRHdXR0VWRExIaTlQanhkTDFaU2RjU2dCYkI3WDd2WElmSlFfY1pwVkdxVEw0cDBYNGEwTGFLUGFqUTZPMFIxU0Y4Z25pREJEai16RGNfX3JlWXZOZ05hT3liNUJnU2stVlQ5RV9NZmVBUmhlQQ?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/us-denies-iranian-account-missile-damaged-f-16-over-gulf-6572126">CNA (Channel NewsAsia)</a>
+<b>9. Drone strikes hit homes and UN building in Sudan&#x27;s Khartoum</b>
+國家：蘇丹｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Drone strikes hit homes and UN building in Sudan&#x27;s Khartoum
+<a href="https://www.dw.com/en/sudan-drones-hit-un-building-residential-area-in-khartoum/a-80015122?maca=en-rss-en-all-1573-rdf">原始新聞</a>｜<a href="https://www.france24.com/en/africa/20261122-drone-strikes-hit-homes-and-un-building-in-sudan-s-khartoum">France 24</a>
 
-<b>7. Alleged Mexican drug cartel boss ‘El Chapo Isidro’ arrested in special forces raid</b>
-國家：墨西哥｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Alleged Mexican drug cartel boss ‘El Chapo Isidro’ arrested in special forces raid
-<a href="https://www.dw.com/en/mexican-special-forces-arrest-drug-kingpin-chapo-isidro/a-80010745?maca=en-rss-en-all-1573-rdf">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/nov/21/alleged-mexican-drug-cartel-boss-el-chapo-isidro-meza-flores-arrested">The Guardian</a>
-
-<b>8. Israeli strike on vehicle in Gaza kills three, Gaza Health Ministry says</b>
-國家：以色列／加薩｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Israeli strike on vehicle in Gaza kills three, Gaza Health Ministry says
-<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNER6Q2NPRk9TUmtuX1hhQ21MdEdsc05rT0FxZzE4RTczVDJqbjN1My04Zm4tUkd1aUJ4cDdXSTM3ZVl6UVg0S0hLTWs1d1pjLTRDcVgtM1dVeVNvWFZHd1g3NEZCdm5HMlR1U09Cd1JfWUg1cEQ0aUZSU19uSHowSWhEUERvNE5OM1NxTDR1T3VYV21rb25pX1NSOFdFcHlOd3VzYkpMT2VzMlYwRVVSMmFuc2J3SkZ5dUM3Z0M0YXEyZw?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/video/newsfeed/2026/11/21/21-11-sv-israel-targets-gaza-food-truck?traffic_source=rss">Al Jazeera</a>
-
-<b>9. Mexico captures drug cartel boss ‘El Chapo Isidro’ after deadly firefight</b>
-國家：墨西哥｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Mexico captures drug cartel boss ‘El Chapo Isidro’ after deadly firefight
-<a href="https://www.france24.com/en/americas/20261121-mexico-captures-drug-cartel-boss-el-chapo-isidro-after-deadly-firefight">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/11/21/who-is-el-chapo-isidro-the-alleged-cartel-boss-arrested-in-mexico?traffic_source=rss">Al Jazeera</a>
-
-<b>10. Endurance athlete swims in Strait of Hormuz to highlight Iran war’s impact on wildlife</b>
-國家：伊朗｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Endurance athlete swims in Strait of Hormuz to highlight Iran war’s impact on wildlife
-<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ0JtX0ptcWJJLXVuYkhxaG1uNTFXV0hEdzRSUDZIckpCQWVfVWZtMWU5b3AzYjhUcTdvdjNrQmNXMnVFSTdZWE9wTnhWQ2NBSnpBT0thUEdMQ1hKcGY0aURSMXFiM1UtUktHVEIzbzFCM2JYRGRvb01yOGhFSkNVSlJabk9fUUx1ekk0QWFNQzBOVDRvamdrRmZmcw?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/endurance-athlete-swims-in-hormuz-strait">France 24</a>
+<b>10. South Korea education minister resigns over exam cheating scandal</b>
+國家：南韓｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）South Korea education minister resigns over exam cheating scandal
+<a href="https://www.bbc.co.uk/news/articles/cw3dgk29d37no?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.france24.com/en/asia-pacific/20261122-south-korea-education-chief-resigns-amid-ai-cheating-scandal">France 24</a>
