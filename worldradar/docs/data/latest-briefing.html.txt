@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/11/23
+日期：2026/11/24
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Explosion on Russian ship at Libya port caused by suspected drone attack, officials say</b>
-國家：俄羅斯｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Explosion on Russian ship at Libya port caused by suspected drone attack, officials say
-<a href="https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.france24.com/en/video/20261122-russian-ship-attacked-near-benghazi-in-suspected-drone-attack-ukraine">France 24</a>｜<a href="https://www.theguardian.com/world/2026/nov/22/blast-russian-ship-suspected-drone-attack-benghazi-libya">The Guardian</a>
+<b>1. Jensen Huang reinstated as Nvidia CEO after Trump intervenes</b>
+國家：美國｜重要性：10/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Jensen Huang reinstated as Nvidia CEO after Trump intervenes
+<a href="https://www.theguardian.com/technology/2026/nov/23/jensen-huang-reinstated-as-nvidia-chief-executive">原始新聞</a>｜<a href="https://www.france24.com/en/tv-shows/business/20261123-jensen-huang-reinstated-as-nvidia-ceo">France 24</a>｜<a href="https://www.cnbc.com/2026/11/23/trump-nvidia-jensen-huang.html">CNBC</a>
 
-<b>2. Israel&#x27;s Eisenkot condemns arson attacks by Jewish settlers in West Bank</b>
-國家：以色列／加薩｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Israel&#x27;s Eisenkot condemns arson attacks by Jewish settlers in West Bank
-<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPV0NtOW83bnNaeXNoY0g0REh2Ym8yMU52U0FCaGVTRy1oeTRrM1dPclNpZTF4QWVtVE95eG9TUXJkT3JBZldRWDNjejBRcFpiWTVPV1ZqeEVZdS1qMVZ6QzVvNUtSRXY0RUxLX05pdlB3V0tvLXA1Nk0wQXhxT1dQYVNyMm1YYTZtX0pRZFI4VWNDTHctYVk2NnJMdDlWSmhxbWlzbVg5OWFacVhQUzdHSU5lNDdJTlBRZVhlVXZaUQ?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/middle-east/20261122-israel-s-eisenkot-slams-jewish-terrorism-after-attacks-by-settlers-in-west-bank">France 24</a>｜<a href="https://www.dw.com/en/israel-s-eisenkot-condemns-jewish-terrorism-in-west-bank/a-80013861?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>2. US blacklists Megaspeed chip firm linked to Nvidia scandal</b>
+國家：中國｜重要性：10/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）US blacklists Megaspeed chip firm linked to Nvidia scandal
+<a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ3ZUR1ZCZXpLTkNjVFA5cm1ueHd6VjlHUzZSZWUtNE40NndKNFNWQVJqV3k4WHA5SU5BQTBvWmw5dlN3S1RZZHQ5WG5LRGhWMDFxUk83RjdGV0dqWUtjU3c4RlVkdkFBVlhfbXdiVm1WWW44dEtpUXY0Yjk0ZndBN2w3MURmNkVJLUlvM3ZpSmRfV3RTeUJYNHQtS29HaUFwejF2SlVtR2lpY0NqX3BYMg?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.dw.com/en/us-adds-megaspeed-at-center-of-nvidia-scandal-to-a-trade-blacklist/a-80026849?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>3. US intelligence chief says Trump’s description of Putin as a ‘friend’ is ‘entirely appropriate’</b>
-國家：俄羅斯｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US intelligence chief says Trump’s description of Putin as a ‘friend’ is ‘entirely appropriate’
-<a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQZWpJV2NIRGR6cWxPVGdqQWszakhRTTlqNTEzSHk3djgxdFI4ZE85UGZEWTJxUjVkWWFFNENlOWI2amsxaEJ1NWpYQW05UTZEYXVIQTg3M0pIZUZfWnJZT0I1YktQOFgycjNuVUdSUzRQR3diNTVJSlJuZGhHOWNpTEY5VjhXeHQ4MWVEY2ZqZU53OElO?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPNlR0aUswLUVNUWNuMk05NmJBSElCMzV6RWxDV2V4TmFicUFZWUFJR2pzQnd2VmNvQzhQTWtHTXZsMkkzcGMweEUyRE1FUlU1aXk5QkZCTk0tRE5fX1k2aU9jMmtOTndlTlVkaU5rT011UGgyMU1XX0JBQ3ZCb05qcEZYV3U2c003c3F3ZkRZamtvb3lDak8zR2o0dnJueWl6UkJ5RzBhTV9yUkpoaFVDVg?oc=5">Reuters</a>｜<a href="https://www.theguardian.com/us-news/2026/nov/22/intelligence-chief-jay-clayton-trump-putin-my-friend">The Guardian</a>
+<b>3. Wall Street rebounds as Jensen Huang returns as Nvidia CEO</b>
+國家：美國｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Wall Street rebounds as Jensen Huang returns as Nvidia CEO
+<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEVIVnBMbFk4UVlXOGlieWlkeWhldU5HWnFSdWNVU3BIU2YycVJnV3NWZGxGNXFMTjlKU3VuUTBnWGxZUjBtV3JCVlZjNU11MXZOT0s4V3QyRTNPNDlBRzAzX095cHphSWNSYnBTZmprLTVmdUVKd0RHc1FCbHdITU9Mb3BZMWlZM3pLQkF5MElMakFJME1WVWZOY0xJVWJnbTQ4dnpsQlNEZw?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/economy/2026/11/23/what-nvidias-jensen-huangs-return-means-for-washington-and-wall-street?traffic_source=rss">Al Jazeera</a>｜<a href="https://www.channelnewsasia.com/world/nvidia-wall-street-us-stocks-huang-ceo-shares-6576061">CNA (Channel NewsAsia)</a>
 
-<b>4. Democrats clinch a historic House majority of at least 258 seats, the largest since 1992</b>
-國家：全球｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Democrats clinch a historic House majority of at least 258 seats, the largest since 1992
-<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZzZjY0pNZnpnUmtsZ3RudXpZeDh4TnlWZDFIZHBvUk0tbVlxREhydk5zRTJhX0lYcjFXQTNNTzBtOFM4NlNhTE9DZnl3SUZiM3RpTzRzZTJ4aURMSUJCdDRGb0l2MWh5MFJmTWgwS1k4Ql9vTGh1eWVGbEw3WGVCS1UtTkNGVVoxS0EyZVl3Vmw0UThpTlVUWWN2WlNyaWR6a1FYYlJZaWl1MlAyQ01OSEcyY3hMai0zUWdfUUc3MkQ?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN0ZaSUxXY2RGTWZBcXdNRjV0eWhIZUdfWjFBSmI1OHBGZy1qRWFpNnJxZDJVOC14dVFGZGdSS3NfeFNsQm1IcmJIWGs4M0l5alZQZVhDek80S1lnQ3plUkRrbm9uaE44RWtNMTBDTWRLUmdGLWVVUDRJZ1J5TmR4QU5vWW5qT2NvOHB3dklzcFZ2ZFltMy1SYVdJQnNRZFBiaURJN2t0bjExaE0?oc=5">AP</a>｜<a href="https://www.bbc.co.uk/news/articles/c6vg29g7dlyno?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+<b>4. What strike on Russian ship in Libya says about spread of Ukraine war</b>
+國家：烏克蘭｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）What strike on Russian ship in Libya says about spread of Ukraine war
+<a href="https://www.bbc.co.uk/news/articles/cm894p88jzxpo?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.france24.com/en/tv-shows/the-debate/20261123-how-far-will-ukraine-war-spread-kyiv-targets-russian-vessels-in-libya">France 24</a>｜<a href="https://www.dw.com/en/ukraine-updates-kyiv-claims-strike-that-sank-russian-ship-off-libya/live-80015859?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>5. COP31 climate talks set to collapse without political deal</b>
-國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）COP31 climate talks set to collapse without political deal
-<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQc3loZzVPSEw4YTN0RXZEdEpveVFkV0JoU0dtRTktZXR6LS1XVGRNVElxWHpWVUQ3eEhOMllBam9jYlNIX29HeW9ncUwyWkNhenBPcmRZeTNBNmt6MF96SkU5TS1zWUVBSEFOS0FMV1gwVmJoS3c3bGw4TjgwLUU5NTFOUEtzOWx3dy04NkhLMW9CMmJxM1dLeVRBRWMyVl9SY1A3THFB?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/cop31-climate-talks-end-without-consensus-on-how-to-fund-vulnerable-countries-or-move-the-world-away-from-coal-oil-and-gas-use/a-80003610?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.aljazeera.com/news/2026/11/22/countries-react-after-cop31-climate-talks-end-in-collapse?traffic_source=rss">Al Jazeera</a>
+<b>5. Zelenskyy hails Ukraine’s attack on a Russian warship docked at a naval base in Libya</b>
+國家：烏克蘭｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Zelenskyy hails Ukraine’s attack on a Russian warship docked at a naval base in Libya
+<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR1VjenRaWHFSYy04RXNZOGtGZ21ldWg3a1B4WVp3dk1OY2pPZ2pRcXFCLTk0YnJjalVEMnBqV2M2UnpCSENVWVNPVDhEZXhNQTdPZnlPWDJhNXR5VThOTVdKT2JRYmJfOW9hTzdqRUdMakNOUEFHVmdwWnNNOEx6ZmFiRVc5Z1JyZE5nNHFwODlkTkp5aHRVNUZxZVo2aDR0TnN6U2VRTlE?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxQVVVOaXhUTVZWaDZ0YnlSQnRpZk1JdVpWdkJKVUlmQVpETHVkYV9CazJxR0xnS041MUYxQXcyV3IxZWpqbkVrWk9ZU1NaY2NyNTdHTjd6YmFHSFRIX0NpTE8tV3ZYaS1LajllOGxZZlAzclF3OGpiWU1Jd1dTNVB2VWtJMEZQd1lROVhxUnhYUUJ3TFBsMUV2YlFaQktHU0Q4RHktYnpTLXRndjl2aEZlQ3VzZWZSSFRSVzJiZjJsa3JaSkV4?oc=5">Reuters</a>｜<a href="https://www.france24.com/en/ukraine-claims-it-sank-russian-warship-off-libya">France 24</a>
 
-<b>6. Suspected Ukrainian sea drones hit Russian warship at Benghazi naval base, Libyan officials say</b>
+<b>6. Trump orders the Army not to detonate bomb-making chemicals in Iowa without court approval</b>
+國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Trump orders the Army not to detonate bomb-making chemicals in Iowa without court approval
+<a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnFzVFZqMjBjY2Y1cll0UUxLU2VQMktTZDQ5QmFpaENUUzBXeHJJRS1nQUtpLUdhYVFVbnUxaGI1d1lWc0lwSUM1MWVNcGY0MlVEY3dDbFRXbGxMX3BvRzMzYnFhcTZFUG1xcTh6bDRlQVNhR1JlVmxxVEJ6S2xCZjZxRDgtcGFZWndwUUJ3RkdGLWFDakE?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/us-news/2026/nov/23/iowa-lead-bomb-appeals-court">The Guardian</a>
+
+<b>7. Democratic Rep. Jimmy Gomez resigns after Ethics panel finds evidence of sexual misconduct</b>
+國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Democratic Rep. Jimmy Gomez resigns after Ethics panel finds evidence of sexual misconduct
+<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOdkIzeGhIdlZKM1NTNnVWN3V1eHhyZEtkcU9zd2F6ZFpuc0ZyWUVScHRmT0I0VTU1NlFBYXFTc1U1NmVPSnVwWVZUS3dQd3ByRTg5MERGaUhheE15UFdpQWYtZ0ZYdTNMR3Nmb3BIN09KTHZYZm9yWVdqME03UGdqMHl6T0QtbjJCOGtSX0JQem16ZGotM2dsdXVaN3piZWNqZDhTb01hU2lKcmxFc1lqSlFPMkg?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/us-news/2026/nov/23/jimmy-gomez-congress-investigation-sexual-misconduct">The Guardian</a>
+
+<b>8. Ukrainian naval drones strike a new Russian warship in Libya, and other Mideast news</b>
 國家：俄羅斯｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Suspected Ukrainian sea drones hit Russian warship at Benghazi naval base, Libyan officials say
-<a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNOEJrLWtkTl9ZY1lGN3JPaUNjSjVabFVGcnlERXpyYVdRNGN4OEtMOTVkczkzVDlhaWQxQ2xQdXdEak5oNkhBOWdrd01QV2hBYXlOZXV4Zl8weXpVNmxuMUlMM21sT2YwQjFqcjZIRlk4UmxQMUxPcTFRVjRQNFpqdzl4NjNodnZicldRLWRlV2R1allIR1BpM2x3?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/africa/20261122-russian-warship-hit-by-suspected-ukrainian-drone-at-libya-s-benghazi-naval-base">France 24</a>｜<a href="https://www.aljazeera.com/news/2026/11/22/suspected-drone-strike-hits-russian-vessel-in-libya?traffic_source=rss">Al Jazeera</a>
+摘要：（未翻譯）Ukrainian naval drones strike a new Russian warship in Libya, and other Mideast news
+<a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQNkttSjlveXdrMHJKLVNYMWNTMFh3YlJtLXRtTXcwUnI2Z3VMOWJPajRpelJzRDk0ZG0xekVqSlpoM1dac1RwU045bjdjREd3NENUYTdHcHFiMEt3WWdVcDA4S3JMOVBfR2hNdV9YLXpiNTd6OC01QzctQmxaX2I4TmNmLXd4MVJxZkZ5T09NT01uZHhpYVNKQ052YVUybll3SHl1MTBNMGx2Um1vekdPTVptQU1XUQ?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&amp;at_campaign=rss">BBC</a>
 
-<b>7. OpenAI scientist proposes industry AI limits tied to model intelligence metric</b>
+<b>9. Israeli strikes kill at least three in Gaza, including worker with UN Palestinian agency</b>
+國家：以色列／加薩｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Israeli strikes kill at least three in Gaza, including worker with UN Palestinian agency
+<a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaFR0Y0tNMTl0MmFKSU02ZGd1MElscXdzQnlya2RHU3cyN3dFaUdOeVVPNTQzMjVobjk4WGxsdGtQcDYzbkpvcm42RXdlTVlUb1pvV3lJaW95OHBrSXU4bjdwWXRQMnhTZkVieER1ZVE5cVVWYVJQek1qeWRlOGstYlU5RnVoX0FXRXdfQ2ZQb1NLekZKXzF2X2hxQS1hRURFR1lRSG1mXy1iNTc1OWtULTVRZlpxRXg0M0l2VW13QUR0Zm8?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/11/23/israeli-drone-strike-kills-unrwa-worker-in-gaza?traffic_source=rss">Al Jazeera</a>
+
+<b>10. US stocks surge and recover half of last week’s plunge after Jensen Huang returns as Nvidia’s CEO</b>
 國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）OpenAI scientist proposes industry AI limits tied to model intelligence metric
-<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPa0ZQb0xtalJ5djRmZmkwQnhmdDBlMEtncDUtUEJsUFBtWmptbkdVQ3c5QjY2TzhKN0NFT2ZzYnZmenQxY1lrUWFFYjJsdS1KazdRUkJINEJRemQ1alh6TGtnNW1nRE92bTF3RW9FMTIyODB3UmpBaW5oSzFDWDFVT3FXdjZDVzQ0TVNVd29nQzZvY3ByWVpBLUlhRVg0bFZiRHUxVjhqclptLUMycDJlYVBsQXQ4a28tRnFnbQ?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/openai-scientist-proposes-industry-ai-limits-tied-model-intelligence-metric-6573461">CNA (Channel NewsAsia)</a>
-
-<b>8. China, ASEAN countries struggle over South China Sea code of conduct</b>
-國家：中國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）China, ASEAN countries struggle over South China Sea code of conduct
-<a href="https://www.dw.com/en/china-asean-countries-struggle-over-south-china-sea-code-of-conduct/a-80009799?maca=en-rss-en-all-1573-rdf">原始新聞</a>｜<a href="https://www.channelnewsasia.com/commentary/south-china-sea-code-conduct-asean-singapore-6571406">CNA (Channel NewsAsia)</a>
-
-<b>9. Drone strikes hit homes and UN building in Sudan&#x27;s Khartoum</b>
-國家：蘇丹｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Drone strikes hit homes and UN building in Sudan&#x27;s Khartoum
-<a href="https://www.dw.com/en/sudan-drones-hit-un-building-residential-area-in-khartoum/a-80015122?maca=en-rss-en-all-1573-rdf">原始新聞</a>｜<a href="https://www.france24.com/en/africa/20261122-drone-strikes-hit-homes-and-un-building-in-sudan-s-khartoum">France 24</a>
-
-<b>10. South Korea education minister resigns over exam cheating scandal</b>
-國家：南韓｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）South Korea education minister resigns over exam cheating scandal
-<a href="https://www.bbc.co.uk/news/articles/cw3dgk29d37no?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.france24.com/en/asia-pacific/20261122-south-korea-education-chief-resigns-amid-ai-cheating-scandal">France 24</a>
+摘要：（未翻譯）US stocks surge and recover half of last week’s plunge after Jensen Huang returns as Nvidia’s CEO
+<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNNF9ZLU84V2VPZHBHcGx0V3p5TVVoV21zbUYyQWFOWU96ZjBmcExvQ1lpVmtFRzl5RVpXdFg3TGhUM3ZHM282MkdnMVgxZ2lwUTRkcm9KaWlHMEcyZ3R6amZIM25vMFRRM0l1OXNxMFFSQVVnR3hzY3BNb1NyUWwxa2hLMndRMkpVZ2l2X0N2Z3JFcmRVMzRMZldCbzlEZkpGZjNmTVJZdw?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/11/23/anthropic-nvidia-shares.html">CNBC</a>
