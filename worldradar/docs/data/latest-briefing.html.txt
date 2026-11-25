@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/11/24
+日期：2026/11/25
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Jensen Huang reinstated as Nvidia CEO after Trump intervenes</b>
-國家：美國｜重要性：10/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Jensen Huang reinstated as Nvidia CEO after Trump intervenes
-<a href="https://www.theguardian.com/technology/2026/nov/23/jensen-huang-reinstated-as-nvidia-chief-executive">原始新聞</a>｜<a href="https://www.france24.com/en/tv-shows/business/20261123-jensen-huang-reinstated-as-nvidia-ceo">France 24</a>｜<a href="https://www.cnbc.com/2026/11/23/trump-nvidia-jensen-huang.html">CNBC</a>
+<b>1. Putin says Ukraine hits Russian oil plants despite Trump&#x27;s requests, promises retaliation</b>
+國家：俄羅斯｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Putin says Ukraine hits Russian oil plants despite Trump&#x27;s requests, promises retaliation
+<a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQZmpVNVoyQi1td29TalNHby02a0tSU1ZBMng2Y1BTemxZWkExU2VPLXdTeUpURUtrd1BremtnTG53eDhzeXlwMndrRWdNa1dDTVE5VExXLVpBY251X205UVhSU28xeDc2bjBfMFBiYU5ubGN6NU5YdTJlX1J5amtqaVNEX0VKb1dzaWhqaGNNazZXTkVpOWVBOVFQZXBlX0U1dGx3d1ZBdFptaXZJQmNuc2pFUTRncG9oRndTZTU2WUFIdDhqLUE?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/11/24/putin-says-kyiv-hit-russian-oil-plants-despite-trump-plea-vows-retaliation?traffic_source=rss">Al Jazeera</a>
 
-<b>2. US blacklists Megaspeed chip firm linked to Nvidia scandal</b>
-國家：中國｜重要性：10/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US blacklists Megaspeed chip firm linked to Nvidia scandal
-<a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ3ZUR1ZCZXpLTkNjVFA5cm1ueHd6VjlHUzZSZWUtNE40NndKNFNWQVJqV3k4WHA5SU5BQTBvWmw5dlN3S1RZZHQ5WG5LRGhWMDFxUk83RjdGV0dqWUtjU3c4RlVkdkFBVlhfbXdiVm1WWW44dEtpUXY0Yjk0ZndBN2w3MURmNkVJLUlvM3ZpSmRfV3RTeUJYNHQtS29HaUFwejF2SlVtR2lpY0NqX3BYMg?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.dw.com/en/us-adds-megaspeed-at-center-of-nvidia-scandal-to-a-trade-blacklist/a-80026849?maca=en-rss-en-all-1573-rdf">DW</a>
-
-<b>3. Wall Street rebounds as Jensen Huang returns as Nvidia CEO</b>
-國家：美國｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Wall Street rebounds as Jensen Huang returns as Nvidia CEO
-<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEVIVnBMbFk4UVlXOGlieWlkeWhldU5HWnFSdWNVU3BIU2YycVJnV3NWZGxGNXFMTjlKU3VuUTBnWGxZUjBtV3JCVlZjNU11MXZOT0s4V3QyRTNPNDlBRzAzX095cHphSWNSYnBTZmprLTVmdUVKd0RHc1FCbHdITU9Mb3BZMWlZM3pLQkF5MElMakFJME1WVWZOY0xJVWJnbTQ4dnpsQlNEZw?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/economy/2026/11/23/what-nvidias-jensen-huangs-return-means-for-washington-and-wall-street?traffic_source=rss">Al Jazeera</a>｜<a href="https://www.channelnewsasia.com/world/nvidia-wall-street-us-stocks-huang-ceo-shares-6576061">CNA (Channel NewsAsia)</a>
-
-<b>4. What strike on Russian ship in Libya says about spread of Ukraine war</b>
-國家：烏克蘭｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）What strike on Russian ship in Libya says about spread of Ukraine war
-<a href="https://www.bbc.co.uk/news/articles/cm894p88jzxpo?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.france24.com/en/tv-shows/the-debate/20261123-how-far-will-ukraine-war-spread-kyiv-targets-russian-vessels-in-libya">France 24</a>｜<a href="https://www.dw.com/en/ukraine-updates-kyiv-claims-strike-that-sank-russian-ship-off-libya/live-80015859?maca=en-rss-en-all-1573-rdf">DW</a>
-
-<b>5. Zelenskyy hails Ukraine’s attack on a Russian warship docked at a naval base in Libya</b>
-國家：烏克蘭｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Zelenskyy hails Ukraine’s attack on a Russian warship docked at a naval base in Libya
-<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR1VjenRaWHFSYy04RXNZOGtGZ21ldWg3a1B4WVp3dk1OY2pPZ2pRcXFCLTk0YnJjalVEMnBqV2M2UnpCSENVWVNPVDhEZXhNQTdPZnlPWDJhNXR5VThOTVdKT2JRYmJfOW9hTzdqRUdMakNOUEFHVmdwWnNNOEx6ZmFiRVc5Z1JyZE5nNHFwODlkTkp5aHRVNUZxZVo2aDR0TnN6U2VRTlE?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxQVVVOaXhUTVZWaDZ0YnlSQnRpZk1JdVpWdkJKVUlmQVpETHVkYV9CazJxR0xnS041MUYxQXcyV3IxZWpqbkVrWk9ZU1NaY2NyNTdHTjd6YmFHSFRIX0NpTE8tV3ZYaS1LajllOGxZZlAzclF3OGpiWU1Jd1dTNVB2VWtJMEZQd1lROVhxUnhYUUJ3TFBsMUV2YlFaQktHU0Q4RHktYnpTLXRndjl2aEZlQ3VzZWZSSFRSVzJiZjJsa3JaSkV4?oc=5">Reuters</a>｜<a href="https://www.france24.com/en/ukraine-claims-it-sank-russian-warship-off-libya">France 24</a>
-
-<b>6. Trump orders the Army not to detonate bomb-making chemicals in Iowa without court approval</b>
+<b>2. Trump gives the Medal of Freedom to Giuliani, a fierce political ally who led New York through 9/11</b>
 國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump orders the Army not to detonate bomb-making chemicals in Iowa without court approval
-<a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnFzVFZqMjBjY2Y1cll0UUxLU2VQMktTZDQ5QmFpaENUUzBXeHJJRS1nQUtpLUdhYVFVbnUxaGI1d1lWc0lwSUM1MWVNcGY0MlVEY3dDbFRXbGxMX3BvRzMzYnFhcTZFUG1xcTh6bDRlQVNhR1JlVmxxVEJ6S2xCZjZxRDgtcGFZWndwUUJ3RkdGLWFDakE?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/us-news/2026/nov/23/iowa-lead-bomb-appeals-court">The Guardian</a>
+摘要：（未翻譯）Trump gives the Medal of Freedom to Giuliani, a fierce political ally who led New York through 9/11
+<a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNR0F4ZGZfQ1BGUjhqR1J0ZURDMUtadkprYURwenhLd2pDandGTlVXR0xYVThJWWFySlVkZmk2Z0pUR1hlTjlpcFZQOTRMY3NMTWZpT0taWndxaEw0OVlNRUVnSEhpeTFUek9FYjQyM2lFYmVuUVl0aWlvOTZJeWIzZlBWRC1xOGlpODdvTzVB?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxQYUQ2bU9lbFNyQ3k1Vl9qSWFtRURxSGJvekRlcVo1WjRJNllBS1UzME13bUJWdmJBMFUwM1FVY3NQTnNLeGFxRThHVTV0Vkd2OS1DZlJaTS1lc0szM054Tm9ETEpFNDI1NjJyVFZYTklQWWdmXzBaZDN0YmRWMFVid0dRUkVMV1p6NTJfN1BfNjF4Zw?oc=5">AP</a>
 
-<b>7. Democratic Rep. Jimmy Gomez resigns after Ethics panel finds evidence of sexual misconduct</b>
-國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Democratic Rep. Jimmy Gomez resigns after Ethics panel finds evidence of sexual misconduct
-<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOdkIzeGhIdlZKM1NTNnVWN3V1eHhyZEtkcU9zd2F6ZFpuc0ZyWUVScHRmT0I0VTU1NlFBYXFTc1U1NmVPSnVwWVZUS3dQd3ByRTg5MERGaUhheE15UFdpQWYtZ0ZYdTNMR3Nmb3BIN09KTHZYZm9yWVdqME03UGdqMHl6T0QtbjJCOGtSX0JQem16ZGotM2dsdXVaN3piZWNqZDhTb01hU2lKcmxFc1lqSlFPMkg?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/us-news/2026/nov/23/jimmy-gomez-congress-investigation-sexual-misconduct">The Guardian</a>
-
-<b>8. Ukrainian naval drones strike a new Russian warship in Libya, and other Mideast news</b>
-國家：俄羅斯｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Ukrainian naval drones strike a new Russian warship in Libya, and other Mideast news
-<a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQNkttSjlveXdrMHJKLVNYMWNTMFh3YlJtLXRtTXcwUnI2Z3VMOWJPajRpelJzRDk0ZG0xekVqSlpoM1dac1RwU045bjdjREd3NENUYTdHcHFiMEt3WWdVcDA4S3JMOVBfR2hNdV9YLXpiNTd6OC01QzctQmxaX2I4TmNmLXd4MVJxZkZ5T09NT01uZHhpYVNKQ052YVUybll3SHl1MTBNMGx2Um1vekdPTVptQU1XUQ?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&amp;at_campaign=rss">BBC</a>
-
-<b>9. Israeli strikes kill at least three in Gaza, including worker with UN Palestinian agency</b>
-國家：以色列／加薩｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Israeli strikes kill at least three in Gaza, including worker with UN Palestinian agency
-<a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaFR0Y0tNMTl0MmFKSU02ZGd1MElscXdzQnlya2RHU3cyN3dFaUdOeVVPNTQzMjVobjk4WGxsdGtQcDYzbkpvcm42RXdlTVlUb1pvV3lJaW95OHBrSXU4bjdwWXRQMnhTZkVieER1ZVE5cVVWYVJQek1qeWRlOGstYlU5RnVoX0FXRXdfQ2ZQb1NLekZKXzF2X2hxQS1hRURFR1lRSG1mXy1iNTc1OWtULTVRZlpxRXg0M0l2VW13QUR0Zm8?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/11/23/israeli-drone-strike-kills-unrwa-worker-in-gaza?traffic_source=rss">Al Jazeera</a>
-
-<b>10. US stocks surge and recover half of last week’s plunge after Jensen Huang returns as Nvidia’s CEO</b>
+<b>3. Social media firms not liable for the 2022 Buffalo mass shooting, New York’s top court says</b>
 國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US stocks surge and recover half of last week’s plunge after Jensen Huang returns as Nvidia’s CEO
-<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNNF9ZLU84V2VPZHBHcGx0V3p5TVVoV21zbUYyQWFOWU96ZjBmcExvQ1lpVmtFRzl5RVpXdFg3TGhUM3ZHM282MkdnMVgxZ2lwUTRkcm9KaWlHMEcyZ3R6amZIM25vMFRRM0l1OXNxMFFSQVVnR3hzY3BNb1NyUWwxa2hLMndRMkpVZ2l2X0N2Z3JFcmRVMzRMZldCbzlEZkpGZjNmTVJZdw?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/11/23/anthropic-nvidia-shares.html">CNBC</a>
+摘要：（未翻譯）Social media firms not liable for the 2022 Buffalo mass shooting, New York’s top court says
+<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQSFA1dHdiRXVRbmJHOURSa2V3UWFySlJUazM5aHVDbXVtak5DZ1J3YUVJVWpFTzI0TmxpUThOalZRLXh1U2lqQ25UbWJOZFhUbmY0ZE1qcml1QVIxUGFheFRtLW5RMTVuUHR6Vzg2U2UtNE83V3VNU2VibDZER203dlQwbTBwVGRHdTJUdldLU3ZSOFFBWDRERWdHRGRtQQ?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/us-news/2026/nov/24/social-media-not-liable-2022-buffalo-mass-shooting">The Guardian</a>
+
+<b>4. UK warns of Russian sabotage threat to companies that supply Ukraine</b>
+國家：俄羅斯｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）UK warns of Russian sabotage threat to companies that supply Ukraine
+<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxObWthWEU2V2VxbjBhWTVtNE5wdC1LWFBYM24tVF92ekgyb25wMDRablR5eUJCQXFNUFVXU2NMYnkwWUlkWmpmNnhNaUhXZGdOSjUxeVItUzdING0xbDZZRENTTmFHdzJyWXZHM0NCbl91QU1DR3ZpMlpWNGYyVmVVV3dXM2RJSWMxUk1qckdVR18tSjJfbml3enVHUFpZcDBEaG5lSVlDQQ?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/d9f17145-cdc0-424a-bace-7147a971d0ab?syn-25a6b1a6=1">Financial Times</a>
+
+<b>5. Car bomb tears through Colombian city wounding more than 20</b>
+國家：哥倫比亞｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Car bomb tears through Colombian city wounding more than 20
+<a href="https://www.bbc.co.uk/news/articles/cjqlq2n4np7do?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.france24.com/en/car-bomb-destroys-buildings-in-central-colombian-city">France 24</a>
+
+<b>6. Global land mine casualties hit a 5-year high, driven by Myanmar’s brutal civil war and Syria</b>
+國家：緬甸｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Global land mine casualties hit a 5-year high, driven by Myanmar’s brutal civil war and Syria
+<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbk04OE9hZ1ZBVWJFREY0V0o3ZXQyb2lfd2NaakNCTFAwU2wzcGdpRzI1WWkwYXBwMUE0X3N2UWkwbFVfZmthV3laYTUxdDJYRHhOQW4yQXBpZXY3cFhQZEJpQVpXWUxyYUxvcm9xZ1lrOU0yNjBWbTV2UnJHZlV1V3ZFSWp2eko5Z0JDRnpwUXc5c2oyQy1DdzdZVXVQXzRqZFlBVDBDSUwzNTQ?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/11/24/global-landmine-casualties-hit-a-five-year-high-driven-by-myanmar-syria?traffic_source=rss">Al Jazeera</a>
+
+<b>7. Jensen Huang is back, but Nvidia still has to deal with his baggage</b>
+國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Jensen Huang is back, but Nvidia still has to deal with his baggage
+<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQQUVQVndZcFVCS0N6M3plQS16cWctMi1ia2s3S0FqdDZoQzZwS3BZX3FZQUF3ZzZMMXdyLVd4WDM3cE9wMGMwd0RZSDJLekF4SUJaZ2VsQ1R3bXV1c0JhZWh6QnBkdERwNUo4VGQybHdGSkRSckZiTFAyMHM1aXlWYVI3TzF4OXR3WTYyZTJTaW9kaC1UTmZYbTRqa3djc2dGb19ZTG0xbw?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-ceo-return.html">CNBC</a>
+
+<b>8. South Africa convicts Zimbabwean who tried to travel to Russia to fight against Ukraine</b>
+國家：俄羅斯｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）South Africa convicts Zimbabwean who tried to travel to Russia to fight against Ukraine
+<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQclNrdUlnYW1obXBWbjMxR0FsT0lVYWJBY3U4SnhEMHNNY2xQM1lLX0dtU0txdmdBSHVfZlpqaGNNMWl5Qkd0ZGw2QVZTX196Q1FzdkI4bHQ5OVlESDJHcnB1UGM1WkpmSDNSS3RDenA4TVZ0WmFkaG5XY29pbmJrdHZ3RWlTV2RvMUpCTnNMY3FUT1pCV29wclpKNklrSFQwaF9Z?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cmqj5qlj5yz9o?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.aljazeera.com/news/2026/11/24/south-africa-convicts-zimbabwean-who-tried-to-fight-ukraine-for-russia?traffic_source=rss">Al Jazeera</a>
+
+<b>9. Dell lifts annual forecasts after record quarter on surging AI server demand</b>
+國家：全球｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Dell lifts annual forecasts after record quarter on surging AI server demand
+<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxOZG1EVmJTYUpyMnJPVzlHNE9xZFZpYmZHdkZBOTgtSllCbnRLQnNuUWtLNktuYXJqZms4Tl85T2I2dU41UmEzTWpPY0Z6TU5uaVJJZWZxLXhVcWxSa0h6cUh5bkpSdk9VdDN5QlIzb3hSLUhRV0FaM2FrVzlkUDJoN2FaeUxKOEhlN2RsZ1VoUUUwNHdTcWp6cV9BNE90ejFEVWRTcWtnbW9XV1A0VEhnSDRhMWVhbkFia1E?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/dell-lifts-annual-forecasts-after-record-quarter-surging-ai-server-demand-6579556">CNA (Channel NewsAsia)</a>
+
+<b>10. French ex-President Sarkozy and wife Carla Bruni to face trial</b>
+國家：法國｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）French ex-President Sarkozy and wife Carla Bruni to face trial
+<a href="https://www.bbc.co.uk/news/articles/c65y17pwv1z7o?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.france24.com/en/france/20261124-france-ex-president-nicolas-sarkozy-wife-carla-stand-trial-over-alleged-witness-tampering">France 24</a>

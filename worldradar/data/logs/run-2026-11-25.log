@@ -1,0 +1,129 @@
+2026-11-25 00:09:27,207 INFO === WORLD RADAR 2026-11-25 開始 ===
+2026-11-25 00:09:29,124 WARNING fetch 失敗 (1/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-11-25 00:09:30,162 WARNING fetch 失敗 (2/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-11-25 00:09:32,203 WARNING fetch 失敗 (3/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-11-25 00:09:32,203 ERROR 來源失敗 NHK WORLD: HTTP Error 404: Not Found
+2026-11-25 00:09:46,235 WARNING fetch 失敗 (1/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2026-11-25 00:10:00,266 WARNING fetch 失敗 (2/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2026-11-25 00:10:17,119 WARNING fetch 失敗 (3/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2026-11-25 00:10:17,119 ERROR 來源失敗 GDELT: HTTP Error 429: Too Many Requests
+2026-11-25 00:10:17,119 INFO 蒐集完成：566 篇，來源成功 12/14
+2026-11-25 00:10:17,285 INFO 事件 362 件，選出 10 則
+2026-11-25 00:10:18,796 WARNING fetch 失敗 (1/1) https://www.ft.com/content/d9f17145-cdc0-424a-bace-7147a971d0ab?syn-25a6b1a6=1: HTTP Error 403: Forbidden
+2026-11-25 00:10:18,908 WARNING fetch 失敗 (1/1) https://www.france24.com/en/car-bomb-destroys-buildings-in-central-colombian-city: HTTP Error 403: Forbidden
+2026-11-25 00:10:19,766 WARNING fetch 失敗 (1/1) https://www.france24.com/en/france/20261124-france-ex-president-nicolas-sarkozy-wife-carla: HTTP Error 403: Forbidden
+2026-11-25 00:10:19,766 INFO 取得全文：8/10 則
+2026-11-25 00:10:19,862 ERROR AI 分析失敗 (1) Putin says Ukraine hits Russian oil plants despite Trump's r: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:10:26,947 ERROR AI 分析失敗 (2) Putin says Ukraine hits Russian oil plants despite Trump's r: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:10:41,037 ERROR AI 分析失敗 (1) Trump gives the Medal of Freedom to Giuliani, a fierce polit: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:10:48,128 ERROR AI 分析失敗 (2) Trump gives the Medal of Freedom to Giuliani, a fierce polit: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:11:02,223 ERROR AI 分析失敗 (1) Social media firms not liable for the 2022 Buffalo mass shoo: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:11:09,295 ERROR AI 分析失敗 (2) Social media firms not liable for the 2022 Buffalo mass shoo: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:11:23,386 ERROR AI 分析失敗 (1) UK warns of Russian sabotage threat to companies that supply: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:11:30,478 ERROR AI 分析失敗 (2) UK warns of Russian sabotage threat to companies that supply: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:11:44,564 ERROR AI 分析失敗 (1) Car bomb tears through Colombian city wounding more than 20: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:11:51,645 ERROR AI 分析失敗 (2) Car bomb tears through Colombian city wounding more than 20: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:12:05,717 ERROR AI 分析失敗 (1) Global land mine casualties hit a 5-year high, driven by Mya: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:12:12,803 ERROR AI 分析失敗 (2) Global land mine casualties hit a 5-year high, driven by Mya: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:12:26,897 ERROR AI 分析失敗 (1) Jensen Huang is back, but Nvidia still has to deal with his : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:12:33,968 ERROR AI 分析失敗 (2) Jensen Huang is back, but Nvidia still has to deal with his : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:12:48,042 ERROR AI 分析失敗 (1) South Africa convicts Zimbabwean who tried to travel to Russ: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:12:55,115 ERROR AI 分析失敗 (2) South Africa convicts Zimbabwean who tried to travel to Russ: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:13:09,210 ERROR AI 分析失敗 (1) Dell lifts annual forecasts after record quarter on surging : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:13:16,275 ERROR AI 分析失敗 (2) Dell lifts annual forecasts after record quarter on surging : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:13:30,356 ERROR AI 分析失敗 (1) French ex-President Sarkozy and wife Carla Bruni to face tri: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:13:37,440 ERROR AI 分析失敗 (2) French ex-President Sarkozy and wife Carla Bruni to face tri: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:13:51,516 ERROR AI 摘要失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:13:58,592 ERROR AI 摘要失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:14:05,689 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:14:12,756 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:14:26,832 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:14:33,902 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:14:47,987 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:14:55,056 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-25 00:15:11,138 INFO Telegram 已傳送 2 則
+2026-11-25 00:15:11,140 INFO === 完成，狀態：ok ===
