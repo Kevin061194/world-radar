@@ -1,0 +1,129 @@
+2026-11-26 00:12:45,747 INFO === WORLD RADAR 2026-11-26 開始 ===
+2026-11-26 00:12:48,794 WARNING fetch 失敗 (1/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-11-26 00:12:49,877 WARNING fetch 失敗 (2/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-11-26 00:12:51,958 WARNING fetch 失敗 (3/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-11-26 00:12:51,958 ERROR 來源失敗 NHK WORLD: HTTP Error 404: Not Found
+2026-11-26 00:13:06,105 WARNING fetch 失敗 (1/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2026-11-26 00:13:18,331 WARNING fetch 失敗 (2/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2026-11-26 00:13:31,495 WARNING fetch 失敗 (3/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2026-11-26 00:13:31,495 ERROR 來源失敗 GDELT: HTTP Error 429: Too Many Requests
+2026-11-26 00:13:31,495 INFO 蒐集完成：568 篇，來源成功 12/14
+2026-11-26 00:13:31,636 INFO 事件 353 件，選出 10 則
+2026-11-26 00:13:38,260 WARNING fetch 失敗 (1/1) https://www.france24.com/en/culture/20261125-duran-duran-guitarist-andy-taylor-dies-aged-6: HTTP Error 403: Forbidden
+2026-11-26 00:13:39,942 WARNING fetch 失敗 (1/1) https://www.france24.com/en/poland-says-will-create-no-fly-zone-at-ukraine-border-after-re: HTTP Error 403: Forbidden
+2026-11-26 00:13:40,423 WARNING fetch 失敗 (1/1) https://www.france24.com/en/us-unveils-proposed-tariffs-on-major-partners-including-eu-and: HTTP Error 403: Forbidden
+2026-11-26 00:13:40,712 INFO 取得全文：10/10 則
+2026-11-26 00:13:40,847 ERROR AI 分析失敗 (1) US Army declares success in detonation of lead-based explosi: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:13:47,962 ERROR AI 分析失敗 (2) US Army declares success in detonation of lead-based explosi: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:14:02,072 ERROR AI 分析失敗 (1) Almost 2,000 migrants arrive on Spain’s Canary Islands in a : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:14:09,238 ERROR AI 分析失敗 (2) Almost 2,000 migrants arrive on Spain’s Canary Islands in a : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:14:23,372 ERROR AI 分析失敗 (1) World stocks tumble as Trump tariffs rattle markets, AI rall: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:14:30,465 ERROR AI 分析失敗 (2) World stocks tumble as Trump tariffs rattle markets, AI rall: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:14:44,582 ERROR AI 分析失敗 (1) Andy Taylor, guitarist of new wave icons Duran Duran, dies a: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:14:51,683 ERROR AI 分析失敗 (2) Andy Taylor, guitarist of new wave icons Duran Duran, dies a: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:15:05,787 ERROR AI 分析失敗 (1) Macy's Thanksgiving Day Parade in New York City postponed du: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:15:12,962 ERROR AI 分析失敗 (2) Macy's Thanksgiving Day Parade in New York City postponed du: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:15:27,193 ERROR AI 分析失敗 (1) North Korea expels Swiss diplomat over sanctions weeks after: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:15:34,378 ERROR AI 分析失敗 (2) North Korea expels Swiss diplomat over sanctions weeks after: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:15:48,512 ERROR AI 分析失敗 (1) 'Russia wants more than Ukraine,' says Germany's Merz as he : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:15:55,607 ERROR AI 分析失敗 (2) 'Russia wants more than Ukraine,' says Germany's Merz as he : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:16:09,788 ERROR AI 分析失敗 (1) Yemen's Houthis threaten to target Jeddah and other Saudi Re: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:16:16,880 ERROR AI 分析失敗 (2) Yemen's Houthis threaten to target Jeddah and other Saudi Re: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:16:31,003 ERROR AI 分析失敗 (1) Poland says will create no-fly zone at Ukraine border after : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:16:38,110 ERROR AI 分析失敗 (2) Poland says will create no-fly zone at Ukraine border after : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:16:52,227 ERROR AI 分析失敗 (1) US unveils proposed tariffs on major partners, including EU : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:16:59,343 ERROR AI 分析失敗 (2) US unveils proposed tariffs on major partners, including EU : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:17:13,446 ERROR AI 摘要失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:17:20,587 ERROR AI 摘要失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:17:27,700 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:17:34,802 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:17:48,887 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:17:55,998 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:18:10,093 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:18:17,219 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-26 00:18:34,398 INFO Telegram 已傳送 3 則
+2026-11-26 00:18:34,400 INFO === 完成，狀態：ok ===
