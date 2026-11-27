@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/11/26
+日期：2026/11/27
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. US Army declares success in detonation of lead-based explosives stockpile in Iowa</b>
-國家：美國｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US Army declares success in detonation of lead-based explosives stockpile in Iowa
-<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3JaTmxlVEkyOG9FXzM3d0dwUEdpV0ZwZk1FUUdZNG45Q0xYMWxaMndSZXNib0NXdDNNN1p3UzI5MnJBRTVhdll0Rm1EamNoMUpYRHg2R2JrcFlqTXFpdE9PeTgtVWktV3YzY012TDMtclByVHpIQnFucGhJbl9CZVlCMXNBb2pLRkxveWhIVEN0eEtUampuVkNRTzhBV1NPVWRnWEswMHlVbjhkeUZSeWVR?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/us-army-detonates-unstable-lead-based-explosives-in-iowa/a-80043319?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.aljazeera.com/news/2026/11/25/us-army-declares-iowa-lead-azide-detonation-tremendously-successful?traffic_source=rss">Al Jazeera</a>
+<b>1. Two Italians killed in attack on Kuwait site, Iran denies involvement</b>
+國家：義大利｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Two Italians killed in attack on Kuwait site, Iran denies involvement
+<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPeE9DZXQ0VUMxV052eWlmWWlKM3R0LTFiMS1ITm93Ty1NOWpta1ZVNU5MeWVVMHRlcmdXd0NpZmxJeGlGZEhCeklaaEs2VWlSWnR0RVRLUHhCNm9MeFNTMmNUZFEyWWdoUVVBWUZTcVc0LVNFY0gxN050ZHNtS3psSVRHQWtBVEM5N3dPYVl6T1Flb0tBb1BlUGVxQ3ZaNURWVU9vTHYtTGxFRDJSQVhaMU1Tbw?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.ft.com/content/e5f3128d-5f8b-416c-90d1-2549175cb091?syn-25a6b1a6=1">Financial Times</a>
 
-<b>2. Almost 2,000 migrants arrive on Spain’s Canary Islands in a single day, breaking a record</b>
-國家：西班牙｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Almost 2,000 migrants arrive on Spain’s Canary Islands in a single day, breaking a record
-<a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxPa3Jzb2VHSk9lV2k4UlRIWXRJdHBSUzE5a2JjYjc0dWVIRlpmY0dmVjNCSGk5MktVREE1UnNXaHZEb2c2bUFBeV9Oa0tuR2JwYU1rYzdJYXNSVEt3dEJ3cHhnNzZxaFE2YjRJM1FISE0zQlNzWHhQMHRmaW10cGNxamJabUExME9sSFpqMHJpc19kTm9X?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNSzRDQUNzZ05jRTh0OEM3cm9ubjVRZWE3Nm90dVl0XzVjT242V2xoTXdXRG1Ddzhac1pwVFhBd0tHSGxQTUJ0amlGZXYtbkE0MEFmTGE3OWx3TkhoSGVUYnRvWTJtdmw3aEt4a2dfODVUVkdmY1Q1OVIxTWpBVVY0TjdUVzEwTmNLVzh0WHVMbC0ycHhpM2MtNy1tcm9YM1RKMi1UWWdZVQ?oc=5">Reuters</a>｜<a href="https://www.dw.com/en/spain-canary-islands-witness-1-day-migration-record/a-80052770?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>2. Trump says he asked Putin to &#x27;pull back&#x27; military aggression throughout Europe</b>
+國家：俄羅斯｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Trump says he asked Putin to &#x27;pull back&#x27; military aggression throughout Europe
+<a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOLTBqZDFmdVZMYUhDSHRObmlwNXBGNXRpXzdBVnBTc2hZTk54NU9BYThqQUswalJPMklvaGhHNmJiNW5venFCYk1FbjdNQUdJU1RISjlXbGtpc0lWektRUThRNEhOdFdSZ3B3cGZTSlk5blFMWnhGOGNfaEFjbzBha29XdlNxTXUzemUzR1FIc0FPc0kybGZLSmp5OVNNSGRLOXNZM21pd0Fac2prOVoxcC1rMnFIUQ?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/trump-urges-putin-to-end-military-aggression-in-europe">France 24</a>｜<a href="https://www.dw.com/en/trump-says-he-urged-putin-to-pull-back-military-aggression-in-europe/a-80067722?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>3. World stocks tumble as Trump tariffs rattle markets, AI rally fades</b>
+<b>3. Trump demands probe of GDP data released before midterms</b>
 國家：美國｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）World stocks tumble as Trump tariffs rattle markets, AI rally fades
-<a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNRFVsTjFROGtER0loSkZOcnF2NDRLUWFmcjBHZ01ybE51N19idjFFMXI1dnFqZ21JYS1HVVpicTJ1V1RfVU4zd3pkVEZMWHdqMUJWRENOQWJ2VjFqT1Y3WS0xYTV3bzd2RnRraFhtOVpzVE9yYThzdV9tdWxJbUpjNzFraw?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/economy/2026/11/25/world-reacts-to-trumps-new-tariffs-as-us-stocks-tumble?traffic_source=rss">Al Jazeera</a>
+摘要：（未翻譯）Trump demands probe of GDP data released before midterms
+<a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPdjAtVm85ZE55RGw0MXhaM3NVV1NlaHdlazNjODRQQjRPOGh2eDQ5aWYzcmxNSHpVWHNacEhhMDFaRDZ3YWIxalJzY3JCTXdjLVE4RXpmbktlZXNZTUc3RlE0LVhtTlo5Rl8xMm9nOXVPZmZ1eEd2XzJjcXQxX2otajdiUHN6djBScGpldmJvUXBIaG9UeUJxeW5kSWtnTTQ?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html">CNBC</a>｜<a href="https://www.aljazeera.com/economy/2026/11/26/trump-calls-gdp-data-released-before-midterms-fake-demands-investigation?traffic_source=rss">Al Jazeera</a>
 
-<b>4. Andy Taylor, guitarist of new wave icons Duran Duran, dies at 65</b>
-國家：英國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Andy Taylor, guitarist of new wave icons Duran Duran, dies at 65
-<a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNN2V2OUxYWk12T2E3d0g5SFVQNDA2LW9qdkNtZDZJdmVtelh4amRUNEtNYXNfN1hraG9KcnhnSFlpbmZ5TXlpSkVrVVgxa3lMaUpydlRyeHVGREN5aGpUN1BDUEJpYnE1dC1lTGh3OHR1UWkzZVJpMkdPaEkzd1padXdRYnNrQXBJYnlaVEc1bVVVUQ?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/culture/20261125-duran-duran-guitarist-andy-taylor-dies-aged-65">France 24</a>｜<a href="https://www.dw.com/en/duran-duran-guitarist-andy-taylor-dies-at-65/a-80055654?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>4. Spain&#x27;s De Cos to take over as ECB president from Lagarde</b>
+國家：西班牙｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Spain&#x27;s De Cos to take over as ECB president from Lagarde
+<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOV8wZkxRVTY5U0ZQeVZwSGtCMVZJTjV2d2t5TlhsSVoxQmpLRXI4OTV1R0QwQkV1QmZma3BDN0lrOEJTNGFVeloyeE5HbnhmWDZfR1VrbzN5TzZrck5WTTlKNTBaeFhVbDd4RldhY0hZMnFsczlsTURLY0FpWWgzeE5YVVc2NUZqMy1KbldQVDJfcUtsVEhINHF2emJ5SEFrMXozWUdTM3BFQQ?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/spain-s-de-cos-chosen-as-next-ecb-president">France 24</a>｜<a href="https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president">The Guardian</a>
 
-<b>5. Macy&#x27;s Thanksgiving Day Parade in New York City postponed due to storm projections</b>
-國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Macy&#x27;s Thanksgiving Day Parade in New York City postponed due to storm projections
-<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQR0xRS3NTalh5TmtXemJCMTB1Y1ZJWXEwQ0JnNU5WOEc0clZQdkJseU90dllkcl9tcllmeGR2TFRXQ1lZc1ZYTEVNTzNJNGx5Mi0tRTVOVXlFUldFSGVtcUhyVEczNkVnbTQ4RGRRWnVJUENZYjUyRVI5ZEh3alRTWG01cE1fX3dORVd3RWlsbTdlVU9xaEdIa0hDdnRCbnp2NjFMSjBR?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxObWhPYmVCWGllQUlkVVlDc2xCb1puNVJmRzRxb0M0TkxUXzJhUF96ZW9HalhkbHdCODVNcW40ZXZrTEhWR0ZpUHZZU1JmZ29TbXdZR2ZLMlNnMzJ2eUhaUXp4VkJOV2RvVnNweTdWbkFuUWptYmRCblc5aXBtOXlQSy1TSHpHQjRrUUpuYXIweEZtbldKSTltWG9US2p3eGZ6UTlBSjE5YW1qdGNsdVI3Y0wxeURLdF9IS1d3c3NuNVpxdTJfQmN5UmpjZ1ZZbFlW?oc=5">Reuters</a>｜<a href="https://www.theguardian.com/us-news/2026/nov/25/macys-thanksgiving-day-parade-postponed-weather">The Guardian</a>
+<b>5. Settlers smash foundations of Palestinian family&#x27;s homes in West Bank</b>
+國家：以色列／加薩｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Settlers smash foundations of Palestinian family&#x27;s homes in West Bank
+<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPb1JfSF9vcWp6cVBxNTNjV2NnZkd4aUN5ektmYU4wSF9Qa18weEFlbGhTZlRtTEhuY1haWW1pTk4wZjExSHo3Rk5jY1VHd09FblJPSHJfazNMenFsYWRlVDdYYjJobXd2TnRFRlYwWXBvaWlLWjQyWTFIZnF0VWNVSHYzQmxMRVVxYUlad21JWXBseHJ3VUlqOXVFRk5EQXpHODZoUExmMWFVVW5HT1Nrd1ZCMklXVHc?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/11/26/israeli-settlers-damage-palestinian-familys-homes-in-west-bank-attack?traffic_source=rss">Al Jazeera</a>
 
-<b>6. North Korea expels Swiss diplomat over sanctions weeks after office reopening</b>
-國家：北韓｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）North Korea expels Swiss diplomat over sanctions weeks after office reopening
-<a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNUNWNUd3TUtJYTY3OEc0TGI5U1NhNDdFREhNdzVxU3pnV2ZoaDgybzlaS0lvbVRXNWVxeG5uZFRRVEswT2s3V25GLWppMEJtLUZvSTJ3UVVVTE8tMUtGVFVSempYNmhyMmdjTXJGb0RGTFdMcVc0ZTJaUkVENC1tWk1Mbl9LYlBGZUYyRUJqejhCRXdyWGdhVVdxNnJjRTA1dlVmdUxHd0JOalNrWXBLQ2hGQktJalJjQmhqMkVBT1ZNWlFqa2xWeHFiMWdaRmZtRV9EYkNibTczZw?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cq0l34e4kkr5o?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.dw.com/en/north-korea-expels-swiss-envoy-over-sanctions-on-camp-accused-of-indoctrinating-ukrainian-children/a-80043648?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>6. Attack on Saudi Aramco&#x27;s Jazan refinery kills worker, halts some operations</b>
+國家：沙烏地阿拉伯｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Attack on Saudi Aramco&#x27;s Jazan refinery kills worker, halts some operations
+<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxORnNINWJlUzU0bDVSQ1Z5TWhtZTl1dzVxa01lbWhiMTg0bjBKZzQtbld6RmpIQ3NOSkctT29wTmdmR3VCcHpMbzdBQUdQSU0wVWItQU1COHhCS1BzYnpoOTJsRzl2TWp0aVNNZWVpZVFhS2cwWXVtNnA0bzRfUXNTRTJRTEVHem5BY2V2SURxZG9Vb3VkT3FNa1RuR3RfZWJQUE15WTdGaVFudnJaeVJIdVhXdE9PcWFuY2c?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations?traffic_source=rss">Al Jazeera</a>
 
-<b>7. &#x27;Russia wants more than Ukraine,&#x27; says Germany&#x27;s Merz as he defends aid for Kyiv</b>
-國家：烏克蘭｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）&#x27;Russia wants more than Ukraine,&#x27; says Germany&#x27;s Merz as he defends aid for Kyiv
-<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxQWUI5R19MZFluOFUyQWRCLTJnRVpNYnZfemhIT0g5bEZqblpJYXNxSVBFNk4xSjFYWGFIcldBUEZvM0xrWDlya3hrVzNRbWQxdFpXOEdXR2g0bmRDZ1FOS2t5TnlKNkE2WGhOVXp5MU9YZkRHM1hQSUhRT0hzMEx5MlU4a1dMS2lEMDZ2MVdrQ3dBeE5wZGhwTmFoLUJ2QjV0ZzEzMXJ3eVpsaGVKM2ZmYlJrNi02MWl3Q1I0UFN4VQ?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/world/live/2026/nov/25/ukraine-russia-energy-strikes-mark-rutte-donald-trump-friedrich-merz-germany-latest-news-updates">The Guardian</a>｜<a href="https://www.channelnewsasia.com/world/russia-wants-more-ukraine-says-germanys-merz-he-defends-aid-kyiv-6582701">CNA (Channel NewsAsia)</a>
+<b>7. Two Italian workers killed in Iranian strike in Kuwait, source says</b>
+國家：義大利｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Two Italian workers killed in Iranian strike in Kuwait, source says
+<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ2hPQWhhdW9HTWxtRndjQkN3aFhQTzhyWV9sQ0NTbHNsRFpINkRjMHhKRGN4QTk1NTJYWU1yVHhmYVJSazJEVGtOdVIzZ2xsNFJFeHF0YXNEbXBqTF94bnBDOEFnMV9JdGRRbWVROFJGRmZISmZWUXhtYTlJTXFFMlBWa2IwdXBfUXY4OENRd2tVeWh0Q1M1OThsMl9kMkVEamJiTjMzdWxwZHRzdlVHYmtwTUI?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/iranian-drone-kills-2-italian-workers-in-kuwait-meloni-says/a-80064974?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>8. Yemen&#x27;s Houthis threaten to target Jeddah and other Saudi Red Sea ports</b>
-國家：葉門｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Yemen&#x27;s Houthis threaten to target Jeddah and other Saudi Red Sea ports
-<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbmE5cEFGWGFLVzVEUlVvWlE5NzJaT2p0MTUxclgxejJ2ZHJPbTQ5d1BLNzh6R2tFb251aWQ4dHBUTDRtaTlETkVick9uV1hKVkdZSjNPbFk5M2NBd1oxQXptdzAtLS1zVzlidDBDVXBmWFAyVnRzMGRmZHNGZVk4T3Y1aV9ycGZFcWxGejZ0T29BbG9EUks5QjZ0bzFVRG05YlVQemt4UDdDSEY5cUZrYzNsSU9VMGVX?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate?traffic_source=rss">Al Jazeera</a>
+<b>8. FIFA says it has been victim of a cyberattack accessing ‘personal and business information’</b>
+國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）FIFA says it has been victim of a cyberattack accessing ‘personal and business information’
+<a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmU3QldMZEZZTlB4bkUxZHRGMDc3MWlldjlWVG9jN2UyVFZUekZ4eDVKdmVLdTFkazFnQ3MtTUNwakJhVE95WXhmZEFzajlwc0dlOEpsUkVpSzFBZGp4YmZra08yMEh1SGw1WF91N25qaWRkN3E2OGlRcEl0Q2c5YjkydjQzVE5X?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/fifa-says-a-cyberattack-against-it-targeted-a-limited-set-of-personal-and-business-information/a-80062660?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>9. Poland says will create no-fly zone at Ukraine border after repeated airspace violations</b>
-國家：烏克蘭｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Poland says will create no-fly zone at Ukraine border after repeated airspace violations
-<a href="https://www.france24.com/en/poland-says-will-create-no-fly-zone-at-ukraine-border-after-repeated-airspace-violations">原始新聞</a>｜<a href="https://www.dw.com/en/ukraine-poland-to-set-up-no-fly-zone-near-ukraine-border/live-80047122?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>9. Besiktas vs Hapoel Beer-Sheva Europa League game halted after police clashes over Palestine banner</b>
+國家：全球｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Besiktas vs Hapoel Beer-Sheva Europa League game halted after police clashes over Palestine banner
+<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNZmk5SkpEdGwtR2pPNzZFT0tXLUFObl8wQnJfcTVRcXhfOHpVNnI1TFZwR2F1RnJOczB5MjRkNzNWRl9Wd0EtZFc0ZEVFYmZmanJiOFVIdHY4WWdORGVXVUg2YmhUZVdHRlJJblBmWGdXUVYyR0RBYjlvTUwtdXFvRXFXUkNTbnRmbFlidUhOWk0wdUFSSkZQS3ZkeDBwWi1wT2pLVXNRYzlHUkJhRG1sbXVmY3g?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNYVh6dEF5N3dINWRReHpSbElCSDBTZzlXcVJqaUlHXzRoSTlSeTZ0Vnc2V3FvXzJwVGlNZVBrRGdPTHY4SVlQdEpoV1pwMHNfdVlMX09SNllUVFVYSFFlNTYzN29hckswbU5mWTlSYlRoV0ZhYS1fT2R1VlZ4YmFTdlRCYUpCem4wTlNOR0RvMHNfUV9lRVZRREpBdjNuTFphcUpITm1aY0wyTWkySW1mR09xVjI?oc=5">AP</a>｜<a href="https://www.channelnewsasia.com/sport/besiktas-v-hapoel-beer-sheva-suspended-after-police-enter-stands-6585921">CNA (Channel NewsAsia)</a>
 
-<b>10. US unveils proposed tariffs on major partners, including EU and China</b>
-國家：美國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US unveils proposed tariffs on major partners, including EU and China
-<a href="https://www.france24.com/en/us-unveils-proposed-tariffs-on-major-partners-including-eu-and-china">原始新聞</a>｜<a href="https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html">CNBC</a>
+<b>10. Egypt detains a driver suspected of causing Cairo tanker crash that killed 31</b>
+國家：埃及｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Egypt detains a driver suspected of causing Cairo tanker crash that killed 31
+<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2w0bC1tN2k4SU92bG9kc3U2U053dGZvZEh5WEs4U2IzRnVkRk9RdDlYSGZkekNQNy1WYmtKaHhWblI0U1F6SmxmVHJuWmhkRFJQV0xTaXRQRGFxUnd2b0tNMlNNZkszZy00cDNzazdNR1k4WElZTk5lSWNmR1dnQ1l1N2tCa1dtYmNoZmdZS21nd3NDVENDQ01XcDRCQXpocEpIeVhiMA?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway">The Guardian</a>｜<a href="https://www.aljazeera.com/news/2026/11/26/egypt-detains-driver-over-cairo-fuel-tanker-fire-that-killed-31?traffic_source=rss">Al Jazeera</a>
