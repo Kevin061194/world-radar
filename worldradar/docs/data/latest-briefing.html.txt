@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/11/27
+日期：2026/11/28
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Two Italians killed in attack on Kuwait site, Iran denies involvement</b>
-國家：義大利｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Two Italians killed in attack on Kuwait site, Iran denies involvement
-<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPeE9DZXQ0VUMxV052eWlmWWlKM3R0LTFiMS1ITm93Ty1NOWpta1ZVNU5MeWVVMHRlcmdXd0NpZmxJeGlGZEhCeklaaEs2VWlSWnR0RVRLUHhCNm9MeFNTMmNUZFEyWWdoUVVBWUZTcVc0LVNFY0gxN050ZHNtS3psSVRHQWtBVEM5N3dPYVl6T1Flb0tBb1BlUGVxQ3ZaNURWVU9vTHYtTGxFRDJSQVhaMU1Tbw?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.ft.com/content/e5f3128d-5f8b-416c-90d1-2549175cb091?syn-25a6b1a6=1">Financial Times</a>
+<b>1. OpenAI countersues Apple for stealing trade secrets</b>
+國家：全球｜重要性：10/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）OpenAI countersues Apple for stealing trade secrets
+<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0FibW0xZFFBUlJ2MGJkd0NEcWZtRzkzUkdWcFl1VnlRN2dRMkpjWHpKVXlIekttSno1b1RMeWxJN2dtU0ZlS085Y1ZqTkpfM2Jaci13RUdMNFVPOWtqRldaazVrX25mMExUSkU0SmJRcHJsdnZxMWJXU05MNXFzc211YzlXNzMwRTVUM1k1MW5RQTdHbnRpU1p6Y2hQMFE0UnVBSk45eHg?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets">The Guardian</a>
 
-<b>2. Trump says he asked Putin to &#x27;pull back&#x27; military aggression throughout Europe</b>
-國家：俄羅斯｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump says he asked Putin to &#x27;pull back&#x27; military aggression throughout Europe
-<a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOLTBqZDFmdVZMYUhDSHRObmlwNXBGNXRpXzdBVnBTc2hZTk54NU9BYThqQUswalJPMklvaGhHNmJiNW5venFCYk1FbjdNQUdJU1RISjlXbGtpc0lWektRUThRNEhOdFdSZ3B3cGZTSlk5blFMWnhGOGNfaEFjbzBha29XdlNxTXUzemUzR1FIc0FPc0kybGZLSmp5OVNNSGRLOXNZM21pd0Fac2prOVoxcC1rMnFIUQ?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/trump-urges-putin-to-end-military-aggression-in-europe">France 24</a>｜<a href="https://www.dw.com/en/trump-says-he-urged-putin-to-pull-back-military-aggression-in-europe/a-80067722?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>2. Norwegian budget airline Norse Atlantic files for bankruptcy after halting flights</b>
+國家：伊朗｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Norwegian budget airline Norse Atlantic files for bankruptcy after halting flights
+<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQeDRSQ20wRU41S2psU2lPTFhlUWxkSnpEdDc0VVdYdmdVUEhiNTV0cG41bUFRRnZPUU82ZkVSdDQtQlJXV29LMGktU3hIR1lRaHEtdlFOak1va1NlcGZ0S0dMc2I2Nmt5bTdldXRmcl9TZmdBelhNSzZjWXY5emN6WnAzS0RGSmVpd0FOX0w0NkFyTDNIaWdBZkljX2p0alh5LUYzeA?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjF6SXBzRmpCeHczaU9VZnNGczNjcWtlMXNCMUFrTUxfbUViN3cxUXpPbFU0YVRTQzU0aEY5MGdLY1hnU2I1R21jd2tYNnIyLVVLeEtoSEY2WjZKNTE0QkdLWWFzcmkySGFYUWE4Vmh3OVpzLWJ3V25LX18zSUJ4TS1TcExrVFFoUUVvOS13NmF1dUZJWVo1S2hLRlZaNmMzTWh1dDFsTHpXUzlzN2lWQ01sc1VVR0hOUzlZSTJ3?oc=5">Reuters</a>｜<a href="https://www.theguardian.com/business/2026/nov/27/norse-atlantic-airways-files-for-bankruptcy-cancels-all-future-flights">The Guardian</a>
 
-<b>3. Trump demands probe of GDP data released before midterms</b>
-國家：美國｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump demands probe of GDP data released before midterms
-<a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPdjAtVm85ZE55RGw0MXhaM3NVV1NlaHdlazNjODRQQjRPOGh2eDQ5aWYzcmxNSHpVWHNacEhhMDFaRDZ3YWIxalJzY3JCTXdjLVE4RXpmbktlZXNZTUc3RlE0LVhtTlo5Rl8xMm9nOXVPZmZ1eEd2XzJjcXQxX2otajdiUHN6djBScGpldmJvUXBIaG9UeUJxeW5kSWtnTTQ?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html">CNBC</a>｜<a href="https://www.aljazeera.com/economy/2026/11/26/trump-calls-gdp-data-released-before-midterms-fake-demands-investigation?traffic_source=rss">Al Jazeera</a>
+<b>3. US disables ship trying to leave Iran, as Tehran vows to confront blockade</b>
+國家：伊朗｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）US disables ship trying to leave Iran, as Tehran vows to confront blockade
+<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzhtZElCdnJJN0hCYkdsQ1lTWHc5UDRtNGE4cF9sWE14dlpacmk2blU5cXJMTHp0MGNaMElaQzdSem91dXNpNVRtd1k4ekZza09jVEpubTh3cjlpbE9CNWdMSU1seV9vNDFEeGQ1aDZBY1J1R0JoNVdlcjJaQnlWcU5Ib3ZISHVmNHA4eklQclI2WDIzR0VtNVp0NEJjaDZfcTlKNHRNbW54bGF2TExrR1NaSFJvLUxRcnc?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/us-disables-ship-in-gulf-of-oman-under-iran-blockade/a-80082950?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss">Al Jazeera</a>
 
-<b>4. Spain&#x27;s De Cos to take over as ECB president from Lagarde</b>
-國家：西班牙｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Spain&#x27;s De Cos to take over as ECB president from Lagarde
-<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOV8wZkxRVTY5U0ZQeVZwSGtCMVZJTjV2d2t5TlhsSVoxQmpLRXI4OTV1R0QwQkV1QmZma3BDN0lrOEJTNGFVeloyeE5HbnhmWDZfR1VrbzN5TzZrck5WTTlKNTBaeFhVbDd4RldhY0hZMnFsczlsTURLY0FpWWgzeE5YVVc2NUZqMy1KbldQVDJfcUtsVEhINHF2emJ5SEFrMXozWUdTM3BFQQ?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/spain-s-de-cos-chosen-as-next-ecb-president">France 24</a>｜<a href="https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president">The Guardian</a>
+<b>4. Kenyan starvation cult leader guilty of manslaughter for 123 deaths in latest conviction</b>
+國家：肯亞｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Kenyan starvation cult leader guilty of manslaughter for 123 deaths in latest conviction
+<a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0xwNFVEWnAyNUxEdzNWcUR2X2tPbDZtLTZyTUNKMFY0VlpIaHFMV2ZuT2ZfeEJCcHpjQk9JU1dyeEpRZDZQSnJIbWRGWEZqZEJfQnZyYmNadGJneDNhUnVoUVFYOC1PZXVydXFQOFVvdFVDTjN4QjhhRU5WbTdEZzZCTkFfd2ZtdmZTVWw0YWhhYTFLU05iZUpNMFR3dk9uUXZnLTQxUUxrYW1rM1RBZDBwYk9FWFJscWF2MS1CN2xjY3FYWHc?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths?traffic_source=rss">Al Jazeera</a>
 
-<b>5. Settlers smash foundations of Palestinian family&#x27;s homes in West Bank</b>
-國家：以色列／加薩｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Settlers smash foundations of Palestinian family&#x27;s homes in West Bank
-<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPb1JfSF9vcWp6cVBxNTNjV2NnZkd4aUN5ektmYU4wSF9Qa18weEFlbGhTZlRtTEhuY1haWW1pTk4wZjExSHo3Rk5jY1VHd09FblJPSHJfazNMenFsYWRlVDdYYjJobXd2TnRFRlYwWXBvaWlLWjQyWTFIZnF0VWNVSHYzQmxMRVVxYUlad21JWXBseHJ3VUlqOXVFRk5EQXpHODZoUExmMWFVVW5HT1Nrd1ZCMklXVHc?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/11/26/israeli-settlers-damage-palestinian-familys-homes-in-west-bank-attack?traffic_source=rss">Al Jazeera</a>
+<b>5. Canada’s Supreme Court largely upholds a Quebec ban on religious symbols for public servants</b>
+國家：加拿大｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Canada’s Supreme Court largely upholds a Quebec ban on religious symbols for public servants
+<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOE9BOWJaNlNZVUhPNE90VDU0SDNmbUxQNjZITWlkbEowX3E3d3RaRW1SVXVnbFlhVUh4RmNiUGJmckltOFpvb25PQkV6R05IVnRLNFpCbE1DYTRVenM4Z2I1eWdOeVVJcEdsMlJMYWlIYk4zeFJxYmZYWEI4RTUxNDk5YWxzQVZkdWExcFFkR0xpcUV1b0lMV08tNFlnWG1MZXV1RTZnWGg?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>6. Attack on Saudi Aramco&#x27;s Jazan refinery kills worker, halts some operations</b>
-國家：沙烏地阿拉伯｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Attack on Saudi Aramco&#x27;s Jazan refinery kills worker, halts some operations
-<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxORnNINWJlUzU0bDVSQ1Z5TWhtZTl1dzVxa01lbWhiMTg0bjBKZzQtbld6RmpIQ3NOSkctT29wTmdmR3VCcHpMbzdBQUdQSU0wVWItQU1COHhCS1BzYnpoOTJsRzl2TWp0aVNNZWVpZVFhS2cwWXVtNnA0bzRfUXNTRTJRTEVHem5BY2V2SURxZG9Vb3VkT3FNa1RuR3RfZWJQUE15WTdGaVFudnJaeVJIdVhXdE9PcWFuY2c?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations?traffic_source=rss">Al Jazeera</a>
+<b>6. Zelenskyy urges US to pressure Putin and questions Trump’s reference to Putin as a ‘friend’</b>
+國家：俄羅斯｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Zelenskyy urges US to pressure Putin and questions Trump’s reference to Putin as a ‘friend’
+<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOZHZncjd6TjJOQy1tZVlWUVowZ0hBY2NWMjN2d1k3WXdzUlB4VUdlbl9kMDdLTnZ2bzY5eGlZUGFNSEQxYVNCaVNRYWlBTkZneUxoZm5ub1Q2MVd3QjFza1BJWWhiWEQ2Tk1aUE1jVlByV0h6NldmUC1NOUQ5WW5ka3pqdUFwaXI1SEd4VzNzUGNoZ2c5WG5Yd3dFeWpyY0taN3c?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/zelenskyy-trump-russia-ukraine-putin-us-friend-6588296">CNA (Channel NewsAsia)</a>
 
-<b>7. Two Italian workers killed in Iranian strike in Kuwait, source says</b>
-國家：義大利｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Two Italian workers killed in Iranian strike in Kuwait, source says
-<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ2hPQWhhdW9HTWxtRndjQkN3aFhQTzhyWV9sQ0NTbHNsRFpINkRjMHhKRGN4QTk1NTJYWU1yVHhmYVJSazJEVGtOdVIzZ2xsNFJFeHF0YXNEbXBqTF94bnBDOEFnMV9JdGRRbWVROFJGRmZISmZWUXhtYTlJTXFFMlBWa2IwdXBfUXY4OENRd2tVeWh0Q1M1OThsMl9kMkVEamJiTjMzdWxwZHRzdlVHYmtwTUI?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/iranian-drone-kills-2-italian-workers-in-kuwait-meloni-says/a-80064974?maca=en-rss-en-all-1573-rdf">DW</a>
-
-<b>8. FIFA says it has been victim of a cyberattack accessing ‘personal and business information’</b>
+<b>7. Sales for Biden memoir fall far short of books by Obama, Clinton</b>
 國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）FIFA says it has been victim of a cyberattack accessing ‘personal and business information’
-<a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmU3QldMZEZZTlB4bkUxZHRGMDc3MWlldjlWVG9jN2UyVFZUekZ4eDVKdmVLdTFkazFnQ3MtTUNwakJhVE95WXhmZEFzajlwc0dlOEpsUkVpSzFBZGp4YmZra08yMEh1SGw1WF91N25qaWRkN3E2OGlRcEl0Q2c5YjkydjQzVE5X?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/fifa-says-a-cyberattack-against-it-targeted-a-limited-set-of-personal-and-business-information/a-80062660?maca=en-rss-en-all-1573-rdf">DW</a>
+摘要：（未翻譯）Sales for Biden memoir fall far short of books by Obama, Clinton
+<a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQMjJ5VGIwN2tfQ3dpMldmb0xJSVdTV09YYXlkQU1qYzVZM3o2RVNMeHk1RXpOazFrZmtiQmNpeXRYdi1IM0JWZ2VtSThYWXV4cWZvUEloMGxlUU55Uk1OTzRKb2J1Mmt2RXRFajVra0NCYUpiMlNycVNkSzRBa2puaWVYSkNhcDJWOTNRRk4xcGdwMWNi?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/us-news/2026/nov/27/biden-promise-me-america-memoir-sales-fall-short">The Guardian</a>
 
-<b>9. Besiktas vs Hapoel Beer-Sheva Europa League game halted after police clashes over Palestine banner</b>
-國家：全球｜重要性：5/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Besiktas vs Hapoel Beer-Sheva Europa League game halted after police clashes over Palestine banner
-<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNZmk5SkpEdGwtR2pPNzZFT0tXLUFObl8wQnJfcTVRcXhfOHpVNnI1TFZwR2F1RnJOczB5MjRkNzNWRl9Wd0EtZFc0ZEVFYmZmanJiOFVIdHY4WWdORGVXVUg2YmhUZVdHRlJJblBmWGdXUVYyR0RBYjlvTUwtdXFvRXFXUkNTbnRmbFlidUhOWk0wdUFSSkZQS3ZkeDBwWi1wT2pLVXNRYzlHUkJhRG1sbXVmY3g?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNYVh6dEF5N3dINWRReHpSbElCSDBTZzlXcVJqaUlHXzRoSTlSeTZ0Vnc2V3FvXzJwVGlNZVBrRGdPTHY4SVlQdEpoV1pwMHNfdVlMX09SNllUVFVYSFFlNTYzN29hckswbU5mWTlSYlRoV0ZhYS1fT2R1VlZ4YmFTdlRCYUpCem4wTlNOR0RvMHNfUV9lRVZRREpBdjNuTFphcUpITm1aY0wyTWkySW1mR09xVjI?oc=5">AP</a>｜<a href="https://www.channelnewsasia.com/sport/besiktas-v-hapoel-beer-sheva-suspended-after-police-enter-stands-6585921">CNA (Channel NewsAsia)</a>
+<b>8. UK pensions department hit by &#x27;serious&#x27; cyber incident, minister says</b>
+國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）UK pensions department hit by &#x27;serious&#x27; cyber incident, minister says
+<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNckw3Wmx5TkduWUdyNE9qUS1vMDJLNjZjbnMzUURXdWt2NjdCdFYxWldNekg3WkJORWl1bkRva3BsSDVLN3FldzlQTmNLNnVnbVZrOWVxQ0NyX2N5SWRFaVpJaDBXeTM3Z2NzZDlxTzJaOENxWWZRYkl0VmpwZnFVYlZyYjdSLXg1OGpVNko1UHhKSEhWcDdhb0ZZaHpLdw?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1">Financial Times</a>
 
-<b>10. Egypt detains a driver suspected of causing Cairo tanker crash that killed 31</b>
-國家：埃及｜重要性：5/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Egypt detains a driver suspected of causing Cairo tanker crash that killed 31
-<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2w0bC1tN2k4SU92bG9kc3U2U053dGZvZEh5WEs4U2IzRnVkRk9RdDlYSGZkekNQNy1WYmtKaHhWblI0U1F6SmxmVHJuWmhkRFJQV0xTaXRQRGFxUnd2b0tNMlNNZkszZy00cDNzazdNR1k4WElZTk5lSWNmR1dnQ1l1N2tCa1dtYmNoZmdZS21nd3NDVENDQ01XcDRCQXpocEpIeVhiMA?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway">The Guardian</a>｜<a href="https://www.aljazeera.com/news/2026/11/26/egypt-detains-driver-over-cairo-fuel-tanker-fire-that-killed-31?traffic_source=rss">Al Jazeera</a>
+<b>9. Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costs</b>
+國家：伊朗｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costs
+<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOUFZ5amdzZG00RTRadGk1NlNDb0JFeTNseGJid3dwNWtNTFBvaVQ1LVdnSUs1Rkk3Uy1tTlNDVVBmMkRkV1QxU3lGcHR2ZzU0bG9PMlM4OXphZHpVVVBXNS14WnRNX2xsWEZrSXV4TjRHUlZFWUlEYldEY1NFZlRqa2xjNUE2T0l5cWJ3MTU4aGo3Qk91WVcwdHdtZWdkTEZ2bWdnUGxrVHdOYmZ4ZDVMOGtWc2U5S2ZuM1FjRQ?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf">DW</a>
+
+<b>10. Canada&#x27;s top court upholds Quebec law banning religious symbols in test of unity</b>
+國家：加拿大｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Canada&#x27;s top court upholds Quebec law banning religious symbols in test of unity
+<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa2xTN3lIM0VNZ0t1dTRlSy13WUo1T0JIek5NZThtRklXazNKZlhyUUN0VWxOOXpRY2drMkFOZXlZd1BFM0FrYWpPQjlnYk1kUzB0dzZVczV4b1B2YjZ2MmtJYXM5dEIwNi1VVW9TcUVGWHRPbUNybDdyV2ZzNTZObm5FQTUwLUt2VjNtOWx4N3c4MDdTZGFvS3VGdHVaSno4aWh6ZzNRRURtNmdTMmxrS1lIdmhTZVdCVWFyak9QY2FjRHJsd1dJWA?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols">The Guardian</a>

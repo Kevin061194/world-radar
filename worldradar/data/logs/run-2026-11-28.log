@@ -1,0 +1,126 @@
+2026-11-28 00:14:27,375 INFO === WORLD RADAR 2026-11-28 開始 ===
+2026-11-28 00:14:29,391 WARNING fetch 失敗 (1/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-11-28 00:14:30,457 WARNING fetch 失敗 (2/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-11-28 00:14:32,519 WARNING fetch 失敗 (3/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-11-28 00:14:32,519 ERROR 來源失敗 NHK WORLD: HTTP Error 404: Not Found
+2026-11-28 00:14:44,526 WARNING fetch 失敗 (1/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2026-11-28 00:14:57,833 WARNING fetch 失敗 (2/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2026-11-28 00:15:15,517 INFO 蒐集完成：560 篇，來源成功 13/14
+2026-11-28 00:15:15,647 INFO 事件 320 件，選出 10 則
+2026-11-28 00:15:22,191 WARNING fetch 失敗 (1/1) https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1: HTTP Error 403: Forbidden
+2026-11-28 00:15:24,338 WARNING fetch 失敗 (1/1) https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1: HTTP Error 403: Forbidden
+2026-11-28 00:15:25,004 INFO 取得全文：9/10 則
+2026-11-28 00:15:25,134 ERROR AI 分析失敗 (1) OpenAI countersues Apple for stealing trade secrets: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:15:32,252 ERROR AI 分析失敗 (2) OpenAI countersues Apple for stealing trade secrets: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:15:46,378 ERROR AI 分析失敗 (1) Norwegian budget airline Norse Atlantic files for bankruptcy: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:15:53,507 ERROR AI 分析失敗 (2) Norwegian budget airline Norse Atlantic files for bankruptcy: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:16:07,645 ERROR AI 分析失敗 (1) US disables ship trying to leave Iran, as Tehran vows to con: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:16:14,760 ERROR AI 分析失敗 (2) US disables ship trying to leave Iran, as Tehran vows to con: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:16:28,880 ERROR AI 分析失敗 (1) Kenyan starvation cult leader guilty of manslaughter for 123: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:16:36,008 ERROR AI 分析失敗 (2) Kenyan starvation cult leader guilty of manslaughter for 123: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:16:50,146 ERROR AI 分析失敗 (1) Canada’s Supreme Court largely upholds a Quebec ban on relig: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:16:57,310 ERROR AI 分析失敗 (2) Canada’s Supreme Court largely upholds a Quebec ban on relig: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:17:11,418 ERROR AI 分析失敗 (1) Zelenskyy urges US to pressure Putin and questions Trump’s r: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:17:18,536 ERROR AI 分析失敗 (2) Zelenskyy urges US to pressure Putin and questions Trump’s r: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:17:32,642 ERROR AI 分析失敗 (1) Sales for Biden memoir fall far short of books by Obama, Cli: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:17:39,794 ERROR AI 分析失敗 (2) Sales for Biden memoir fall far short of books by Obama, Cli: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:17:53,935 ERROR AI 分析失敗 (1) UK pensions department hit by 'serious' cyber incident, mini: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:18:01,056 ERROR AI 分析失敗 (2) UK pensions department hit by 'serious' cyber incident, mini: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:18:15,173 ERROR AI 分析失敗 (1) Norse Atlantic files for bankruptcy, halts flights as Iran w: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:18:22,292 ERROR AI 分析失敗 (2) Norse Atlantic files for bankruptcy, halts flights as Iran w: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:18:36,409 ERROR AI 分析失敗 (1) Canada's top court upholds Quebec law banning religious symb: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:18:43,512 ERROR AI 分析失敗 (2) Canada's top court upholds Quebec law banning religious symb: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:18:57,621 ERROR AI 摘要失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:19:04,737 ERROR AI 摘要失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:19:11,881 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:19:19,033 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:19:33,151 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:19:40,321 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:19:54,429 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:20:01,541 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-28 00:20:18,909 INFO Telegram 已傳送 3 則
+2026-11-28 00:20:18,911 INFO === 完成，狀態：ok ===
