@@ -1,59 +1,56 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/11/28
+日期：2026/11/29
+
+今日符合重大新聞標準的事件只有 9 則，系統不會用不重要的新聞湊數。
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. OpenAI countersues Apple for stealing trade secrets</b>
-國家：全球｜重要性：10/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）OpenAI countersues Apple for stealing trade secrets
-<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0FibW0xZFFBUlJ2MGJkd0NEcWZtRzkzUkdWcFl1VnlRN2dRMkpjWHpKVXlIekttSno1b1RMeWxJN2dtU0ZlS085Y1ZqTkpfM2Jaci13RUdMNFVPOWtqRldaazVrX25mMExUSkU0SmJRcHJsdnZxMWJXU05MNXFzc211YzlXNzMwRTVUM1k1MW5RQTdHbnRpU1p6Y2hQMFE0UnVBSk45eHg?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets">The Guardian</a>
+<b>1. Funeral held in Gaza for two security staff from Doctors Without Borders killed in Israeli strike</b>
+國家：以色列／加薩｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Funeral held in Gaza for two security staff from Doctors Without Borders killed in Israeli strike
+<a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd19UM1d3dHFXQ1ZyOGUzMFV1UlNHNDlRQTE2cWppTmFfd19UOTlFbWtxZkp6bXpTYTRDdXRXM1dEREhxZXhScER4bUh3MVF2a0xnY0J6QnM5WkpUSm5JaFl0b0s5QkE5OVBTV2dMMFdXU2U2cU1HSU5PeVhaM0QzMm1UZlV4NnpOa3k1RlFRckdmek02R0NDNTRBS0thY3hGUXZackthM2FKZTN4dDlWTjBhLWNaSHk2clkta253MWlUWjQ?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas">France 24</a>
 
-<b>2. Norwegian budget airline Norse Atlantic files for bankruptcy after halting flights</b>
-國家：伊朗｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Norwegian budget airline Norse Atlantic files for bankruptcy after halting flights
-<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQeDRSQ20wRU41S2psU2lPTFhlUWxkSnpEdDc0VVdYdmdVUEhiNTV0cG41bUFRRnZPUU82ZkVSdDQtQlJXV29LMGktU3hIR1lRaHEtdlFOak1va1NlcGZ0S0dMc2I2Nmt5bTdldXRmcl9TZmdBelhNSzZjWXY5emN6WnAzS0RGSmVpd0FOX0w0NkFyTDNIaWdBZkljX2p0alh5LUYzeA?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjF6SXBzRmpCeHczaU9VZnNGczNjcWtlMXNCMUFrTUxfbUViN3cxUXpPbFU0YVRTQzU0aEY5MGdLY1hnU2I1R21jd2tYNnIyLVVLeEtoSEY2WjZKNTE0QkdLWWFzcmkySGFYUWE4Vmh3OVpzLWJ3V25LX18zSUJ4TS1TcExrVFFoUUVvOS13NmF1dUZJWVo1S2hLRlZaNmMzTWh1dDFsTHpXUzlzN2lWQ01sc1VVR0hOUzlZSTJ3?oc=5">Reuters</a>｜<a href="https://www.theguardian.com/business/2026/nov/27/norse-atlantic-airways-files-for-bankruptcy-cancels-all-future-flights">The Guardian</a>
+<b>2. Colorado U.S. House Election Live Results 2026</b>
+國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Colorado U.S. House Election Live Results 2026
+<a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRTNwQ09tSkFSMll0UG5DZGkzV0pzT1N1WFU3XzN5S3lCdFNiS29RR3VPZmpENVNlM2dyaVBzYm83TUV6cGNVeENLZVRUVW9jWlNBV09XZC1neWRac3VTZmIwR3JBQzBXdXQtNU9mU3EyWk01cnd3?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE9HLVhOYUhxMDBrY2F6eUNZNkF3bDItVUNXUjRzZzhva3RBYmdhZmd4TU5McmtONnNjS3hnZ3BIU045MWN6SThBNnd4Vmttd3c5WUlaVzFacFg0V3FmcEJEQUIxaFp3WVFYRHc3MnlzbHhCMlVTVVhjeA?oc=5">AP</a>｜<a href="https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb">The Guardian</a>
 
-<b>3. US disables ship trying to leave Iran, as Tehran vows to confront blockade</b>
-國家：伊朗｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US disables ship trying to leave Iran, as Tehran vows to confront blockade
-<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzhtZElCdnJJN0hCYkdsQ1lTWHc5UDRtNGE4cF9sWE14dlpacmk2blU5cXJMTHp0MGNaMElaQzdSem91dXNpNVRtd1k4ekZza09jVEpubTh3cjlpbE9CNWdMSU1seV9vNDFEeGQ1aDZBY1J1R0JoNVdlcjJaQnlWcU5Ib3ZISHVmNHA4eklQclI2WDIzR0VtNVp0NEJjaDZfcTlKNHRNbW54bGF2TExrR1NaSFJvLUxRcnc?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/us-disables-ship-in-gulf-of-oman-under-iran-blockade/a-80082950?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss">Al Jazeera</a>
+<b>3. Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region</b>
+國家：哥倫比亞｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region
+<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNbEN1VVpjZHU1cXhnSVRVMTZ0X2hLWGpNaVdNSVZSd001ZVZEYVozTFBkRWRNbnpZc0t1b0R2OXd3SmZCbll0RWRFLTZwTU9aUWFVZzh0Z0haZFRET2pxVjdBV2UxMS1jajhabmloODRXUVZKQzNMODlCZ2tlQVg0RmluZldONTlTLXowRk5TeGZSaVNTSmQwTWc2bzVPc2lIUjdIZQ?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region">The Guardian</a>
 
-<b>4. Kenyan starvation cult leader guilty of manslaughter for 123 deaths in latest conviction</b>
-國家：肯亞｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Kenyan starvation cult leader guilty of manslaughter for 123 deaths in latest conviction
-<a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0xwNFVEWnAyNUxEdzNWcUR2X2tPbDZtLTZyTUNKMFY0VlpIaHFMV2ZuT2ZfeEJCcHpjQk9JU1dyeEpRZDZQSnJIbWRGWEZqZEJfQnZyYmNadGJneDNhUnVoUVFYOC1PZXVydXFQOFVvdFVDTjN4QjhhRU5WbTdEZzZCTkFfd2ZtdmZTVWw0YWhhYTFLU05iZUpNMFR3dk9uUXZnLTQxUUxrYW1rM1RBZDBwYk9FWFJscWF2MS1CN2xjY3FYWHc?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths?traffic_source=rss">Al Jazeera</a>
-
-<b>5. Canada’s Supreme Court largely upholds a Quebec ban on religious symbols for public servants</b>
-國家：加拿大｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Canada’s Supreme Court largely upholds a Quebec ban on religious symbols for public servants
-<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOE9BOWJaNlNZVUhPNE90VDU0SDNmbUxQNjZITWlkbEowX3E3d3RaRW1SVXVnbFlhVUh4RmNiUGJmckltOFpvb25PQkV6R05IVnRLNFpCbE1DYTRVenM4Z2I1eWdOeVVJcEdsMlJMYWlIYk4zeFJxYmZYWEI4RTUxNDk5YWxzQVZkdWExcFFkR0xpcUV1b0lMV08tNFlnWG1MZXV1RTZnWGg?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571?maca=en-rss-en-all-1573-rdf">DW</a>
-
-<b>6. Zelenskyy urges US to pressure Putin and questions Trump’s reference to Putin as a ‘friend’</b>
-國家：俄羅斯｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Zelenskyy urges US to pressure Putin and questions Trump’s reference to Putin as a ‘friend’
-<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOZHZncjd6TjJOQy1tZVlWUVowZ0hBY2NWMjN2d1k3WXdzUlB4VUdlbl9kMDdLTnZ2bzY5eGlZUGFNSEQxYVNCaVNRYWlBTkZneUxoZm5ub1Q2MVd3QjFza1BJWWhiWEQ2Tk1aUE1jVlByV0h6NldmUC1NOUQ5WW5ka3pqdUFwaXI1SEd4VzNzUGNoZ2c5WG5Yd3dFeWpyY0taN3c?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/zelenskyy-trump-russia-ukraine-putin-us-friend-6588296">CNA (Channel NewsAsia)</a>
-
-<b>7. Sales for Biden memoir fall far short of books by Obama, Clinton</b>
+<b>4. UK Department for Work and Pensions hit by cyber attack</b>
 國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Sales for Biden memoir fall far short of books by Obama, Clinton
-<a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQMjJ5VGIwN2tfQ3dpMldmb0xJSVdTV09YYXlkQU1qYzVZM3o2RVNMeHk1RXpOazFrZmtiQmNpeXRYdi1IM0JWZ2VtSThYWXV4cWZvUEloMGxlUU55Uk1OTzRKb2J1Mmt2RXRFajVra0NCYUpiMlNycVNkSzRBa2puaWVYSkNhcDJWOTNRRk4xcGdwMWNi?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/us-news/2026/nov/27/biden-promise-me-america-memoir-sales-fall-short">The Guardian</a>
+摘要：（未翻譯）UK Department for Work and Pensions hit by cyber attack
+<a href="https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1">原始新聞</a>｜<a href="https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services">The Guardian</a>
 
-<b>8. UK pensions department hit by &#x27;serious&#x27; cyber incident, minister says</b>
-國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）UK pensions department hit by &#x27;serious&#x27; cyber incident, minister says
-<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNckw3Wmx5TkduWUdyNE9qUS1vMDJLNjZjbnMzUURXdWt2NjdCdFYxWldNekg3WkJORWl1bkRva3BsSDVLN3FldzlQTmNLNnVnbVZrOWVxQ0NyX2N5SWRFaVpJaDBXeTM3Z2NzZDlxTzJaOENxWWZRYkl0VmpwZnFVYlZyYjdSLXg1OGpVNko1UHhKSEhWcDdhb0ZZaHpLdw?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1">Financial Times</a>
+<b>5. MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic</b>
+國家：以色列／加薩｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic
+<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike">The Guardian</a>
 
-<b>9. Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costs</b>
-國家：伊朗｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costs
-<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOUFZ5amdzZG00RTRadGk1NlNDb0JFeTNseGJid3dwNWtNTFBvaVQ1LVdnSUs1Rkk3Uy1tTlNDVVBmMkRkV1QxU3lGcHR2ZzU0bG9PMlM4OXphZHpVVVBXNS14WnRNX2xsWEZrSXV4TjRHUlZFWUlEYldEY1NFZlRqa2xjNUE2T0l5cWJ3MTU4aGo3Qk91WVcwdHdtZWdkTEZ2bWdnUGxrVHdOYmZ4ZDVMOGtWc2U5S2ZuM1FjRQ?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>6. Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands</b>
+國家：阿根廷｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands
+<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHl1djVaZzBicnRRMjRlRWJFaERiMmxLbEU5THhvdnFoazU4VU1wWWlfY1lJMjM1ZThpaG9vR01qTVhEQ1RERENZTzRPeXRnbkQzQ28xNVFtSFFfQkxQQlBnN0d4ZnB2dmtydHVvcXRyeGFjTm1oUC1yWXV3UXM5RGo3bWNwWjJoTkFEZ3BHMUM4cF9ETDA5WEliZGNsN3k1TEE?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal">The Guardian</a>
 
-<b>10. Canada&#x27;s top court upholds Quebec law banning religious symbols in test of unity</b>
-國家：加拿大｜重要性：5/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Canada&#x27;s top court upholds Quebec law banning religious symbols in test of unity
-<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa2xTN3lIM0VNZ0t1dTRlSy13WUo1T0JIek5NZThtRklXazNKZlhyUUN0VWxOOXpRY2drMkFOZXlZd1BFM0FrYWpPQjlnYk1kUzB0dzZVczV4b1B2YjZ2MmtJYXM5dEIwNi1VVW9TcUVGWHRPbUNybDdyV2ZzNTZObm5FQTUwLUt2VjNtOWx4N3c4MDdTZGFvS3VGdHVaSno4aWh6ZzNRRURtNmdTMmxrS1lIdmhTZVdCVWFyak9QY2FjRHJsd1dJWA?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols">The Guardian</a>
+<b>7. An explosion at a school in eastern Afghanistan kills 10, wounds 110</b>
+國家：阿富汗｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）An explosion at a school in eastern Afghanistan kills 10, wounds 110
+<a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzQwcm1zRUVmQVB2b3E5X1Q4RHZxbWRGY1ctOFQwZ1otcC11UUJHM2wyZVBhUGhlTTgxYmt1SFc0N0k1aGlnQmxwVUI4S0dXX3NpdzhXYVg2UTdQc3R2bGNrZFJMempoZ3FTZzFhamFPWGt6TDc4NG5BTElMS3JqSmM4OUVlcFBod09hZnIzcVBwdw?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110">The Guardian</a>｜<a href="https://www.channelnewsasia.com/world/explosion-school-in-eastern-afghanistan-kills-10-wounds-110-6589256">CNA (Channel NewsAsia)</a>
+
+<b>8. Trump-backed World Liberty crypto token falls around 50% overnight</b>
+國家：美國｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Trump-backed World Liberty crypto token falls around 50% overnight
+<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzJSS0dlMkZ1ODhVSENNVFU5bUg2a3hqNno0Zmk0RjVpZnIwcGkzU0tVV3h2dHlfR2xaZTZtMzB6R0Y1VGVVSjctYTg3LWhQMm5XNG8wblhOUlNsUWlmc1dxZFRBMzFXbUU1TFpNNlBkQWVvX1ZQRFVhNndpYWl3dzRERWNfLTFKOTNoUkg2NVFaRkY3MExLNl9Nb0J3YUVSRWtZTzNlTmdaTEFFQ2xLemw3ZHd0VEVfc1E?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html">CNBC</a>
+
+<b>9. Spain to vote in election that could put far right in power for first time since Franco</b>
+國家：西班牙｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Spain to vote in election that could put far right in power for first time since Franco
+<a href="https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco">原始新聞</a>｜<a href="https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss">Al Jazeera</a>
