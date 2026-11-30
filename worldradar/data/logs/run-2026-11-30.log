@@ -1,0 +1,131 @@
+2026-11-30 00:11:23,151 INFO === WORLD RADAR 2026-11-30 開始 ===
+2026-11-30 00:11:24,958 WARNING fetch 失敗 (1/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-11-30 00:11:25,992 WARNING fetch 失敗 (2/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-11-30 00:11:28,029 WARNING fetch 失敗 (3/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-11-30 00:11:28,029 ERROR 來源失敗 NHK WORLD: HTTP Error 404: Not Found
+2026-11-30 00:11:40,017 WARNING fetch 失敗 (1/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2026-11-30 00:11:52,647 WARNING fetch 失敗 (2/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2026-11-30 00:12:06,452 WARNING fetch 失敗 (3/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2026-11-30 00:12:06,452 ERROR 來源失敗 GDELT: HTTP Error 429: Too Many Requests
+2026-11-30 00:12:06,452 INFO 蒐集完成：562 篇，來源成功 12/14
+2026-11-30 00:12:06,570 INFO 事件 267 件，選出 10 則
+2026-11-30 00:12:09,629 WARNING fetch 失敗 (1/1) https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1: HTTP Error 403: Forbidden
+2026-11-30 00:12:09,723 WARNING fetch 失敗 (1/1) https://www.france24.com/en/video/20261129-israel-eisenkot-downplays-unity-governement-opt: HTTP Error 403: Forbidden
+2026-11-30 00:12:10,263 WARNING fetch 失敗 (1/1) https://www.ft.com/content/bba71644-9506-4927-860a-407e9fe9e542?syn-25a6b1a6=1: HTTP Error 403: Forbidden
+2026-11-30 00:12:10,338 WARNING fetch 失敗 (1/1) https://www.france24.com/en/mike-love-a-founding-member-of-the-beach-boys-has-died-at-85: HTTP Error 403: Forbidden
+2026-11-30 00:12:10,778 WARNING fetch 失敗 (1/1) https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defens: HTTP Error 403: Forbidden
+2026-11-30 00:12:11,251 INFO 取得全文：7/10 則
+2026-11-30 00:12:11,404 ERROR AI 分析失敗 (1) Neutral Switzerland votes to ease weapons exports: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:12:18,505 ERROR AI 分析失敗 (2) Neutral Switzerland votes to ease weapons exports: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:12:32,614 ERROR AI 分析失敗 (1) Israel unity government prospect fizzles as Netanyahu-Eisenk: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:12:39,697 ERROR AI 分析失敗 (2) Israel unity government prospect fizzles as Netanyahu-Eisenk: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:12:53,831 ERROR AI 分析失敗 (1) Spain's PM Sanchez concedes defeat in election, EFE reports: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:13:00,964 ERROR AI 分析失敗 (2) Spain's PM Sanchez concedes defeat in election, EFE reports: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:13:15,054 ERROR AI 分析失敗 (1) China responds to Taiwan local elections with new call for ': HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:13:22,135 ERROR AI 分析失敗 (2) China responds to Taiwan local elections with new call for ': HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:13:36,256 ERROR AI 分析失敗 (1) Mike Love, co-founder of Beach Boys and lead singer of ‘Cali: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:13:43,341 ERROR AI 分析失敗 (2) Mike Love, co-founder of Beach Boys and lead singer of ‘Cali: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:13:57,425 ERROR AI 分析失敗 (1) Conservatives and far right lead Pedro Sánchez and allies wi: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:14:04,516 ERROR AI 分析失敗 (2) Conservatives and far right lead Pedro Sánchez and allies wi: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:14:18,602 ERROR AI 分析失敗 (1) Pakistan will send troops to Saudi Arabia to strengthen defe: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:14:25,688 ERROR AI 分析失敗 (2) Pakistan will send troops to Saudi Arabia to strengthen defe: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:14:39,768 ERROR AI 分析失敗 (1) Musk's SpaceX denies report Iran used Starlink against US fo: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:14:46,921 ERROR AI 分析失敗 (2) Musk's SpaceX denies report Iran used Starlink against US fo: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:15:01,020 ERROR AI 分析失敗 (1) Yemen's Houthis say they attacked Saudi Arabia's Jeddah port: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:15:08,099 ERROR AI 分析失敗 (2) Yemen's Houthis say they attacked Saudi Arabia's Jeddah port: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:15:22,186 ERROR AI 分析失敗 (1) SpaceX says Washington Post reporting Iran used Starlink to : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:15:29,320 ERROR AI 分析失敗 (2) SpaceX says Washington Post reporting Iran used Starlink to : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:15:43,405 ERROR AI 摘要失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:15:50,498 ERROR AI 摘要失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:15:57,629 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:16:04,700 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:16:18,794 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:16:25,876 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:16:39,962 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:16:47,060 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Inter
+2026-11-30 00:17:04,192 INFO Telegram 已傳送 3 則
+2026-11-30 00:17:04,194 INFO === 完成，狀態：ok ===

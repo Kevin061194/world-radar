@@ -1,56 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/11/29
-
-今日符合重大新聞標準的事件只有 9 則，系統不會用不重要的新聞湊數。
+日期：2026/11/30
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Funeral held in Gaza for two security staff from Doctors Without Borders killed in Israeli strike</b>
-國家：以色列／加薩｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Funeral held in Gaza for two security staff from Doctors Without Borders killed in Israeli strike
-<a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd19UM1d3dHFXQ1ZyOGUzMFV1UlNHNDlRQTE2cWppTmFfd19UOTlFbWtxZkp6bXpTYTRDdXRXM1dEREhxZXhScER4bUh3MVF2a0xnY0J6QnM5WkpUSm5JaFl0b0s5QkE5OVBTV2dMMFdXU2U2cU1HSU5PeVhaM0QzMm1UZlV4NnpOa3k1RlFRckdmek02R0NDNTRBS0thY3hGUXZackthM2FKZTN4dDlWTjBhLWNaSHk2clkta253MWlUWjQ?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas">France 24</a>
+<b>1. Neutral Switzerland votes to ease weapons exports</b>
+國家：歐盟｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Neutral Switzerland votes to ease weapons exports
+<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxONmdmalRpdXpxLXlVaW5EY1RZZlc1Z0tZY1BhczhiZHMzOE8zM3MtT0ZEN0Z3bFNmWDJqRkRLZjlSZlgxVmowdnBGVk5CYWZFZE5aWkN5WVI0VExjNFlydVp1R0lRNDZVeWZhRTJfazY5RDY2M3hPd1Bnb1EwOHlJbVdhZW16X3FlVVFqLU1RaGZlekc1dmUxQ090YXJ1elU3Z0tLeW5CRjJpVjlZdC02WVJn?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&amp;at_campaign=rss">BBC</a>
 
-<b>2. Colorado U.S. House Election Live Results 2026</b>
-國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Colorado U.S. House Election Live Results 2026
-<a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRTNwQ09tSkFSMll0UG5DZGkzV0pzT1N1WFU3XzN5S3lCdFNiS29RR3VPZmpENVNlM2dyaVBzYm83TUV6cGNVeENLZVRUVW9jWlNBV09XZC1neWRac3VTZmIwR3JBQzBXdXQtNU9mU3EyWk01cnd3?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE9HLVhOYUhxMDBrY2F6eUNZNkF3bDItVUNXUjRzZzhva3RBYmdhZmd4TU5McmtONnNjS3hnZ3BIU045MWN6SThBNnd4Vmttd3c5WUlaVzFacFg0V3FmcEJEQUIxaFp3WVFYRHc3MnlzbHhCMlVTVVhjeA?oc=5">AP</a>｜<a href="https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb">The Guardian</a>
+<b>2. Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement</b>
+國家：以色列／加薩｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement
+<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5">Reuters</a>｜<a href="https://www.france24.com/en/video/20261129-israel-eisenkot-downplays-unity-governement-option">France 24</a>
 
-<b>3. Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region</b>
-國家：哥倫比亞｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region
-<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNbEN1VVpjZHU1cXhnSVRVMTZ0X2hLWGpNaVdNSVZSd001ZVZEYVozTFBkRWRNbnpZc0t1b0R2OXd3SmZCbll0RWRFLTZwTU9aUWFVZzh0Z0haZFRET2pxVjdBV2UxMS1jajhabmloODRXUVZKQzNMODlCZ2tlQVg0RmluZldONTlTLXowRk5TeGZSaVNTSmQwTWc2bzVPc2lIUjdIZQ?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region">The Guardian</a>
+<b>3. Spain&#x27;s PM Sanchez concedes defeat in election, EFE reports</b>
+國家：西班牙｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Spain&#x27;s PM Sanchez concedes defeat in election, EFE reports
+<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVlKampCb0wxclQ1VkZNX0pQNHJpbmVmc0NoaXNNUFNVYVIyajIzS05BSENZVUFHTkNNWi1ZWXlTYnU4c0lEa1kteGtxcEhhRC11RnhpbXNROTltYi1RemFIcGItTUxUUEY1OTZIQjNKbUpCX3RvdFpScF9GWjdqem9CWnpFaC1nUVVzVlEwcWlSNU92REhxRTFBbWlGSEtqSjRfSWp3?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss">Al Jazeera</a>｜<a href="https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html">CNBC</a>
 
-<b>4. UK Department for Work and Pensions hit by cyber attack</b>
-國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）UK Department for Work and Pensions hit by cyber attack
-<a href="https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1">原始新聞</a>｜<a href="https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services">The Guardian</a>
+<b>4. China responds to Taiwan local elections with new call for &#x27;reunification&#x27;</b>
+國家：台灣｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）China responds to Taiwan local elections with new call for &#x27;reunification&#x27;
+<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/bba71644-9506-4927-860a-407e9fe9e542?syn-25a6b1a6=1">Financial Times</a>
 
-<b>5. MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic</b>
-國家：以色列／加薩｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic
-<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike">The Guardian</a>
+<b>5. Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85</b>
+國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85
+<a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNRVVIZGZKRzY4R3FLaDk2M3NvSzhVM0RsX1FVQkhOMnl1XzVLZ3VvLXRUM1BTYk1va0VZT0wxM1h2bTU3ajFrM1NVRzFVOWY5d09YMjNMaW0yZXJFNldNMC0yc0pPWXBDMUNiWjgyMnItUEpoSmYyUXBiY1doVDVFaFFXbXlVQ1VralhGMmZob0ZrWXdaSHIxTUFB?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.france24.com/en/mike-love-a-founding-member-of-the-beach-boys-has-died-at-85">France 24</a>
 
-<b>6. Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands</b>
-國家：阿根廷｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands
-<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHl1djVaZzBicnRRMjRlRWJFaERiMmxLbEU5THhvdnFoazU4VU1wWWlfY1lJMjM1ZThpaG9vR01qTVhEQ1RERENZTzRPeXRnbkQzQ28xNVFtSFFfQkxQQlBnN0d4ZnB2dmtydHVvcXRyeGFjTm1oUC1yWXV3UXM5RGo3bWNwWjJoTkFEZ3BHMUM4cF9ETDA5WEliZGNsN3k1TEE?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal">The Guardian</a>
+<b>6. Conservatives and far right lead Pedro Sánchez and allies with half votes counted in Spain election</b>
+國家：西班牙｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Conservatives and far right lead Pedro Sánchez and allies with half votes counted in Spain election
+<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss">Al Jazeera</a>
 
-<b>7. An explosion at a school in eastern Afghanistan kills 10, wounds 110</b>
-國家：阿富汗｜重要性：5/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）An explosion at a school in eastern Afghanistan kills 10, wounds 110
-<a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzQwcm1zRUVmQVB2b3E5X1Q4RHZxbWRGY1ctOFQwZ1otcC11UUJHM2wyZVBhUGhlTTgxYmt1SFc0N0k1aGlnQmxwVUI4S0dXX3NpdzhXYVg2UTdQc3R2bGNrZFJMempoZ3FTZzFhamFPWGt6TDc4NG5BTElMS3JqSmM4OUVlcFBod09hZnIzcVBwdw?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110">The Guardian</a>｜<a href="https://www.channelnewsasia.com/world/explosion-school-in-eastern-afghanistan-kills-10-wounds-110-6589256">CNA (Channel NewsAsia)</a>
+<b>7. Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks</b>
+國家：巴基斯坦｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks
+<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5">AP</a>｜<a href="https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses">France 24</a>
 
-<b>8. Trump-backed World Liberty crypto token falls around 50% overnight</b>
-國家：美國｜重要性：5/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump-backed World Liberty crypto token falls around 50% overnight
-<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzJSS0dlMkZ1ODhVSENNVFU5bUg2a3hqNno0Zmk0RjVpZnIwcGkzU0tVV3h2dHlfR2xaZTZtMzB6R0Y1VGVVSjctYTg3LWhQMm5XNG8wblhOUlNsUWlmc1dxZFRBMzFXbUU1TFpNNlBkQWVvX1ZQRFVhNndpYWl3dzRERWNfLTFKOTNoUkg2NVFaRkY3MExLNl9Nb0J3YUVSRWtZTzNlTmdaTEFFQ2xLemw3ZHd0VEVfc1E?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html">CNBC</a>
+<b>8. Musk&#x27;s SpaceX denies report Iran used Starlink against US forces</b>
+國家：伊朗｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Musk&#x27;s SpaceX denies report Iran used Starlink against US forces
+<a href="https://www.dw.com/en/musk-s-spacex-denies-report-iran-used-starlink-against-us-forces/a-80093027?maca=en-rss-en-all-1573-rdf">原始新聞</a>｜<a href="https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html">CNBC</a>
 
-<b>9. Spain to vote in election that could put far right in power for first time since Franco</b>
-國家：西班牙｜重要性：5/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Spain to vote in election that could put far right in power for first time since Franco
-<a href="https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco">原始新聞</a>｜<a href="https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss">Al Jazeera</a>
+<b>9. Yemen&#x27;s Houthis say they attacked Saudi Arabia&#x27;s Jeddah port</b>
+國家：葉門｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Yemen&#x27;s Houthis say they attacked Saudi Arabia&#x27;s Jeddah port
+<a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+
+<b>10. SpaceX says Washington Post reporting Iran used Starlink to attack US forces is &#x27;patently false&#x27;</b>
+國家：美國｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）SpaceX says Washington Post reporting Iran used Starlink to attack US forces is &#x27;patently false&#x27;
+<a href="https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/spacex-says-washington-post-reporting-iran-used-starlink-attack-us-forces-patently-false-6591071">CNA (Channel NewsAsia)</a>
