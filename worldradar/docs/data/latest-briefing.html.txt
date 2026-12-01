@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/11/30
+日期：2026/12/01
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Neutral Switzerland votes to ease weapons exports</b>
-國家：歐盟｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Neutral Switzerland votes to ease weapons exports
-<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxONmdmalRpdXpxLXlVaW5EY1RZZlc1Z0tZY1BhczhiZHMzOE8zM3MtT0ZEN0Z3bFNmWDJqRkRLZjlSZlgxVmowdnBGVk5CYWZFZE5aWkN5WVI0VExjNFlydVp1R0lRNDZVeWZhRTJfazY5RDY2M3hPd1Bnb1EwOHlJbVdhZW16X3FlVVFqLU1RaGZlekc1dmUxQ090YXJ1elU3Z0tLeW5CRjJpVjlZdC02WVJn?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+<b>1. Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009</b>
+國家：美國｜重要性：10/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009
+<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVZtcHdSTkEtazkwZDVqTWJYaTJ0UXlXSjhveUQ0R3U1SFpOb1lBaERhWmRZUTlESVlqTVNSZmxwdTBmUG9XdkNpV0hydVN0MXJLZ1dudFFCSHRGRUt6ZjBWNXdNS2Y4WG9CZGwzV3ZuTEdlX3NtNk12THFWT25kbVdJSGR3TkhiUlpmTlpyNWE5MjFvSWdoVHNrZHdIeWk5T3BNR3Zzdw?oc=5">AP</a>｜<a href="https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution">France 24</a>
 
-<b>2. Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement</b>
-國家：以色列／加薩｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement
-<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5">Reuters</a>｜<a href="https://www.france24.com/en/video/20261129-israel-eisenkot-downplays-unity-governement-option">France 24</a>
+<b>2. Board of Peace officials brief Trump and UN on Gaza developments</b>
+國家：以色列／加薩｜重要性：10/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Board of Peace officials brief Trump and UN on Gaza developments
+<a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2dCdkh3Z1QtX3Z1VmE0dWdncFR2U2x5elNrSzNDaE5Cel94U2lSNXc5QVVldFozVmJJaXVMV3BBS0lYM21QNG5CcUp1c2NJLTBqNXNFb3UxRmxXcTZzWnVoa1paZjBrTi1FNFZla3JQTGxCaW1NSWhvRGJkbDVEazIzd2JfQmdqSnA3Mmw1RTU0MlREdERHLTktWXY?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQeF9WWlF0ZldYVml0UDBMUzlCaVMtRkZVbUtGaUdNWGxGcGtfY2ZKVWVXSkRwWXNLd2VJb1I5U0tHZS1UTzRacDlJUHJrZTNMQ0k1WDlpTml6RDJmV0tTU3dWMFU3RkgtdjlHS09sNEp3V1RmOVRTQ0g1cHBlcmZBdlh1Vi1zS3M4RlFjTUI1cXNwU1lCbXVZV2pPNUJ2OXAtc2NUNw?oc=5">AP</a>｜<a href="https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza">France 24</a>
 
-<b>3. Spain&#x27;s PM Sanchez concedes defeat in election, EFE reports</b>
-國家：西班牙｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Spain&#x27;s PM Sanchez concedes defeat in election, EFE reports
-<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVlKampCb0wxclQ1VkZNX0pQNHJpbmVmc0NoaXNNUFNVYVIyajIzS05BSENZVUFHTkNNWi1ZWXlTYnU4c0lEa1kteGtxcEhhRC11RnhpbXNROTltYi1RemFIcGItTUxUUEY1OTZIQjNKbUpCX3RvdFpScF9GWjdqem9CWnpFaC1nUVVzVlEwcWlSNU92REhxRTFBbWlGSEtqSjRfSWp3?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss">Al Jazeera</a>｜<a href="https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html">CNBC</a>
+<b>3. North Korea&#x27;s Kim to make state visit to China as ties deepen, Trump speculation grows</b>
+國家：中國｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）North Korea&#x27;s Kim to make state visit to China as ties deepen, Trump speculation grows
+<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQVlU0akRKLTNoSzJjTS11RG5EQnhDN3BmTjY5ZE9mRVB3WWg4S0Z4dEdOb1RKRFBERUFGVXVhOU5xNFNmc0F2UE5PZFZnVS1kaWFQUUtXM0M1Vk9odVhmRnpPcVMtaVkwSGVPeldaYnp3VHY1aGk0NzlMb1lnVzVyMkxudnZKR3pubEZLYl9ZTHlzNXJkeFFKOFJsM2NJV281RHc?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOWUwtTmhSZXFLMFo2U2hURlFQX0lJcUUxUDFHRGJOeHdZelNkeDcyX0Z5VnVwOGpQdzczT0ZZXy1IcF9GcWpDTlYwLTdaVkRpUmJiSFF4MEtvMURFZ1N1Z0wxVmpFSjlWQzZBRUxHbE54ODBIZm5YY19QTk9xR2E2TEZhaHYxYWNVbUxxdko1VlhpdzdzaUl6NVBGWk5acE5K?oc=5">Reuters</a>｜<a href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&amp;at_campaign=rss">BBC</a>
 
-<b>4. China responds to Taiwan local elections with new call for &#x27;reunification&#x27;</b>
-國家：台灣｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）China responds to Taiwan local elections with new call for &#x27;reunification&#x27;
-<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/bba71644-9506-4927-860a-407e9fe9e542?syn-25a6b1a6=1">Financial Times</a>
+<b>4. Wall Street ends up, led by rebounding Alphabet, other AI stocks</b>
+國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Wall Street ends up, led by rebounding Alphabet, other AI stocks
+<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/wall-street-ends-up-led-rebounding-alphabet-other-ai-stocks-6593946">CNA (Channel NewsAsia)</a>
 
-<b>5. Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85</b>
-國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85
-<a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNRVVIZGZKRzY4R3FLaDk2M3NvSzhVM0RsX1FVQkhOMnl1XzVLZ3VvLXRUM1BTYk1va0VZT0wxM1h2bTU3ajFrM1NVRzFVOWY5d09YMjNMaW0yZXJFNldNMC0yc0pPWXBDMUNiWjgyMnItUEpoSmYyUXBiY1doVDVFaFFXbXlVQ1VralhGMmZob0ZrWXdaSHIxTUFB?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.france24.com/en/mike-love-a-founding-member-of-the-beach-boys-has-died-at-85">France 24</a>
+<b>5. Lebanon arrests former Assad aide over 2013 chemical attack that killed hundreds</b>
+國家：黎巴嫩｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Lebanon arrests former Assad aide over 2013 chemical attack that killed hundreds
+<a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxPN0xhR0pVTmxWZlkxaEViNWFuUXFlbDBpVDh1c2ozcXNUeTNES1pGVWpEM1NIUWlFMXBkbFZ2OEYwb3lCeDc5U3c4ZWozczlTWkgycWwwU1g4WE82ZG94Mm5qMm8tdHpMbTMydnRQMDZyY1RRTE5pM211TnhYTjUyV1Z0ZnZmOEFWeWthRjY5Z2VTTU1NRTNaaE9fY2Y1MmlJb2FfNUctWkNxcmpYMGxLUG13clFUbGVyQlluRGJLNFI4b2ZUN0RqYzlIWjhMcDA?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/assad-al-hassan-syria-lebanon-chemical-attack-6593861">CNA (Channel NewsAsia)</a>
 
-<b>6. Conservatives and far right lead Pedro Sánchez and allies with half votes counted in Spain election</b>
-國家：西班牙｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Conservatives and far right lead Pedro Sánchez and allies with half votes counted in Spain election
-<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss">Al Jazeera</a>
+<b>6. Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks</b>
+國家：敘利亞｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks
+<a href="https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss">Al Jazeera</a>
 
-<b>7. Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks</b>
-國家：巴基斯坦｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks
-<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5">AP</a>｜<a href="https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses">France 24</a>
+<b>7. Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’</b>
+國家：菲律賓｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’
+<a href="https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs">原始新聞</a>｜<a href="https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>8. Musk&#x27;s SpaceX denies report Iran used Starlink against US forces</b>
-國家：伊朗｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Musk&#x27;s SpaceX denies report Iran used Starlink against US forces
-<a href="https://www.dw.com/en/musk-s-spacex-denies-report-iran-used-starlink-against-us-forces/a-80093027?maca=en-rss-en-all-1573-rdf">原始新聞</a>｜<a href="https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html">CNBC</a>
+<b>8. Sarkozy loses appeal against conspiracy conviction, will go to top court</b>
+國家：法國｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Sarkozy loses appeal against conspiracy conviction, will go to top court
+<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOc2N0QXhNR210dGEwUmJORE5yUkNLanRfczMwZ0ZCVWQyM0h3Ty1WYTZQZ2VlSU9oTFN4ODE4SnpQNUFsZnZJVWdidjJCWFRPaUlzZU9KRVBXa2NMVm1XTjdiRkpQWXdBaDJtZWJNWnFzcGJlYjU5VFpkWlZFQkgtN2NBUlhCMTJJY3ZfekpFMEJDWmtqZDdEVnhoMzYwNlNJSEdnLXJmUjlLQk1t?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court">France 24</a>｜<a href="https://www.channelnewsasia.com/world/sarkozy-former-france-president-conviction-6593816">CNA (Channel NewsAsia)</a>
 
-<b>9. Yemen&#x27;s Houthis say they attacked Saudi Arabia&#x27;s Jeddah port</b>
-國家：葉門｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Yemen&#x27;s Houthis say they attacked Saudi Arabia&#x27;s Jeddah port
-<a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+<b>9. Far-right leaders across Europe cheer results of election in Spain and look ahead to 2027 elections</b>
+國家：西班牙｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Far-right leaders across Europe cheer results of election in Spain and look ahead to 2027 elections
+<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQakdCRzJSbmtkOUVZa3ZvQ1o1SW5iT2ZFUFBwVWNjaFNNLVhONzFtUVNXR19OS2w2OGJLZlNiVnA3X0ZNdDZuellvUEVudXZIQ1NOaWowOVh4TFhDTER0YnFjMnhSTk80dDJ4UHc0VFFfeUg4U3JsTUdPcGwwd1BDbjdoSy0?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/tv-shows/the-debate/20261130-spain-after-sanchez-how-far-will-europe-swing-to-the-right">France 24</a>
 
-<b>10. SpaceX says Washington Post reporting Iran used Starlink to attack US forces is &#x27;patently false&#x27;</b>
-國家：美國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）SpaceX says Washington Post reporting Iran used Starlink to attack US forces is &#x27;patently false&#x27;
-<a href="https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/spacex-says-washington-post-reporting-iran-used-starlink-attack-us-forces-patently-false-6591071">CNA (Channel NewsAsia)</a>
+<b>10. US immigration judge rules pro-Palestinian scholar at Georgetown can be deported</b>
+國家：美國｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）US immigration judge rules pro-Palestinian scholar at Georgetown can be deported
+<a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxQd3dyTjdyTUNuSlZWNHJ2dkpzMGZYemU2MFFZSHlpVFE0aGNQX3VwV1UtcmFFOFZwVDFYcXFwR2QzbEU1aWhBMHBxUFNhdVV0UVNuTXQtQ3RmSmlpaUpjWFY2T05vQTFyQ2J6NGxVU0lSMmhuTGhpaDMyY0wxOVpjS29BVFAwSEswaERtRDU4SEdqaVlqTGptQkc2dnQ1QTlRNkl2NXZlcGJ0UXQ1amZLOUM1ajMxUzQtSkJXTzRZZjNBQUNhX24zYXZn?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss">Al Jazeera</a>
