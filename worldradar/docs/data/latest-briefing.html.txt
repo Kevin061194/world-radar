@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/12/01
+日期：2026/12/02
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009</b>
-國家：美國｜重要性：10/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009
-<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVZtcHdSTkEtazkwZDVqTWJYaTJ0UXlXSjhveUQ0R3U1SFpOb1lBaERhWmRZUTlESVlqTVNSZmxwdTBmUG9XdkNpV0hydVN0MXJLZ1dudFFCSHRGRUt6ZjBWNXdNS2Y4WG9CZGwzV3ZuTEdlX3NtNk12THFWT25kbVdJSGR3TkhiUlpmTlpyNWE5MjFvSWdoVHNrZHdIeWk5T3BNR3Zzdw?oc=5">AP</a>｜<a href="https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution">France 24</a>
+<b>1. Warren Buffett, Berkshire Hathaway’s &#x27;Oracle of Omaha&#x27; and billionaire philanthropist, dies at 96</b>
+國家：全球｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Warren Buffett, Berkshire Hathaway’s &#x27;Oracle of Omaha&#x27; and billionaire philanthropist, dies at 96
+<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlhFV1ltakM5OWtsNW5SVVV1LXlaMXhmN25wczl2SlFtVU5oeDVtaFA1azlYYi11emk4SnB1MkhJTlBUem5ubkJveXYxVDlKd0lqZGwyNFVIQVgtbXhKOHpqTGFoQ3AtbGFobV9GMzlqeHZIZFhfT0ZPUlcyZDJ5TG9LVmxMMk4zR1ZmNWxDOHdrMTI4VDFZVnpQd09BRUFfMUFEYzNlWl81LWtYVHByUDFWLVhUZldU?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOUm5NWmJHNmVJMUFyTjZDTGx2MjBManBsUTB0UG4zQkdrbVY1VklvYURLVGtwTEEyeUota3R6d0l3d2JDNHBDVnFuZVR6anQzdURMbTc0NzBsNGhMZ3FMUlI1aGdrX2FfdHo3eEdTeFJSQmxYcGxUWjZUdmgyaUliVlpZQ0VOUVk5bkVQejh1QUlaaUxvNURka2U4QW5BOTRUeS1tMU1FZDhmYUtLN3JqYzJRTjFLdw?oc=5">Reuters</a>｜<a href="https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>2. Board of Peace officials brief Trump and UN on Gaza developments</b>
-國家：以色列／加薩｜重要性：10/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Board of Peace officials brief Trump and UN on Gaza developments
-<a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2dCdkh3Z1QtX3Z1VmE0dWdncFR2U2x5elNrSzNDaE5Cel94U2lSNXc5QVVldFozVmJJaXVMV3BBS0lYM21QNG5CcUp1c2NJLTBqNXNFb3UxRmxXcTZzWnVoa1paZjBrTi1FNFZla3JQTGxCaW1NSWhvRGJkbDVEazIzd2JfQmdqSnA3Mmw1RTU0MlREdERHLTktWXY?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQeF9WWlF0ZldYVml0UDBMUzlCaVMtRkZVbUtGaUdNWGxGcGtfY2ZKVWVXSkRwWXNLd2VJb1I5U0tHZS1UTzRacDlJUHJrZTNMQ0k1WDlpTml6RDJmV0tTU3dWMFU3RkgtdjlHS09sNEp3V1RmOVRTQ0g1cHBlcmZBdlh1Vi1zS3M4RlFjTUI1cXNwU1lCbXVZV2pPNUJ2OXAtc2NUNw?oc=5">AP</a>｜<a href="https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza">France 24</a>
+<b>2. Warren Buffett, America’s legendary investor, dies at 96</b>
+國家：全球｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Warren Buffett, America’s legendary investor, dies at 96
+<a href="https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1">原始新聞</a>｜<a href="https://www.dw.com/en/legendary-investor-warren-buffett-dead-at-96/a-80112756?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.france24.com/en/economy/20261201-warren-buffett-legendary-investor-former-berkshire-hathaway-ceo-dies-96">France 24</a>
 
-<b>3. North Korea&#x27;s Kim to make state visit to China as ties deepen, Trump speculation grows</b>
+<b>3. Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says</b>
+國家：以色列／加薩｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says
+<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNcm1mZUEySS1UY1hfRUVBSWg2Q0dFdHprZWFqMERxVlZWMVV4N3YzUC1FSGpFZEg4YjBRUGJqR3U2S0MxVmVmM0hvMFRNTW1fOXQtcUdhTHhWMHJhNG1yLVZMVW9KVHRpTXdrLTJtalgyWFU1V0N6Q3FYSmVub3cwSWY1eVR4X1BPTDd5VE9BWnYxOTVtaDZFeDkxdmFpZw?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxORDVTWEpXWU04ZzBIb1B5YmNhZUY4YUxBaU52N1Y4VVB0Rm8xb1R3TG81SjRLM3JoNXVXX2JiSzAzWmpEcE5sSm1Wdko0cFdibTVpdEU5LTFjM1Rvbk5jZ3lfZTlYeF9zWG4tR1hfOFAtQ0FLd09JNHlvb29TTlVEREZVa1YyTE5rS2JSaGRTMHNmaDBONEExcVlMWEJQTGxheGlrXzVqT0FyWnZQbExjX3A1UldrdWROX3Vvb1FHcXcxUDMxTm9UMDFvaw?oc=5">Reuters</a>｜<a href="https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+
+<b>4. North Korean leader Kim makes first state visit to China after 15 years in power</b>
+國家：中國｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）North Korean leader Kim makes first state visit to China after 15 years in power
+<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxNaW9ZYWlzamM4anBRaUs4eU5KZ2NCbmJRemFMaWlsM3VZeEZoMC1aOEFlRDIySTBaTnlVU2RDSkxVUHJ5WWp2ZTc3Und0QWczaGJwVjZpaW1nck1tSGhGUGxQZmpHck5EZ3pNcUxHTHdRQXJrazE1ZTkyUHQyaWRCZU5RQlJUeEFVc2FsT0J4RFlydkpjMzhWVG9Ud3ptX0pxdkRKclNkOFNGb1lIN2FLa3RlcGxLSThwNm1KaDM0Yw?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.france24.com/en/video/20261201-north-korea-s-kim-meets-xi-on-china-state-visit">France 24</a>
+
+<b>5. Russian attack damages UK ambassador&#x27;s residence in Kyiv, no injuries</b>
+國家：俄羅斯｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Russian attack damages UK ambassador&#x27;s residence in Kyiv, no injuries
+<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSnZkd2VBZ0N6Z2wtVlludFNyTWIydndENDZRSFVoSGpkVFlCQ0FIVmp1U1Z6QUtiMUlqRkVraDUwbC0wNzlhMlBjRUJ0cmpFUGR2VlRSdzlwdHE5TVJuYzk4ZTB1RFp1Z1kwV3d5dzlpd0gyY2sxWmhNVkVFeDZHUXlTUHJyYS1TUUZVQk92Y200TFJYczFWbjdFdGZ4NWVYLXVsSmlDRUs0UQ?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/80f063e7-311d-4253-8e23-77999f8a8084?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates">The Guardian</a>
+
+<b>6. Nvidia&#x27;s Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy</b>
 國家：中國｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）North Korea&#x27;s Kim to make state visit to China as ties deepen, Trump speculation grows
-<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQVlU0akRKLTNoSzJjTS11RG5EQnhDN3BmTjY5ZE9mRVB3WWg4S0Z4dEdOb1RKRFBERUFGVXVhOU5xNFNmc0F2UE5PZFZnVS1kaWFQUUtXM0M1Vk9odVhmRnpPcVMtaVkwSGVPeldaYnp3VHY1aGk0NzlMb1lnVzVyMkxudnZKR3pubEZLYl9ZTHlzNXJkeFFKOFJsM2NJV281RHc?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOWUwtTmhSZXFLMFo2U2hURlFQX0lJcUUxUDFHRGJOeHdZelNkeDcyX0Z5VnVwOGpQdzczT0ZZXy1IcF9GcWpDTlYwLTdaVkRpUmJiSFF4MEtvMURFZ1N1Z0wxVmpFSjlWQzZBRUxHbE54ODBIZm5YY19QTk9xR2E2TEZhaHYxYWNVbUxxdko1VlhpdzdzaUl6NVBGWk5acE5K?oc=5">Reuters</a>｜<a href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+摘要：（未翻譯）Nvidia&#x27;s Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy
+<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/nvidia-s-huang-did-not-believe-affair-was-with-chinese-spy/a-80108925?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html">CNBC</a>
 
-<b>4. Wall Street ends up, led by rebounding Alphabet, other AI stocks</b>
-國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Wall Street ends up, led by rebounding Alphabet, other AI stocks
-<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/wall-street-ends-up-led-rebounding-alphabet-other-ai-stocks-6593946">CNA (Channel NewsAsia)</a>
+<b>7. US Senate Democrats choose Schumer for majority leader, Punchbowl News reports</b>
+國家：全球｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）US Senate Democrats choose Schumer for majority leader, Punchbowl News reports
+<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPRERvZE9FaEVrUDRDcDg4Q19STEY3dmNVNmZiQ0pDanhpa3d0MGMwRDN4azQ2WXUtLU9Hbjc3aXpleWM5aUpzZllCZEQ3RjF4YVNfS3NXSzNSVzNua055OTVQODR6dG8xVVJjdnAta2gtTW1nampnU1l1QU5TX3NudGFOemdkdmFBUTZkZE8yQWF5TU1seXZva2IxZjNVaDBTTEdqUXozeUFOY2doNDRXQ1d5WnFOQ1JRVEE?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/1/who-is-chuck-schumer-us-senate-majority-leader?traffic_source=rss">Al Jazeera</a>｜<a href="https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html">CNBC</a>
 
-<b>5. Lebanon arrests former Assad aide over 2013 chemical attack that killed hundreds</b>
-國家：黎巴嫩｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Lebanon arrests former Assad aide over 2013 chemical attack that killed hundreds
-<a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxPN0xhR0pVTmxWZlkxaEViNWFuUXFlbDBpVDh1c2ozcXNUeTNES1pGVWpEM1NIUWlFMXBkbFZ2OEYwb3lCeDc5U3c4ZWozczlTWkgycWwwU1g4WE82ZG94Mm5qMm8tdHpMbTMydnRQMDZyY1RRTE5pM211TnhYTjUyV1Z0ZnZmOEFWeWthRjY5Z2VTTU1NRTNaaE9fY2Y1MmlJb2FfNUctWkNxcmpYMGxLUG13clFUbGVyQlluRGJLNFI4b2ZUN0RqYzlIWjhMcDA?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/assad-al-hassan-syria-lebanon-chemical-attack-6593861">CNA (Channel NewsAsia)</a>
+<b>8. Ford to end a century of auto production in Germany citing high costs and Chinese competition</b>
+國家：德國｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Ford to end a century of auto production in Germany citing high costs and Chinese competition
+<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0pPX2FmdmNpdFdDNGgtMmEwaEw3YzhkUEhTLWVfNVV3anhCcV9tb3MzWS1xQXR3aVI5NzFOa0JndjJDbTBIblhiR09QeE9TWjVPTXNaanJGaG5hM1djQXFSQ3V4ODJwTnl4RjduUm1kM0EwZExmRDJ0TnlycGIyMGs5elZ1LVkwR3ctZl9EdTZ5VlM2MTRFOXAxalJnVXp5ZkNTN1ZtODQyRFZsNmJVZVE1WQ?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQSGZmUTc2SGYzeXN6cHJXOWJsaTcxUS1wOXpwM1l5NDNwYlVXWFYzSDRRalBzYUtLelFZS25rRmF2QTRQVWhqTkpNUWdrWGs3dDdkX08yOUZkMXZGVmhmZVFNeXZVUjd1RXd4aXllODV0S0VOdDFiY0FsRUZvWkVFNVlYNjJXWDlkZmVFLVAwcVJyTTZyX05vNy12QjBBQ0ZvNnpvNlJR?oc=5">AP</a>｜<a href="https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&amp;at_campaign=rss">BBC</a>
 
-<b>6. Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks</b>
-國家：敘利亞｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks
-<a href="https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss">Al Jazeera</a>
+<b>9. Sandra Bullock, Brian Cox and others pay tribute to Oscar winner Michael Caine after his death at 93</b>
+國家：英國｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Sandra Bullock, Brian Cox and others pay tribute to Oscar winner Michael Caine after his death at 93
+<a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxNMGNWaWU0amVwTHd0cmNyUHJfZ3AzWkNoOHY1QUplcFJxQldyVFB4US1NajZIQnJvMXRva3NmbmZPUXhzZlJ6ZHU1MGFtd3ZZNWVvV0hHWFdEVFlqRHlDWThYcGVGRElGMnhwcno2OHM0U3J3RXhCRlFyVF9nYkUwSE1HSG1UUQ?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/film/2026/dec/01/michael-caine-tributes">The Guardian</a>｜<a href="https://www.dw.com/en/oscar-winner-michael-caine-dies-aged-93/a-80110632?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>7. Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’</b>
-國家：菲律賓｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’
-<a href="https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs">原始新聞</a>｜<a href="https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf">DW</a>
-
-<b>8. Sarkozy loses appeal against conspiracy conviction, will go to top court</b>
-國家：法國｜重要性：5/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Sarkozy loses appeal against conspiracy conviction, will go to top court
-<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOc2N0QXhNR210dGEwUmJORE5yUkNLanRfczMwZ0ZCVWQyM0h3Ty1WYTZQZ2VlSU9oTFN4ODE4SnpQNUFsZnZJVWdidjJCWFRPaUlzZU9KRVBXa2NMVm1XTjdiRkpQWXdBaDJtZWJNWnFzcGJlYjU5VFpkWlZFQkgtN2NBUlhCMTJJY3ZfekpFMEJDWmtqZDdEVnhoMzYwNlNJSEdnLXJmUjlLQk1t?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court">France 24</a>｜<a href="https://www.channelnewsasia.com/world/sarkozy-former-france-president-conviction-6593816">CNA (Channel NewsAsia)</a>
-
-<b>9. Far-right leaders across Europe cheer results of election in Spain and look ahead to 2027 elections</b>
-國家：西班牙｜重要性：5/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Far-right leaders across Europe cheer results of election in Spain and look ahead to 2027 elections
-<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQakdCRzJSbmtkOUVZa3ZvQ1o1SW5iT2ZFUFBwVWNjaFNNLVhONzFtUVNXR19OS2w2OGJLZlNiVnA3X0ZNdDZuellvUEVudXZIQ1NOaWowOVh4TFhDTER0YnFjMnhSTk80dDJ4UHc0VFFfeUg4U3JsTUdPcGwwd1BDbjdoSy0?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/tv-shows/the-debate/20261130-spain-after-sanchez-how-far-will-europe-swing-to-the-right">France 24</a>
-
-<b>10. US immigration judge rules pro-Palestinian scholar at Georgetown can be deported</b>
-國家：美國｜重要性：5/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US immigration judge rules pro-Palestinian scholar at Georgetown can be deported
-<a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxQd3dyTjdyTUNuSlZWNHJ2dkpzMGZYemU2MFFZSHlpVFE0aGNQX3VwV1UtcmFFOFZwVDFYcXFwR2QzbEU1aWhBMHBxUFNhdVV0UVNuTXQtQ3RmSmlpaUpjWFY2T05vQTFyQ2J6NGxVU0lSMmhuTGhpaDMyY0wxOVpjS29BVFAwSEswaERtRDU4SEdqaVlqTGptQkc2dnQ1QTlRNkl2NXZlcGJ0UXQ1amZLOUM1ajMxUzQtSkJXTzRZZjNBQUNhX24zYXZn?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss">Al Jazeera</a>
+<b>10. Warren Buffett, investing titan who appealed to the masses, dies at 96</b>
+國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Warren Buffett, investing titan who appealed to the masses, dies at 96
+<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPazVtUmdVX21SUkZxUzBrb096M2hMMUFwNk5fV29maElLSENEakZPZ0RNUy16UG1jcVo4QlZqcXA2bDhnZVdBSDNvOUVzUkoyelRiRkpCUFJ4TzMtZTZrRGRMRVJYQ2V2U2swWXVwSDdxYWc5Zkk3MTNSX1lUaFJGZzUyYWFmSlU2c0U2dng0aXAwQW8wcW5WQTd4NXNZbGsxSmYwN1Q3WnczaFFEanpKMklacXI?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html">CNBC</a>｜<a href="https://www.channelnewsasia.com/business/warren-buffett-investing-titan-who-appealed-masses-dies-96-6597636">CNA (Channel NewsAsia)</a>
