@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/12/05
+日期：2026/12/06
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood</b>
-國家：全球｜重要性：10/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood
-<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxORTJnc1gtWkhjLUN0WEp0SEl3VzNEdDVvMkF0MGdVYVRWYWZkeVFUWGVEYWZ5Z0pBMGZ6RTlmVlU5U2xNZVBnZjk2SS1IeHRndEhrd3hpOXEwcWo5YUctM29fN3RwY0YtNUQ1SURNb21Id1RwbTQ2bURzWHNGWmwtb3A2U09UVFN4eXNCNUNHeUhzdjlBcDlGeHYtbl9OZw?oc=5">Reuters</a>｜<a href="https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+<b>1. Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people</b>
+國家：全球｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people
+<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5">AP</a>｜<a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss">BBC</a>
 
-<b>2. Takeaways from Nvidia CEO Jensen Huang&#x27;s grilling by US senators</b>
-國家：美國｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Takeaways from Nvidia CEO Jensen Huang&#x27;s grilling by US senators
-<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.channelnewsasia.com/world/nvidia-control-failures-jensen-huang-6606291">CNA (Channel NewsAsia)</a>
-
-<b>3. US F-16 fighter jet goes down near Iran, Trump says pilot &#x27;in great shape&#x27;</b>
+<b>2. US pilot rescued after F-16 fighter jet downed near Iran</b>
 國家：伊朗｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US F-16 fighter jet goes down near Iran, Trump says pilot &#x27;in great shape&#x27;
-<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf">DW</a>
+摘要：（未翻譯）US pilot rescued after F-16 fighter jet downed near Iran
+<a href="https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz">France 24</a>
 
-<b>4. Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified info</b>
+<b>3. Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary</b>
 國家：美國｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified info
-<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHB4VmRTYjlDYXRFeDNLVWRVRXV6c1VJcExpY3lpTy1FT0F4TFBSbE1QNldYZFNSY01KSmJTbXVXV2FhNkxFLW9uWW81US1fRE9qb3VOcFd3Y21pODFVWlBNSlFPeHdWSDRwVVZuWWNESmdrS2tySXFlQ1FQV19xdXVFb3VqUnVJY0V1R3pobXV6TTc3QlFfMFkyQThnZnVtNnFEQ3ZaNA?oc=5">AP</a>｜<a href="https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+摘要：（未翻譯）Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary
+<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPaXJ2blZWamxoZVA0Qy14VF9ERTB2Q3l1ekdzRG5LZlpPUldrTGtRYXNQRWpEbUNBRkJOMHJScmt0SzFCMlJiVzZxdWtHZ3RtekpjT0R0Nk53TEpoajdzUmJPeXVua00tRzVtaHoyWVBjaFhYM3RMWW5wQ0JfLVFoOVFwYV8xSDZVR1ZpdVNSbFVwdGk4eTlkUlNGSQ?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5">Reuters</a>｜<a href="https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
 
-<b>5. Trump renames California national forest after John Wayne days after airport removal</b>
-國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump renames California national forest after John Wayne days after airport removal
-<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2c0RlZxaDRWS0F1ME1RZ1p5aVhDYmlyOFhSdjVvcWQ1RGg1OV9URkxENmFBcE9fdTl6R0F4TWxKUl9WZ1BZQW5IVUZmUzJxZXI0T0ZvM0dmbXZWNExRQS1NU0tJUUVzVU1ybmdDbUNSQzlmaWVnSFdMSzduWWJuNmdYOW55VXMzZmY4Qjc2Z3lDVHNPR2E4bGhJUFQ3VzlBWUVhWnRn?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVdibFI1d1lFZFBRREhzVnJ0R0lMNE9mRFgtU2lGa0g5Yzl1eWVGNDMxNFRhOUZfMmZJd09pTTdFbnpvb2JxY0FWd1A2akdDSHUwT2Z6NURndTlLZnBIM2lvNHU2WGlmb0Zad3NsMGtIX0xrQUwwUkZVR3hPUlFRSzl3RHJwZE1hdUNLYkJ1Q01Jd3VKVV9vU09PcFlqQUotNTZyb2JncktZS29Jc3VxeTE4SHl4eHZYS2l3Tw?oc=5">Reuters</a>｜<a href="https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county">The Guardian</a>
+<b>4. UK spy chief warns over Russian use of AI for ‘cognitive warfare’</b>
+國家：俄羅斯｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）UK spy chief warns over Russian use of AI for ‘cognitive warfare’
+<a href="https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1">原始新聞</a>｜<a href="https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning">The Guardian</a>
 
-<b>6. Judge allows Trump to close — but not immediately demolish — Kennedy Center</b>
-國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Judge allows Trump to close — but not immediately demolish — Kennedy Center
-<a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHUyRy1LUUJ1bENyd2hfYi1RSFFFeUhfRFNneVNGRGZZRmNCVmRvRHdzbVo2RkFZa1ZzNzNQNnJoT0J0UEswX0hWWTI2QmloWTBZZ1JMR3cyXzl6aDh2MEN2QVZfNS1wcG0yRTVlOEtneTRfT3k5YU9lelFpS1NpSV9mdVdaTGVsa3ZrN1QwVEc?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNeC1aQ0tVLVFBMldtYTNMcGR3dUUyLXI1V2ZlcjhOVHRIVFVlQnpuMVgtNjJaOTYtYUtxMUZ0ZTg0S0F6RDR0SHdld0g1MVBJX2E5YWkxX3RVLUd2eXFPR1FNT2pzb1R5MjdjdUQ5WkZ0OFg4OW9pUFd2RjViOFNyYmxuZFUwaEVUMXpJY0JZUEZqczhmSVlz?oc=5">Reuters</a>｜<a href="https://www.channelnewsasia.com/world/federal-judge-allows-trump-close-not-immediately-demolish-kennedy-center-6605781">CNA (Channel NewsAsia)</a>
-
-<b>7. Google, Mozilla move to ditch widely used cryptographic standard after NSA warning</b>
-國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Google, Mozilla move to ditch widely used cryptographic standard after NSA warning
-<a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlhrUk1LMmZsTE0zbDVVZzQzNlhRTmVBNE5QVkVnd3VlS1RCSXBKYnRhOXlnUGhmWWpzWGZhajRzM0JXOUVrM19uVnJCeVp3aWJkR2xTM1N4NVpuZHdLSktiOXRfaWhXX1RLVE5sTVZLbks4OU5aSEt2UWt4UWtIWEJzZ2t2alV3eXJTUHlBd1VhZnlQSU1EMVJKeVdlc0hhTXBOVFpUdG1aZ1EtaGlONHk5Z1pwSWd6RW85RUxudnZOVlk?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-6606301">CNA (Channel NewsAsia)</a>
-
-<b>8. Russia complains to UK and France over alleged Macron-Burnham transcript branded as a fake</b>
-國家：法國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Russia complains to UK and France over alleged Macron-Burnham transcript branded as a fake
-<a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQRklSaFY4UmkyZ0NyY0kwdC1XNURmX3p1YzJGWVo3eVQzNHBHMjJQSkszel9SdGpkd0VYTHdsZWZIc2NwY1YzNHlEZXdZQlJRYkJLaUpiclRCc0IxVWp1dXNVTTRYbmZyZDRfWWJlMk9IWG1pdGNvTWpveEVXYVB5bFE5Qm9uOFhVU05kQk1weGtxbTdObTNKUkpySDNHcEg0U28yMnd0bkN2MkVsN1ZGMQ?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake">France 24</a>
-
-<b>9. Jensen Huang’s closed-door House testimony: five takeaways</b>
-國家：中國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Jensen Huang’s closed-door House testimony: five takeaways
-<a href="https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html">CNBC</a>
-
-<b>10. Militants attack Barrick gold mine in Pakistan, take foreign hostages</b>
+<b>5. Three foreigners among eight killed in militant attack on Pakistan mine</b>
 國家：巴基斯坦｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Militants attack Barrick gold mine in Pakistan, take foreign hostages
-<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss">Al Jazeera</a>
+摘要：（未翻譯）Three foreigners among eight killed in militant attack on Pakistan mine
+<a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf">DW</a>
+
+<b>6. Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says</b>
+國家：俄羅斯｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says
+<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-6607396">CNA (Channel NewsAsia)</a>
+
+<b>7. Surfer killed in shark attack in Australia&#x27;s New South Wales</b>
+國家：澳洲｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Surfer killed in shark attack in Australia&#x27;s New South Wales
+<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQVGUzX201SEtHcE11NWFKclRWZGthQUpLYjlNN0NNYVl4SkFjQkJMWV9nbXZxdmNpa3V0VVRPRURJWFA5MU5aRzJtMjhUM3BjZ3k3dGxnYmhLLTR5NENZUHVfdnBWVkoxS3M2U3ZWbXRwdmV1cnpWNnBTZUpReklwXzNmWjE1QnlsSTlKLXBMRjEySGk4NjlNa045SW5DWFRNVHlVaEMzWE1FQW83?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf">DW</a>
+
+<b>8. New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway</b>
+國家：中國｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway
+<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzR2Q09Qdmk4RFhDdjlaZGsxTlR3U0p5YU5za2cwa2JZQWczN0VZbUFpNUNTSTI3QjhPa1YtekgwX3hzeFpnQTlaWDNBUlRCLXlPX2xKSllmT2hfQlpPZDZtT09rdFdPSWVSMENFVDN3VHFGMUdkZ2VONGpEQ1ZIYWM2dXI0ckxuX1ljVUJaS1ZXZnJzcllFUQ?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss">Al Jazeera</a>
+
+<b>9. Iran says 5 tankers &#x27;struck by explosions&#x27; in Strait of Hormuz</b>
+國家：伊朗｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Iran says 5 tankers &#x27;struck by explosions&#x27; in Strait of Hormuz
+<a href="https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss">Al Jazeera</a>
+
+<b>10. As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?</b>
+國家：伊朗｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?
+<a href="https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how">aljazeera.com</a>
