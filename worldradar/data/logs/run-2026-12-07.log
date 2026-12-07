@@ -1,0 +1,133 @@
+2026-12-07 04:23:20,855 INFO === WORLD RADAR 2026-12-07 開始 ===
+2026-12-07 04:23:23,221 WARNING fetch 失敗 (1/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-12-07 04:23:24,285 WARNING fetch 失敗 (2/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-12-07 04:23:26,344 WARNING fetch 失敗 (3/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-12-07 04:23:26,344 ERROR 來源失敗 NHK WORLD: HTTP Error 404: Not Found
+2026-12-07 04:23:38,859 WARNING fetch 失敗 (1/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2026-12-07 04:23:51,285 WARNING fetch 失敗 (2/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2026-12-07 04:24:04,905 WARNING fetch 失敗 (3/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2026-12-07 04:24:04,905 ERROR 來源失敗 GDELT: HTTP Error 429: Too Many Requests
+2026-12-07 04:24:04,905 INFO 蒐集完成：577 篇，來源成功 12/14
+2026-12-07 04:24:04,991 INFO 事件 311 件，選出 10 則
+2026-12-07 04:24:09,549 WARNING fetch 失敗 (1/1) https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-: HTTP Error 403: Forbidden
+2026-12-07 04:24:10,610 WARNING fetch 失敗 (1/1) https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1: HTTP Error 403: Forbidden
+2026-12-07 04:24:10,795 WARNING fetch 失敗 (1/1) https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1: HTTP Error 403: Forbidden
+2026-12-07 04:24:10,843 WARNING fetch 失敗 (1/1) https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-mil: HTTP Error 403: Forbidden
+2026-12-07 04:24:11,006 WARNING fetch 失敗 (1/1) https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6: HTTP Error 403: Forbidden
+2026-12-07 04:24:11,081 WARNING fetch 失敗 (1/1) https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-u: HTTP Error 403: Forbidden
+2026-12-07 04:24:13,021 WARNING fetch 失敗 (1/1) https://www.france24.com/en/asia-pacific/20261207-malaysia-begins-second-round-of-migrant-: HTTP Error 403: Forbidden
+2026-12-07 04:24:13,490 INFO 取得全文：8/10 則
+2026-12-07 04:24:13,635 ERROR AI 分析失敗 (1) Israel's Eisenkot announces new government, set to unseat Ne: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:24:20,732 ERROR AI 分析失敗 (2) Israel's Eisenkot announces new government, set to unseat Ne: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:24:34,836 ERROR AI 分析失敗 (1) Israeli military kills chief of Hamas' armed wing in Gaza st: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:24:41,937 ERROR AI 分析失敗 (2) Israeli military kills chief of Hamas' armed wing in Gaza st: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:24:56,058 ERROR AI 分析失敗 (1) US military kills 2 in strike on alleged drug boat in Caribb: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:25:03,167 ERROR AI 分析失敗 (2) US military kills 2 in strike on alleged drug boat in Caribb: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:25:17,257 ERROR AI 分析失敗 (1) Senate Democratic leader Chuck Schumer won't run in 2028, en: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:25:24,354 ERROR AI 分析失敗 (2) Senate Democratic leader Chuck Schumer won't run in 2028, en: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:25:38,468 ERROR AI 分析失敗 (1) US stocks begin 23-hour trading in new era for Wall Street: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:25:45,586 ERROR AI 分析失敗 (2) US stocks begin 23-hour trading in new era for Wall Street: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:25:59,692 ERROR AI 分析失敗 (1) Riyadh's iconic Faisaliah Tower struck by drone in Houthi at: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:26:06,798 ERROR AI 分析失敗 (2) Riyadh's iconic Faisaliah Tower struck by drone in Houthi at: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:26:20,921 ERROR AI 分析失敗 (1) Israel’s Eisenkot says he can form government: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:26:28,033 ERROR AI 分析失敗 (2) Israel’s Eisenkot says he can form government: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:26:42,133 ERROR AI 分析失敗 (1) President Adama Barrow secures controversial third term in G: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:26:49,237 ERROR AI 分析失敗 (2) President Adama Barrow secures controversial third term in G: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:27:03,342 ERROR AI 分析失敗 (1) Search for missing MH370 plane resumes, families say: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:27:10,450 ERROR AI 分析失敗 (2) Search for missing MH370 plane resumes, families say: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:27:24,554 ERROR AI 分析失敗 (1) Malaysia begins second round of migrant repatriations to war: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:27:31,699 ERROR AI 分析失敗 (2) Malaysia begins second round of migrant repatriations to war: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:27:45,795 ERROR AI 摘要失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:27:52,912 ERROR AI 摘要失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:27:59,995 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:28:07,122 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:28:21,222 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:28:28,316 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:28:42,460 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:28:49,541 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-07 04:29:07,299 INFO Telegram 已傳送 3 則
+2026-12-07 04:29:07,301 INFO === 完成，狀態：ok ===

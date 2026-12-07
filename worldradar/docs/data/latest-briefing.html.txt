@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/12/06
+日期：2026/12/07
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people</b>
+<b>1. Israel&#x27;s Eisenkot announces new government, set to unseat Netanyahu</b>
+國家：以色列／加薩｜重要性：10/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Israel&#x27;s Eisenkot announces new government, set to unseat Netanyahu
+<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates">The Guardian</a>｜<a href="https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu">France 24</a>
+
+<b>2. Israeli military kills chief of Hamas&#x27; armed wing in Gaza strike</b>
+國家：以色列／加薩｜重要性：10/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Israeli military kills chief of Hamas&#x27; armed wing in Gaza strike
+<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNU09hcl9Ga3JMVDQ0RmFnMU9kdzJNNlBXdnJWWmhsMHdvUzRmVEVHZTh4UVF5VHE2bVNXZXVXSjNqcV9iNnAxSHpSUi1sU25BbHhzdmxFYUtOcmhkTU4xRkwwaS1kYTVZeV9EdVJYaE5lenJud1pHaTdaODRlQWVWOWFtZm55Qy1ROUplTS14SDdtdXBVR1QtOFZjLXlRWXZac1Fua01zdw?oc=5">AP</a>｜<a href="https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+
+<b>3. US military kills 2 in strike on alleged drug boat in Caribbean</b>
+國家：美國｜重要性：10/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）US military kills 2 in strike on alleged drug boat in Caribbean
+<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTB6cGc1aHR3SklrVk1jM2g2V0JuRTJuRVVPWkRpWmQzMFJZNVdPYlhjNmtqall5T2dic1ktbHh6aWlLQklJbWNEaDYyaWRYaGh3ZUU5dXpxZHhHQk93ZUVNNjlQWkdCN3ZleEgtc1ZYbTA3bm10X0dtNTlfN0lTRTQ0N1d1RTU4NkpUUng4YklFU2NTYWpxdkJMUQ?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean">The Guardian</a>
+
+<b>4. Senate Democratic leader Chuck Schumer won&#x27;t run in 2028, ending a career that&#x27;s shaped his party</b>
+國家：美國｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Senate Democratic leader Chuck Schumer won&#x27;t run in 2028, ending a career that&#x27;s shaped his party
+<a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhvaXhBd3BJTURkUlZ5cE4zOE1IbmVBWmFINzNsV2JMb1V2UGFQbk9CNms1YVVPY2hzWF85M2MteTF4TEhnX2ZqOHg3V0g4ZnQ4eWNMY3UzcTN6Z3NGU2gwZkNoaGVfUC1WUW84VWJ2YmtuQ0Fpajd4NFN5N3o5Vl9kUEZDU2t3eUE?oc=5">AP</a>｜<a href="https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+
+<b>5. US stocks begin 23-hour trading in new era for Wall Street</b>
 國家：全球｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people
-<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5">AP</a>｜<a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+摘要：（未翻譯）US stocks begin 23-hour trading in new era for Wall Street
+<a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
 
-<b>2. US pilot rescued after F-16 fighter jet downed near Iran</b>
-國家：伊朗｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US pilot rescued after F-16 fighter jet downed near Iran
-<a href="https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz">France 24</a>
+<b>6. Riyadh&#x27;s iconic Faisaliah Tower struck by drone in Houthi attack</b>
+國家：沙烏地阿拉伯｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Riyadh&#x27;s iconic Faisaliah Tower struck by drone in Houthi attack
+<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike">France 24</a>
 
-<b>3. Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary</b>
-國家：美國｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary
-<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPaXJ2blZWamxoZVA0Qy14VF9ERTB2Q3l1ekdzRG5LZlpPUldrTGtRYXNQRWpEbUNBRkJOMHJScmt0SzFCMlJiVzZxdWtHZ3RtekpjT0R0Nk53TEpoajdzUmJPeXVua00tRzVtaHoyWVBjaFhYM3RMWW5wQ0JfLVFoOVFwYV8xSDZVR1ZpdVNSbFVwdGk4eTlkUlNGSQ?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5">Reuters</a>｜<a href="https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+<b>7. Israel’s Eisenkot says he can form government</b>
+國家：以色列／加薩｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Israel’s Eisenkot says he can form government
+<a href="https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6">Financial Times</a>｜<a href="https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu">France 24</a>
 
-<b>4. UK spy chief warns over Russian use of AI for ‘cognitive warfare’</b>
-國家：俄羅斯｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）UK spy chief warns over Russian use of AI for ‘cognitive warfare’
-<a href="https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1">原始新聞</a>｜<a href="https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning">The Guardian</a>
+<b>8. President Adama Barrow secures controversial third term in Gambia’s election</b>
+國家：全球｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）President Adama Barrow secures controversial third term in Gambia’s election
+<a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkdqVzVaLWhncmk4SVJwRnBGallnbVJrVzZ1X01DOExnN1FXZ0NkQ0FXa0t5aHJiWlNndHM3TEtKOGZzXzNuNVNpZWM4QXJLNzNZc1RNbWdhR056NnFCS0dyWkYzWVJNWDV4VE9fMWkxVktkMGxUSm5ucnNBU2lYbw?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdKTWQ2T2oydG5HS3d2TmRuU0RDcGZ3Ri1YZS1SZ2swU0oyR0xaWnQ2YXBhREdnZXEyZUlwYk5zRmJ5bjI0Q3pqcWNzd1ZudGZScXB5dFg4UHUwakp5QlFlS1AyemlMYjlpU2Y1SkZkOWNLZ0tHeEozTHhtVTA2eXFVWllmNGFsdE9FLTVTVjNtTTBFZlFpVnJ2Z19ocEx0MGIwWHR4aHo?oc=5">Reuters</a>｜<a href="https://www.dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>5. Three foreigners among eight killed in militant attack on Pakistan mine</b>
-國家：巴基斯坦｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Three foreigners among eight killed in militant attack on Pakistan mine
-<a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>9. Search for missing MH370 plane resumes, families say</b>
+國家：馬來西亞｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Search for missing MH370 plane resumes, families say
+<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxQR3lVbHBFTERjZTdaTWd2SUpTZ3BKcHVjbFVadmNkX083anhTUW5tci0zWHdZb1AxRUhGZjVmV3FXRklwNFRSVWU4aTZPZDZWOVlUSUxRTno5dnRwcC1Ma2lzbi1maDJGc3FIQUpXUk1Vd2x4dzFfMHA2amRSZTB3V0NIVFRpYWo1ZG10Qjc2aGp2NDR5TUVjemtiVQ?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/search-resumes-for-missing-mh370-plane-families-say/a-80151713?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss">Al Jazeera</a>
 
-<b>6. Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says</b>
-國家：俄羅斯｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says
-<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-6607396">CNA (Channel NewsAsia)</a>
-
-<b>7. Surfer killed in shark attack in Australia&#x27;s New South Wales</b>
-國家：澳洲｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Surfer killed in shark attack in Australia&#x27;s New South Wales
-<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQVGUzX201SEtHcE11NWFKclRWZGthQUpLYjlNN0NNYVl4SkFjQkJMWV9nbXZxdmNpa3V0VVRPRURJWFA5MU5aRzJtMjhUM3BjZ3k3dGxnYmhLLTR5NENZUHVfdnBWVkoxS3M2U3ZWbXRwdmV1cnpWNnBTZUpReklwXzNmWjE1QnlsSTlKLXBMRjEySGk4NjlNa045SW5DWFRNVHlVaEMzWE1FQW83?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf">DW</a>
-
-<b>8. New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway</b>
-國家：中國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway
-<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzR2Q09Qdmk4RFhDdjlaZGsxTlR3U0p5YU5za2cwa2JZQWczN0VZbUFpNUNTSTI3QjhPa1YtekgwX3hzeFpnQTlaWDNBUlRCLXlPX2xKSllmT2hfQlpPZDZtT09rdFdPSWVSMENFVDN3VHFGMUdkZ2VONGpEQ1ZIYWM2dXI0ckxuX1ljVUJaS1ZXZnJzcllFUQ?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss">Al Jazeera</a>
-
-<b>9. Iran says 5 tankers &#x27;struck by explosions&#x27; in Strait of Hormuz</b>
-國家：伊朗｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Iran says 5 tankers &#x27;struck by explosions&#x27; in Strait of Hormuz
-<a href="https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss">Al Jazeera</a>
-
-<b>10. As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?</b>
-國家：伊朗｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?
-<a href="https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how">aljazeera.com</a>
+<b>10. Malaysia begins second round of migrant repatriations to war-torn Myanmar</b>
+國家：緬甸｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Malaysia begins second round of migrant repatriations to war-torn Myanmar
+<a href="https://www.france24.com/en/asia-pacific/20261207-malaysia-begins-second-round-of-migrant-repatriations-to-war-torn-myanmar">原始新聞</a>｜<a href="https://www.channelnewsasia.com/asia/malaysia-second-round-repatriations-myanmar-6608536">CNA (Channel NewsAsia)</a>
