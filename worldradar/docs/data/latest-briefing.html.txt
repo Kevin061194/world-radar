@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/12/08
+日期：2026/12/09
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down</b>
-國家：美國｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down
-<a href="https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down">France 24</a>
+<b>1. Far-right party takes power in a German state for the first time since World War II</b>
+國家：德國｜重要性：10/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Far-right party takes power in a German state for the first time since World War II
+<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5">AP</a>｜<a href="https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
 
-<b>2. New York Times sues Musk&#x27;s SpaceXSI for copyright infringement over AI training</b>
+<b>2. Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges</b>
+國家：中國｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges
+<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5">AP</a>｜<a href="https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html">CNBC</a>
+
+<b>3. AI is ‘slipping beyond our control’, top Microsoft executive warns</b>
 國家：全球｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）New York Times sues Musk&#x27;s SpaceXSI for copyright infringement over AI training
-<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUNKTTJ5QjB4N1liSTBmcEt5Z3U4bkxSM0xTekNweTJnTW9hS1hlSlluQUF5U25pajkyZ002YU5uY1FMVVlHRll4bjZMSmEtRE9QaFItRWJFb2hLeTB5ZlA5X1hzSHdQWmlrTVhfUWxZajdjSVBaelR2NkxrOXNMZndWXzBPZGZBeFp6dnZneG51WDZVUkxtWm5fdWVBd3hBaklhWUtwUTAtc0hkampLc1gyd3U1Q1E?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement">The Guardian</a>｜<a href="https://www.channelnewsasia.com/business/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-6630101">CNA (Channel NewsAsia)</a>
+摘要：（未翻譯）AI is ‘slipping beyond our control’, top Microsoft executive warns
+<a href="https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html">CNBC</a>
 
-<b>3. US senator blasts Nvidia donation for Trump ballroom as &#x27;pay-to-play scheme&#x27;</b>
-國家：美國｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US senator blasts Nvidia donation for Trump ballroom as &#x27;pay-to-play scheme&#x27;
-<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEljdUR0VTlhTDdrU0tFdHlMdnpqSVU4RmlSd0dpaVFGX0dfSXpLdEp0U1ZzbHZhNGRoUDJ1TkoxakRRc3N0Mi1qbGc3LVU1T2pETWlaOEVYcVoya3o0R056aUVrdXQ4eEdJbzdVUEtJZ3UydERxeS03YmVQRWUtY0xXV0sxdXRiTmsyb1c1WjdOeFhEakUwb3ZTQVE5SFZ4ZDlrblRtTXlyTmxTTmFrbm1B?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates">The Guardian</a>
+<b>4. Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300,’ dies at 69</b>
+國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300,’ dies at 69
+<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNYnduN0tpNVEyTC1Yck9KX2dteHJWbFJiWEU2SXNCeHBoOUVaSU1FV2pmbmw2X2RoODZ3NnA3OWZvNmp6TEVxeHpfYlVwMHRucC1fUkx2NHV4Sjl1eTZWazQzZ0g4SkEwTk9rN3YtaFk2UllXYk02YlF3OG9FT191ZGtxcmdiRzZtcmtaeHFhQTZiREZheVNETmItYWJaUQ?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ09mREZPdEV5RHJobTNJX3gxblB6N3ZZYlhVZ0VtcUNtam1jOWwtS2Y5NU9XU3pkTWpxdUhXMkstYTJoei1zd1dhbWRjOHF1UmhqV0ZNOGFHZll2YzNFNFRweF8yWDZLMnpyaDJsSWJxTTVqWEg1SUhFdDdxNXBwSTI0Z3p1cHpGUXhHV1dnNEJ3Zk85cEt2dlhzckZ5ZnRs?oc=5">Reuters</a>｜<a href="https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&amp;at_campaign=rss">BBC</a>
 
-<b>4. Trump threatens to cut military aid to Ukraine</b>
-國家：烏克蘭｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump threatens to cut military aid to Ukraine
-<a href="https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1">原始新聞</a>｜<a href="https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war">France 24</a>
+<b>5. Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run</b>
+國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run
+<a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTBycWQxcmw4cmdRZXdqM2pNSUlGbzcxVE0wSnFBSE5ZOWRFRFQ3Qi1RbkRHei04VXF3NnROSExEMUxVTk15VWtoY1A3ZVMxX1RVM19zNkppMWptbXAwb0U4Umh0U3JPWlVQcFhYUHJTaHZWOVFBdVNKMGN3cWVmUE9FVHZRVnZjNUpKcnZXR2E5UFU3eFE?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5">AP</a>｜<a href="https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&amp;at_campaign=rss">BBC</a>
 
-<b>5. Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says</b>
-國家：印尼｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says
-<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaDdFOGNDNVNiYmJ4OXVILVFheFlTZXVoQVNiVnZYRVFDeG5iTFVPWkRJODJETmVtOW1KR3RrUUxTcDBwOFAzOEF6NXVpYlFMVXlUYWhkY2pIMEltMkg0T1NMcFo0WC1IcWZleFQ3cTF0ek10WklJX1dBa1pnT24tbk01Z1hEaGlkZ0dkWk5QV1QtMEtlMmxnNWpjVlhYdXVLVTBDQjBCUDJ5TkZtWE9Yeklra29BLWMya1ZZUVBzSlI?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss">Al Jazeera</a>｜<a href="https://www.channelnewsasia.com/asia/indonesia-evacuates-papua-riots-military-6620946">CNA (Channel NewsAsia)</a>
+<b>6. Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark</b>
+國家：沙烏地阿拉伯｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark
+<a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia">The Guardian</a>｜<a href="https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss">Al Jazeera</a>
 
-<b>6. Vance: US not in major combat operations with Iran after downed jet near Hormuz Strait</b>
-國家：伊朗｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Vance: US not in major combat operations with Iran after downed jet near Hormuz Strait
-<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVBFelBqcDlKaHg3Uk1DaHBnYndfYkZIQnZFTHBqdjE1NTJLazRCNnZ6ZE1kcm1WYlNnR0NsV2ZrSEFTQWVfN0Y3dXlvWDhCT0toV2djN2Z0blpBT3pnSjRQUGdkMU15dWIxWjNZZUpKU2lqWGs0RkprOXVoRlg0OWhBN0xEY2s2bkhjWHZpYm9Db2lDN3RUWVZvSXlvQUpUdU96Z2x0b3A4NGptNjRKWkNlX0VhSmhf?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html">CNBC</a>
+<b>7. Supreme Court wrestles with Arizona law requiring citizenship proof and voter-roll purges</b>
+國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Supreme Court wrestles with Arizona law requiring citizenship proof and voter-roll purges
+<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxOMjIzU2FDcnloZVgyY1NGdHk1LW9sMkRjbnYyRll6ck5zLUxiNGZNRG5Xck5sSndVMFNLZGhRMDYySWw5NHNkUnh5aUZjUzM3NWZTSERjVWdvcV9hVGIyZHJNMFVPcEh3X2IwelZ0RjJrNm5vanJHSjZPMmdEbjY1VkhqVS04ZGJZRzVlMUo2N09YX1A2X1JucUpPaDVUREdWRTFjdg?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss">Al Jazeera</a>
 
-<b>7. Germany&#x27;s AfD bids for first far-right state government since World War Two</b>
-國家：德國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Germany&#x27;s AfD bids for first far-right state government since World War Two
-<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state">France 24</a>
+<b>8. Zelenskyy urges US to put more pressure on Russia after Trump threatens to cut aid to Ukraine</b>
+國家：烏克蘭｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Zelenskyy urges US to put more pressure on Russia after Trump threatens to cut aid to Ukraine
+<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXM5UFB0Mi00WFlGbFVJTEZkSjc3RzdsQzNoTEZvT05ldG9ONjhvdExobHNLQlNfdmNDSzBpblR4cHVPdDNic09xeE1RMXJnTjlrenJyR3ozQmxuQ1ZjRFBUUjU5MTFzUmdzNzgxQTdZUzNWV2t2RGhQSUlEUV9aMHQ3RGVpVkJVZ1hBZHR5Wjluc0RVZXVtbGltb0dvOEQwQ0J6RlNyTzg?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts">France 24</a>
 
-<b>8. Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows</b>
-國家：中國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows
-<a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxPOUhCU2hGa1gxM3N1OE9QNG9yYjNZc19MdC16dUI3OUpaN1QtTXFRRWQwZ0lmQkRhTm9uU0xSdXlhVzVONlJ3Z00ya092UEctaXRoSng1Uk0wYnNOcHZmdjBiRWtfWDljb1hPX0h5Mk03a250eWtmRWV1YWVsejZxQk5DWmp3YnppMGFUYVMxZV9qQQ?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/technology/20261208-nvidia-agreed-undisclosed-chinese-conditions-secure-key-technology">France 24</a>
+<b>9. Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down</b>
+國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down
+<a href="https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html">CNBC</a>
 
-<b>9. More than 100 states sign declaration to uphold rules of war amid rising global violations</b>
-國家：緬甸｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）More than 100 states sign declaration to uphold rules of war amid rising global violations
-<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSGRCZ0Njc3JnUWEtZWpocng0SllVSG1CaVdoS2NnUXpUSlJReUtkVUl1NEYwTjFZajMxYW01U0h3RVktajQxUEpkSnJkQ1RZMklZRmZ5UlFlUEg3dmp4YUFGWFNTQi1iS3JjSlFkNHl2Z0NTbFpCZEpQSUFOSUdfdE04THBtRENiQ0kyS3ZlLUl2MFdIcDRuQjNQZUg2U0xqMVR1cUl0bWRtRk5qczdUbzN0bEQyZ2FaRUpWVUJPNHVuUQ?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss">Al Jazeera</a>
-
-<b>10. What we know about New York subway killing of chef Liang Jie Cai</b>
-國家：中國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）What we know about New York subway killing of chef Liang Jie Cai
-<a href="https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>10. Pelosi’s farewell address caps nearly 40 years in Congress</b>
+國家：美國｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Pelosi’s farewell address caps nearly 40 years in Congress
+<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNR1RoVFJWU1lPOElPVVhsanNRX0x4X011Vy1YaWYzNGFRc2tkc3V5RG9MRDJRR0FJR2FTLXpnbzEyY0tNZkxwY1FJbE9BOV9WRllTcEF4ajc4clNaVDcwZzlMNi1BQzZVZ2tXSWFhYXhDMG13U1czTE5zSVdkOHMwcTZfMDN2Vk51TVh1WEN4ZENWV2pJSFhJTWRaSU9LZw?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/americas/20261209-pelosi-ends-nearly-40-year-career-with-farewell-address-to-us-congress">France 24</a>
