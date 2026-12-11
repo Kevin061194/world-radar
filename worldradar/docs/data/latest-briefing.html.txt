@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/12/10
+日期：2026/12/11
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Nvidia cuts Jensen Huang&#x27;s pay to $1 and warns of potential fines after alleged China spy scandal</b>
-國家：中國｜重要性：10/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Nvidia cuts Jensen Huang&#x27;s pay to $1 and warns of potential fines after alleged China spy scandal
-<a href="https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.france24.com/en/business/20261210-nvidia-cuts-jensen-huang-pay-to-1-warns-of-potential-probes-and-export-penalties">France 24</a>
+<b>1. Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu</b>
+國家：以色列／加薩｜重要性：10/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu
+<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQeEt0YXRFR2YwakxKcFpjVjduTkFXXzR4eWxINHFpWVRVOXJyVVBHUzlIaV9zQ0ZOT0ozTmNDTHBZMWIzUXFmeHgzazdXd0ZOcFpKNUxnd043djJrb1FxdjBLamhPMFlHQVNIVURZa0FyejB5cUJ1andBbl9sRzBVSXhRd3VoTDJYVzdWbVdXLTR1eDU4aTJHVGg3Q3d5eVI5Nmo0WDJZNjBlLTNRVnVScldRcnRWSWRLOWc?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu">France 24</a>
 
-<b>2. Rubio calls Zelenskyy ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war</b>
-國家：烏克蘭｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Rubio calls Zelenskyy ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war
-<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDR0dVJneVYyQkJYMEVDQ25paURwM2l5Vm5RZlpqcmVxeTBwRWkyWk5CcmRiLTltb29ZVk9JZE1WazFzNEVsWm0xYkVEamwtVk8yTER2aUtKczJoZFRGVjFLNjNOWEtTVlREakhkOGktNGRlZnUtWm0yMkJ0bDM4Q0VqWGlSMUhSS05zcUdzc2pMLUVwT1pSU05vMkx6MVB5ZXdLdzdwV1VQbUVT?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html">CNBC</a>
-
-<b>3. Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million</b>
-國家：英國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million
-<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOSVRyd3h3YkpacFNseGZBMW9aN21TeklCWldjaDVfR085dTVsQm05SDlzX2l3WldkVldqOGNjS3ZfQXNNam44VVVDZjJ1bktCZ3BDU1BCMTQtMTZnSllnZ3dFUnptRVNBRHNKb2lnV0hXUE5vNmRJTkdET1BhaGpud09FWUIwT0hOdXh6TkFiSWZGd0hnX3g1cVFqUmMtMGIyZHc?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPTVJSNS1iR3JQMVBSa2M0M3Bqd0l3U2wzU3dWVzRIQ3hnMFRJdks3WHA0MFIwMVRzUkZCVTIwcjR6ekxBWVMwakNVZGUybXNRU3FQRGE5SDNRbVNYVG5ULWJiYjh0dVcxR0d5dWZZc29saW5lb2pjWGVHWlZpdllBY24wWG4yWnlkM0xCd3FNVERiV3V5MXhYMG1QcHY?oc=5">AP</a>｜<a href="https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
-
-<b>4. Putin boasts about Russia&#x27;s gains in Ukraine and its nuclear arsenal in his year-end news conference</b>
+<b>2. Putin sticks to Ukraine war demands as Russians ask when it will end</b>
 國家：俄羅斯｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Putin boasts about Russia&#x27;s gains in Ukraine and its nuclear arsenal in his year-end news conference
-<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzNOMVg3SHFCTzAwclhncW5hbHRiU3hhTDJOVW9sZlNRR2NDZjlzSUVCMDAxb3dfeDhzU1NzMjJPNUpVTndQY3hOMXJaS2dqU2UwSTVoZUVuOXpNN1MxZVNuMnY0UTRQZHZyTmlpT081bmFEVXlnNXl2ZmpFYVVrZ0xzMUFrMUtrOWFBb29xcGNPM2hhaUNiTFQzVFZON1BFYnJn?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/europe/20261210-putin-holds-annual-year-end-news-conference-amid-ukraine-conflict">France 24</a>
+摘要：（未翻譯）Putin sticks to Ukraine war demands as Russians ask when it will end
+<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&amp;at_campaign=rss">BBC</a>
 
-<b>5. Knesset to vote on installing new Israeli government on Thursday</b>
-國家：以色列／加薩｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Knesset to vote on installing new Israeli government on Thursday
-<a href="https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu">The Guardian</a>
+<b>3. Fed&#x27;s Warsh doesn&#x27;t want to take on his board, Trump says</b>
+國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Fed&#x27;s Warsh doesn&#x27;t want to take on his board, Trump says
+<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html">cnbc.com</a>
 
-<b>6. EU strikes deal to speed troop movements across bloc</b>
-國家：歐盟｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）EU strikes deal to speed troop movements across bloc
-<a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOWVdWckRCbUlSUjBkLVd3X1RiNTZZNWI3UmJwM2wtdWZXdWE4WTRSV3pyMGFzRHVVV1NQVG5SUnNmRGhIUkd5NHFLWVE1OTNZSV9lVE9NS1JzV3Fwd1VrMm1qVHZLakJ6dEo0dkdYTjdjYjRPNmh3WVU0RVRiSkZ6dWJDdG9XaTJlWXZkeWxrVllYdldiX2NWY25TWGQ1MUJLNWZHbnEzNWlZM1RHTnJXRkhLSk9UOUhBci1qdzB2dEQtalNIUDRYVkVB?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/eu-agrees-deal-to-speed-up-military-movements-across-the-bloc/a-80188258?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>4. Huge medieval church unearthed in Sudan after centuries</b>
+國家：蘇丹｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Huge medieval church unearthed in Sudan after centuries
+<a href="https://www.france24.com/en/video/20261211-huge-medieval-church-unearthed-in-sudan-after-centuries">原始新聞</a>｜<a href="https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan?traffic_source=rss">Al Jazeera</a>
 
-<b>7. North Korea fires short-range ballistic missiles for a second straight day, Seoul says</b>
-國家：北韓｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）North Korea fires short-range ballistic missiles for a second straight day, Seoul says
-<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZVZxb1ZVRTFHbFpxa0JMU2d2d2g2TjZmcV9oaTNyU1YtbVV4bGVhbExTcnFfak1fdS11UXUyWXBWaksxMFFfRTEyUGdlVXdvV1JOYndfblhvMzN4dkF5dkhWdkt3ajBVVS1Qa0cwU0FhbE8yUTJqMWh1cFdJSkdRc1F6ZktSb2lKeWdJUG10dXpwcUcwQmhOTm1uam15b3VSQ3g0SDJ0RFdYZ0RaaGMxbFR5U2dxZHUxbE1YeE55dktJZw?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss">Al Jazeera</a>
+<b>5. US lawmakers blast Nvidia despite new move to fight chip smuggling</b>
+國家：中國｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）US lawmakers blast Nvidia despite new move to fight chip smuggling
+<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>8. Colombian president says his helicopter was targeted in drone attack that killed woman</b>
-國家：哥倫比亞｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Colombian president says his helicopter was targeted in drone attack that killed woman
-<a href="https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack">The Guardian</a>
+<b>6. Germany in talks to deploy anti-ballistic radars on NATO&#x27;s eastern flank, source says</b>
+國家：德國｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Germany in talks to deploy anti-ballistic radars on NATO&#x27;s eastern flank, source says
+<a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxON0VSX2Z3QWxYR2JOWkJ6aGx4NXBkaEFOQ0ZuSHpRN3Y2aE43eE55WHh0WGVucFFyYTVIem5VV2o4YjBscS1IZjBmdUl1cEh1N2ZUclZrMmdzbWQwTGdxNjFrNzRXMjFjbDc1Ul9OZkFUd01OWXcyVkhodmFnN2xKVElWWmdnbWw5dWpzd19OTDFGN2x1Y0djUlFtcGU5bDBWMVBLTDJrZkJmeWZFZGUxRGhNbjhWYUJsV2x4UGZBZTVPT3YzMk8wM2R3VENjYlNvWXVN?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/bfac82ff-51af-4fd8-85d9-4b39cae99bfa?syn-25a6b1a6=1">Financial Times</a>
 
-<b>9. Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs</b>
-國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs
-<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFh0YWtkNHFNaFlycXk4QUloSURvbmw5QTQ5REFzb2R1TzIzLXRoY19TUldKX05fOFBnZkV3MzNPdERLWnFXaWh1U3czcVNGOGg5QXhNeHdXVDZUQVdOa2d5T1dJVmxHb0ZGNlZVcU5Uc2xzY013Yk1qUlZmWkxCUE12TEZ2RGZ1SnNnSXRlVzJwOTczV3draDJsNG8zWlU5Z2MyUnV1SE51WmFI?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour">The Guardian</a>
+<b>7. Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81</b>
+國家：全球｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81
+<a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNXBwbW1IT3Z0c0UxZkxJUXlWaVNMajhabnVTanBFREo3dGlCV09CLWZXam1EVEtDRjRxV09jWkxycGdrcF84aDFSdHJ5SDMyUEwwbHJxb2lhb0RjVi1rUDF3aWJJMkFWU0wyaTEwWFh1SUZjOHVfeVJWNjJkd0doakpmWkZJdnBRTFNn?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxQMnFxeWV3RnZUcFRES21IT3lobFdSSDJLMnFUSDhrSmRoWmNja3pfbGtqY1VDVU5rcXZ1RGNOb0tSVFpvWWRsTy1zM1RNSHI4VXRKM2xvUjdhLXdxbF9CWUlydVRuOTlhZHFoamRFbmZGVGNHbXJqbERkMWZ4LXZWODdqRUEySWRLSl9XS3JkX0NPUQ?oc=5">AP</a>｜<a href="https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>10. Israel’s Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister</b>
-國家：以色列／加薩｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Israel’s Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister
-<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0k2b2o1eEpSanJ0OGpmSnltVHZxVHdzUWtyX0d2ZmZXbnZNNFZ6TEphRWxUZkpXU2EybjFwYmdFSXRvdUFuTUZrN3N3NUU3QjBBa3ViX1Jjd1l1dTVXaXBFbUNmUHJqdEhEZ3l1WDRSc0ZIVTE3RC0xYzk4YUt1di1ya0lWTDlDb1BlUFYwVmEzekwyRmY5d0x4YTZaQUdvMHpXQkQ2d3VfbWdFUi0zajF5LWdhSmg4aXF2TTlB?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>8. French PM rams another budget bill through parliament after surviving no-confidence votes</b>
+國家：法國｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）French PM rams another budget bill through parliament after surviving no-confidence votes
+<a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZzJVTUpxZ2wxWk13MVNFallVb0JEaDFrUGJJMG9fTmM4VnJfdFRLYzZZd09xS3R0bUI5a3B4WmlzSjdkQk9CMk5uUS1BOU1EMk96dUE0b2xwQVBYa0VMSUlyYzVCWVlsN1pGRDNGUkRyck1sYVdsSERkdm1sZnRrSUVmNmx6aVVFa2JBdzR2OHB2eDFYWEl2MGdOQXN1RS1yRWdIRDFpbDF0eFN4RnkxcjFNQTRCMGtCdlMweVV1ZlFMbTg?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/video/20261211-french-pm-likely-to-survive-confidence-votes-then-ram-budget-through-parliament">France 24</a>
+
+<b>9. OpenAI sets up first mainland China subsidiary</b>
+國家：中國｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）OpenAI sets up first mainland China subsidiary
+<a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/openai-sets-up-first-mainland-china-subsidiary-6710161">CNA (Channel NewsAsia)</a>
+
+<b>10. Anthropic CEO Dario Amodei named Time&#x27;s &#x27;Person of the Year&#x27;</b>
+國家：全球｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Anthropic CEO Dario Amodei named Time&#x27;s &#x27;Person of the Year&#x27;
+<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
