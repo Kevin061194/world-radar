@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/12/11
+日期：2026/12/12
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu</b>
-國家：以色列／加薩｜重要性：10/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu
-<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQeEt0YXRFR2YwakxKcFpjVjduTkFXXzR4eWxINHFpWVRVOXJyVVBHUzlIaV9zQ0ZOT0ozTmNDTHBZMWIzUXFmeHgzazdXd0ZOcFpKNUxnd043djJrb1FxdjBLamhPMFlHQVNIVURZa0FyejB5cUJ1andBbl9sRzBVSXhRd3VoTDJYVzdWbVdXLTR1eDU4aTJHVGg3Q3d5eVI5Nmo0WDJZNjBlLTNRVnVScldRcnRWSWRLOWc?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu">France 24</a>
+<b>1. Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature</b>
+國家：美國｜重要性：10/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature
+<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYkZKTUlJOXFIdDNneG9RaXkwbVRYWUlnV0h3NkpJaWZ1VTF5WFlMcVM2R1JOY29BMFZUMUI3SnZScVJVaGJLY2Q2dmxUM3Z0Sk1TWTdyVDhqWU5KQzUxREVVdDhKclFGUkVpM3kyRlZoTy1lLXNFQkVuU1FkQTBSYUowM0JlQW5Ebklwb1dfTS1jS0hyUHhmbkxjVV9Pa1hxVFZEVlJsQW02bVk?oc=5">AP</a>｜<a href="https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
 
-<b>2. Putin sticks to Ukraine war demands as Russians ask when it will end</b>
-國家：俄羅斯｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Putin sticks to Ukraine war demands as Russians ask when it will end
-<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+<b>2. Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’</b>
+國家：烏克蘭｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’
+<a href="https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1">原始新聞</a>｜<a href="https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html">CNBC</a>
 
-<b>3. Fed&#x27;s Warsh doesn&#x27;t want to take on his board, Trump says</b>
-國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Fed&#x27;s Warsh doesn&#x27;t want to take on his board, Trump says
-<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html">cnbc.com</a>
+<b>3. Catalan separatist Puigdemont returns to Spain from nine-year exile after amnesty ruling</b>
+國家：西班牙｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Catalan separatist Puigdemont returns to Spain from nine-year exile after amnesty ruling
+<a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOMmxMdVVGWlNDR0FrQWNpNmJKdWUwSE5vV19GZlBSWnRMUnNxbW51UWxiU1R0YUNhR1F0YmZ4QVYtT1UwN2tjM3JxSldSUWQ2dzc5dkk3ZGZINThVVHNUYU14RHNESTg2SVRYTE92V1doSHNGdy1IQjNjZEU0aXNOUGRZbnpHdmkyVXMwTzhuX0cxakdGeXEzUjlmbjNnWTJvS0EzLUo2RGlKWlB0dGRsVw?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUQxY0RzbW45d25JYzlyMU10NEI4ckFQeklnZnBYMExMS2phaTFsSC1CSFNDR2pMTmRld0tYTHJWeXkyeGNHazEyZEtwaVNEMXJmS0VaTkxZWEVZenpNdGEzTDhqT3c4R2duLTFYRDZfeENtZUxIdzVWTVNDTXV3dzgyWUpGNjBkQk5IU1MxeW9VeFRTeG1zZWpJR00wUFhYUGhSeVFfMTVPNEZTSkd0Smt5cm5oRlE?oc=5">Reuters</a>｜<a href="https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile">France 24</a>
 
-<b>4. Huge medieval church unearthed in Sudan after centuries</b>
-國家：蘇丹｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Huge medieval church unearthed in Sudan after centuries
-<a href="https://www.france24.com/en/video/20261211-huge-medieval-church-unearthed-in-sudan-after-centuries">原始新聞</a>｜<a href="https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan?traffic_source=rss">Al Jazeera</a>
+<b>4. OpenAI will not reveal hardware device in 2026 as planned, Fortune reports</b>
+國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）OpenAI will not reveal hardware device in 2026 as planned, Fortune reports
+<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ25NWDNNR0kxZFAta2hQVXN3NnFHREEwQU1lZWQ5Tnc2SWQ1VUJiUUVFcGc5ajJFOTZidmJscGZzM0lhc2ZhRVBQWHJrNTRzWHhYVEFZLUJjN3pmZWhKQ0lMdktfZGVGMXJwSVVBa0pkZzZodEM5Q2dFdkVvVExXZlAwdTVsSk11a2NyQ3FVTGhKdTZDcS10RHFINmZJSEpxR1JiUjJlSWJtQS1kckhhTmVuOW8zOFlXQTA5RGxHU0xrZDZ6Y3E4?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/openai-will-not-reveal-hardware-device-in-2026-planned-fortune-reports-6711646">CNA (Channel NewsAsia)</a>
 
-<b>5. US lawmakers blast Nvidia despite new move to fight chip smuggling</b>
-國家：中國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US lawmakers blast Nvidia despite new move to fight chip smuggling
-<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>5. Israel&#x27;s Eisenkot vows to boost military, meets Netanyahu on first day in power</b>
+國家：以色列／加薩｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Israel&#x27;s Eisenkot vows to boost military, meets Netanyahu on first day in power
+<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQVU9taWplSHBxMXZoMDlxeVNoX1dBNk1PNFBFNl9Fd2RYendlem9uczBERzl0UUlPdE1lSTYyMjdmeWhGeXA3V09zNEdSZ01IRlN5dTRQU2M4VG53NG0zenlqUy1GZWl1OXY0UHZENUIzNkpSNGhWWVJPWFJ5d1dXaWJUaThuZUVESHJZRXlXVF84QnRuVzhvdXc4MG1QQU5Ba2R2Ums1QW56ZFR6WnVR?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office">France 24</a>
 
-<b>6. Germany in talks to deploy anti-ballistic radars on NATO&#x27;s eastern flank, source says</b>
-國家：德國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Germany in talks to deploy anti-ballistic radars on NATO&#x27;s eastern flank, source says
-<a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxON0VSX2Z3QWxYR2JOWkJ6aGx4NXBkaEFOQ0ZuSHpRN3Y2aE43eE55WHh0WGVucFFyYTVIem5VV2o4YjBscS1IZjBmdUl1cEh1N2ZUclZrMmdzbWQwTGdxNjFrNzRXMjFjbDc1Ul9OZkFUd01OWXcyVkhodmFnN2xKVElWWmdnbWw5dWpzd19OTDFGN2x1Y0djUlFtcGU5bDBWMVBLTDJrZkJmeWZFZGUxRGhNbjhWYUJsV2x4UGZBZTVPT3YzMk8wM2R3VENjYlNvWXVN?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/bfac82ff-51af-4fd8-85d9-4b39cae99bfa?syn-25a6b1a6=1">Financial Times</a>
+<b>6. Ethel Caterham, the world’s oldest person, dies at 117; the title passes to an American</b>
+國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Ethel Caterham, the world’s oldest person, dies at 117; the title passes to an American
+<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxOUGc2eFM1YVQ2ejVKVXRrWjNsSVVEMVEwQS1YelJtMG53cTFOT3JtdDd2amRlR0RYX09YN1dXR3M2dmNpSlJ2eVdGSmFrZnBjNGNpbTBsczRlTENneVRTOHZ2WHBqdlUzbzdxcXpKb3M0R1JqZVBITEp2R3lwY2tHUkNsRnp4eXl1WFM5am9yd09qd3A4RWJudg?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/ethel-caterham-world-s-oldest-person-dies-at-117/a-80207786?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>7. Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81</b>
+<b>7. Ryanair and Jet2 hit by data breach on 575,000 passengers</b>
+國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Ryanair and Jet2 hit by data breach on 575,000 passengers
+<a href="https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf">DW</a>
+
+<b>8. Palestinian basketball player among 10 killed in Israeli strikes in Gaza</b>
+國家：以色列／加薩｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Palestinian basketball player among 10 killed in Israeli strikes in Gaza
+<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss">Al Jazeera</a>
+
+<b>9. Russia&#x27;s Putin agrees to a holiday ceasefire in Ukraine</b>
+國家：俄羅斯｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Russia&#x27;s Putin agrees to a holiday ceasefire in Ukraine
+<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/putin-agrees-to-holiday-ceasefire">France 24</a>
+
+<b>10. More than 1,000 injured as huge blast at Serbian explosives factory tears through homes and buildings – live</b>
 國家：全球｜重要性：5/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81
-<a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNXBwbW1IT3Z0c0UxZkxJUXlWaVNMajhabnVTanBFREo3dGlCV09CLWZXam1EVEtDRjRxV09jWkxycGdrcF84aDFSdHJ5SDMyUEwwbHJxb2lhb0RjVi1rUDF3aWJJMkFWU0wyaTEwWFh1SUZjOHVfeVJWNjJkd0doakpmWkZJdnBRTFNn?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxQMnFxeWV3RnZUcFRES21IT3lobFdSSDJLMnFUSDhrSmRoWmNja3pfbGtqY1VDVU5rcXZ1RGNOb0tSVFpvWWRsTy1zM1RNSHI4VXRKM2xvUjdhLXdxbF9CWUlydVRuOTlhZHFoamRFbmZGVGNHbXJqbERkMWZ4LXZWODdqRUEySWRLSl9XS3JkX0NPUQ?oc=5">AP</a>｜<a href="https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf">DW</a>
-
-<b>8. French PM rams another budget bill through parliament after surviving no-confidence votes</b>
-國家：法國｜重要性：5/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）French PM rams another budget bill through parliament after surviving no-confidence votes
-<a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZzJVTUpxZ2wxWk13MVNFallVb0JEaDFrUGJJMG9fTmM4VnJfdFRLYzZZd09xS3R0bUI5a3B4WmlzSjdkQk9CMk5uUS1BOU1EMk96dUE0b2xwQVBYa0VMSUlyYzVCWVlsN1pGRDNGUkRyck1sYVdsSERkdm1sZnRrSUVmNmx6aVVFa2JBdzR2OHB2eDFYWEl2MGdOQXN1RS1yRWdIRDFpbDF0eFN4RnkxcjFNQTRCMGtCdlMweVV1ZlFMbTg?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/video/20261211-french-pm-likely-to-survive-confidence-votes-then-ram-budget-through-parliament">France 24</a>
-
-<b>9. OpenAI sets up first mainland China subsidiary</b>
-國家：中國｜重要性：5/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）OpenAI sets up first mainland China subsidiary
-<a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/openai-sets-up-first-mainland-china-subsidiary-6710161">CNA (Channel NewsAsia)</a>
-
-<b>10. Anthropic CEO Dario Amodei named Time&#x27;s &#x27;Person of the Year&#x27;</b>
-國家：全球｜重要性：5/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Anthropic CEO Dario Amodei named Time&#x27;s &#x27;Person of the Year&#x27;
-<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+摘要：（未翻譯）More than 1,000 injured as huge blast at Serbian explosives factory tears through homes and buildings – live
+<a href="https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates">原始新聞</a>｜<a href="https://www.dw.com/en/several-killed-over-1-000-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss">Al Jazeera</a>
