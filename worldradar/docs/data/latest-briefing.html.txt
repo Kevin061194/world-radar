@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/12/13
+日期：2026/12/14
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam</b>
-國家：美國｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam
-<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmtVYmdubzRUc0dudDM4bDNCRHZObmJQckxHeUV0SUhhWk1PUndmNWpYcDdlVzYxMkpTSW5rTC1MdGlEd2ZaM0kyQi1WQmE3bm5uN3k1MmloTTVaSHRQZWQydTRnQlI3NXRfdmxiZ1VvUzlwcnI3R2lmaEYwVVdkWFhaMnRxSEhVa1hjQXFMNUt3bl91MTctYU01cmR3RmRJTEh3?oc=5">AP</a>｜<a href="https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html">CNBC</a>
+<b>1. UK accuses Russia of launching major cyber-attack on energy sector</b>
+國家：俄羅斯｜重要性：10/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）UK accuses Russia of launching major cyber-attack on energy sector
+<a href="https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf">原始新聞</a>｜<a href="https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector">France 24</a>｜<a href="https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector">The Guardian</a>
 
-<b>2. Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March</b>
-國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March
-<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQYzBMTEh4MXFfMDVWODdHWDZkcnRQZGlZclU2VG9BV0RzNnFCMkUyNGV6TDVYeGtkWHZ3aE1GYmxMZlRfMERHbW9abFFpZ1RYZHUtWXlDNjJVNjlxUV9rZlZWLTJtVHNuX0VoaUltREFDZVkxNDhJUnlUdzZJSkZ3bmdPM2Q5eXRqSkVIZ2lxdkI4bF9PTUQzQ20xNExaZDFIRnFUYlFPLUQ2TFky?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html">CNBC</a>
+<b>2. Former Canadian Prime Minister Paul Martin dies at 88, his sons say</b>
+國家：加拿大｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Former Canadian Prime Minister Paul Martin dies at 88, his sons say
+<a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWI2NEExMWV0V0czOVI5cGsxMTRDU1MyREZGS1BPVFFJRTdkTTh3X2cwRUQ3ajd5cklnWm9mNWNlc0JFWVg3eGdJSEdFSVR6ck1pdmJLR3hTc0pfOUZYS0JEUG9sZV9vYUY1MnJqTFhtQk9zNDM4LUJaVGhCQ0RTXzBockNaSXctbjlkOUxoeHJuY1JOM1RLOE1MOURid1E?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxONVpVR2xRNF9SWU91LWhhZlhpVE1jOGM2R0xkU3pHTGJZS0h3QlJFWF9FOVVtbDMtMXNLYnpzT0F6OFVYU0lQQ0NEcmpRbnZLdE05UUZZcWN2T1E5ZDVxdGEtcUdOLVh4ZXROb1RnbG4tck0yWHFaT2tpUFpDV3Y0TG9GTWdjSDRQYlJSVEJEX0JKc0pOYWRaSA?oc=5">AP</a>｜<a href="https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
 
-<b>3. Belgium’s prime minister resigns after failing to break budget deadlock</b>
-國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Belgium’s prime minister resigns after failing to break budget deadlock
-<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTJjSDFFQk1ZWG9WenVtX2MwdndhaE5SWUhTNm5XQ2l5cXNBN2xoSUx6ZEJmZ0dsS2R4V19OWU9vZWU4Y3c1SXFia1lNS2ZIVEQ4Wmw0eFFxNnM5Szk0bWFOYVh2b1pKelBYUGdOSzV6Mkc5dUhza2x2RC1KbkxkeXI5R3poelpjODN2bW50MnAxQVZWOWZLbE5OZUhxV3A5dm9yMWNPSUY?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>3. Democratic socialist Nithya Raman sworn in as Los Angeles mayor</b>
+國家：印度｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Democratic socialist Nithya Raman sworn in as Los Angeles mayor
+<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkhEMExjX0ZTbTFOcjdiTUVQUGY5T0hUNU5qOHU0bkN2U0pmUnQ3Y0ZuNUNKWmhYaTZLdEtmdS1zekZ6NjRYZ2daOFpwaXE4NXBKZExVR09HRWFQbDdUX0Z6OTZPMFRpQlFOa3MycE1CbC1Ka3JOSTlJZUphSWdCa3BkdWxVVEZwcnRPblRsSHE4XzJiRnpyLU9YanU4dDJjWWc?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in">The Guardian</a>｜<a href="https://www.france24.com/en/americas/20261214-democratic-socialist-nithya-raman-los-angeles-mayor">France 24</a>
 
-<b>4. Belgium in crisis as government collapses amid months-long budget spat</b>
-國家：法國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Belgium in crisis as government collapses amid months-long budget spat
-<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail">France 24</a>
+<b>4. British leader says Russia was behind a cyberattack on the UK energy sector in June</b>
+國家：俄羅斯｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）British leader says Russia was behind a cyberattack on the UK energy sector in June
+<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2hBSjVGSHFhRVhjWHkwR3F6NHZRNGw5Ui1WY2xyVTRCOFlfVVozUW9vRUlWbllOMEdDNFJ2Sl9BQlJDa01DcllXZFFia2FlT1VHWi1yZkZJMzhacWpfNVU3TGFzQWdid1J3VEpYTWFMcGN1NVQwZ1JjTnY5T3Vhd0xWRW5waWxWNU5tRU1oM2wwS1pvUG1zNlJmYVdySms2dGd6UEFhREdsaU1p?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ29KTEJ0VVRGM3FySUdGTWczYzZaN1UwVjdUYUl3Z3RCNk1HLVR1ZzBkZ3JmdWlPMGhfNzJYLWJCZ3c4ZDE0R3pVZkd6SWZjTmpmZU9Xc0VfXzBTem52N0VvSWhOM1RxcWM4b2lDbDdNQ2kzbXMyMWJQNzJna0JfclRtamFfWkk4UTBvOFRRUQ?oc=5">AP</a>｜<a href="https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html">CNBC</a>
 
-<b>5. A baby in Gaza is delivered alive but in critical condition after an Israeli strike kills his mother</b>
-國家：以色列／加薩｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）A baby in Gaza is delivered alive but in critical condition after an Israeli strike kills his mother
-<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxObktnRkZ1RllheTVUdE1hVl9Ec0xDb2VzVkNESm1wQkhZYnFPX1J6d01SZEV1RFd6dmd3S0dIOTBxeDBwa3BHVjhPRnpFM0RxVlZwZWhzVmVMZ0x5bkFtRDlGaFI3RHFHd3UzVjNjR3I4SHNlWnliMC1tOS1MY20wakZwX1RKd2V5RHpXSVRRczZFSXUwc0lqMFBsTXI5bzlGNkgzdzNlTWJlWnFMUkV6dE1PYw?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother">The Guardian</a>
-
-<b>6. US rallies and vigils honor Chinese immigrant killed in New York subway attack, in photos</b>
+<b>5. Strong earthquake in northwest China kills at least 61 as rescuers search in freezing temperatures</b>
 國家：中國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US rallies and vigils honor Chinese immigrant killed in New York subway attack, in photos
-<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQRldWUHZva0QyVUI5aUxnRmpPdUttUWhRWi0wdFhPVGlucGVrcTVyN0owWnhLT1cxNlpEa19TSm1HaTRkXzY0ZEJEMGYzTUo3WFdTenNZOWJqUlVIcmh3QXJmdVh0VlBDc21FSndLN1lQT01KNEN0emtuakdzX3hOYUZXZHVQXzJ3Q0ltb1RfMi0?oc=5">AP</a>
+摘要：（未翻譯）Strong earthquake in northwest China kills at least 61 as rescuers search in freezing temperatures
+<a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures">The Guardian</a>
 
-<b>7. &#x27;Era of globalism is over,&#x27; Vance tells CEOs as he warns of rising worker discontent</b>
-國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）&#x27;Era of globalism is over,&#x27; Vance tells CEOs as he warns of rising worker discontent
-<a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss">Al Jazeera</a>
+<b>6. Somalia&#x27;s national airline takes off again after 35 years on the ground</b>
+國家：肯亞｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Somalia&#x27;s national airline takes off again after 35 years on the ground
+<a href="https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu">The Guardian</a>
 
-<b>8. Two dead and three in hospital after Sydney dance music festival Epik, where pill-testing was available</b>
-國家：澳洲｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Two dead and three in hospital after Sydney dance music festival Epik, where pill-testing was available
-<a href="https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney">原始新聞</a>｜<a href="https://www.dw.com/en/australia-two-dead-three-critical-after-sydney-music-festival/a-80211046?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>7. Trump will host new Israeli PM Eisenkot for talks in Florida, officials say</b>
+國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Trump will host new Israeli PM Eisenkot for talks in Florida, officials say
+<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPR01xaUJkai1Vc3Z6dF9tMy1yZG5BUEhrRkZLUjdWbnZ4ZG55d25taE5lN1hBcWZzbFpJUW9VQzZVTmVQRmUzNmFxZXBZY2J4VFVGUF85dTlFczBLVVloRTNlY29PLU9wbnVwZW5iMVJIcjJNaDByX1NLM0VHdV9VWktUMGVLMVdOTEtrOEVsQjdzcmlxUjVxcHRjb2tZdw?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
 
-<b>9. ‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20</b>
+<b>8. Israel&#x27;s Eisenkot expected to meet Trump in Florida this month, officials say</b>
+國家：以色列／加薩｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Israel&#x27;s Eisenkot expected to meet Trump in Florida this month, officials say
+<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month">France 24</a>
+
+<b>9. Israel&#x27;s new government approves official inquiry into security failures around the Oct. 7 attacks</b>
+國家：以色列／加薩｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Israel&#x27;s new government approves official inquiry into security failures around the Oct. 7 attacks
+<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNaTNYTWNwWlVPX25ydkxWcmw5d3NzUmY0anpmS2Y5Y18wajN4T2poUXN1QnpWTG9qa2ZpQ0NmN1N0aTBBb3I1X0RXOXhUa09ZTDZhMEs4ZDBaZHJkb19mT3ZTalhXNW11WHNKemlSRFhVeHFnNkFDR2NwNjlLM2JZTm9Nd0h6cEdxOHFHOTJMVUxsYUgwT2Y0eDBReVVnclpZdzhnc1c1cw?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages">France 24</a>
+
+<b>10. Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders</b>
 國家：美國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20
-<a href="https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1">原始新聞</a>｜<a href="https://www.dw.com/en/friedrich-merz-has-low-expectations-for-trump-s-g20-summit-in-miami/a-80204695?maca=en-rss-en-all-1573-rdf">DW</a>
-
-<b>10. Thousands evacuated from a city near Haiti&#x27;s capital as international forces battle local gangs</b>
-國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Thousands evacuated from a city near Haiti&#x27;s capital as international forces battle local gangs
-<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOTmVwemExejJnd0FJVUtXMEU3MmlrcXR6T1VTd0o5d1hKbS1ibUtKRlRxcG1LczhVa2poTUFsdjZ1dzRmM3VTT2stWDdPVHNSREduY05EdTVnUWpZQjdETUVwWkdYYjR6T3FVRDBtdVhKSjJ5b2hjWk9IUEEwd1IxRGNYb0h3SHI3RkdaeEtmQzVrcE42ZExIZ01ONA?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss">Al Jazeera</a>
+摘要：（未翻譯）Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders
+<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5">AP</a>
