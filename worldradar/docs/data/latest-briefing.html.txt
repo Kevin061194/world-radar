@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/12/14
+日期：2026/12/16
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. UK accuses Russia of launching major cyber-attack on energy sector</b>
+<b>1. Trump says &#x27;it takes two to tango&#x27; to end war in Ukraine after Putin addresses G20</b>
 國家：俄羅斯｜重要性：10/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）UK accuses Russia of launching major cyber-attack on energy sector
-<a href="https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf">原始新聞</a>｜<a href="https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector">France 24</a>｜<a href="https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector">The Guardian</a>
+摘要：（未翻譯）Trump says &#x27;it takes two to tango&#x27; to end war in Ukraine after Putin addresses G20
+<a href="https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates">The Guardian</a>｜<a href="https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit">France 24</a>
 
-<b>2. Former Canadian Prime Minister Paul Martin dies at 88, his sons say</b>
-國家：加拿大｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Former Canadian Prime Minister Paul Martin dies at 88, his sons say
-<a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWI2NEExMWV0V0czOVI5cGsxMTRDU1MyREZGS1BPVFFJRTdkTTh3X2cwRUQ3ajd5cklnWm9mNWNlc0JFWVg3eGdJSEdFSVR6ck1pdmJLR3hTc0pfOUZYS0JEUG9sZV9vYUY1MnJqTFhtQk9zNDM4LUJaVGhCQ0RTXzBockNaSXctbjlkOUxoeHJuY1JOM1RLOE1MOURid1E?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxONVpVR2xRNF9SWU91LWhhZlhpVE1jOGM2R0xkU3pHTGJZS0h3QlJFWF9FOVVtbDMtMXNLYnpzT0F6OFVYU0lQQ0NEcmpRbnZLdE05UUZZcWN2T1E5ZDVxdGEtcUdOLVh4ZXROb1RnbG4tck0yWHFaT2tpUFpDV3Y0TG9GTWdjSDRQYlJSVEJEX0JKc0pOYWRaSA?oc=5">AP</a>｜<a href="https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+<b>2. Tesla gets EU approval for ‘hands-off’ driving technology</b>
+國家：歐盟｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Tesla gets EU approval for ‘hands-off’ driving technology
+<a href="https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2?syn-25a6b1a6=1">原始新聞</a>｜<a href="https://www.dw.com/en/eu-greenlights-assisted-driving-software-for-musk-s-tesla/a-80229749?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html">CNBC</a>
 
-<b>3. Democratic socialist Nithya Raman sworn in as Los Angeles mayor</b>
-國家：印度｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Democratic socialist Nithya Raman sworn in as Los Angeles mayor
-<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkhEMExjX0ZTbTFOcjdiTUVQUGY5T0hUNU5qOHU0bkN2U0pmUnQ3Y0ZuNUNKWmhYaTZLdEtmdS1zekZ6NjRYZ2daOFpwaXE4NXBKZExVR09HRWFQbDdUX0Z6OTZPMFRpQlFOa3MycE1CbC1Ka3JOSTlJZUphSWdCa3BkdWxVVEZwcnRPblRsSHE4XzJiRnpyLU9YanU4dDJjWWc?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in">The Guardian</a>｜<a href="https://www.france24.com/en/americas/20261214-democratic-socialist-nithya-raman-los-angeles-mayor">France 24</a>
+<b>3. Russia and Ukraine begin largest prisoner exchange of the war</b>
+國家：俄羅斯｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Russia and Ukraine begin largest prisoner exchange of the war
+<a href="https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.dw.com/en/russia-and-ukraine-stage-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss">Al Jazeera</a>
 
-<b>4. British leader says Russia was behind a cyberattack on the UK energy sector in June</b>
-國家：俄羅斯｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）British leader says Russia was behind a cyberattack on the UK energy sector in June
-<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2hBSjVGSHFhRVhjWHkwR3F6NHZRNGw5Ui1WY2xyVTRCOFlfVVozUW9vRUlWbllOMEdDNFJ2Sl9BQlJDa01DcllXZFFia2FlT1VHWi1yZkZJMzhacWpfNVU3TGFzQWdid1J3VEpYTWFMcGN1NVQwZ1JjTnY5T3Vhd0xWRW5waWxWNU5tRU1oM2wwS1pvUG1zNlJmYVdySms2dGd6UEFhREdsaU1p?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ29KTEJ0VVRGM3FySUdGTWczYzZaN1UwVjdUYUl3Z3RCNk1HLVR1ZzBkZ3JmdWlPMGhfNzJYLWJCZ3c4ZDE0R3pVZkd6SWZjTmpmZU9Xc0VfXzBTem52N0VvSWhOM1RxcWM4b2lDbDdNQ2kzbXMyMWJQNzJna0JfclRtamFfWkk4UTBvOFRRUQ?oc=5">AP</a>｜<a href="https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html">CNBC</a>
+<b>4. Russia and Ukraine say a major prisoner swap is underway, exchanging 500 from each side</b>
+國家：俄羅斯｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Russia and Ukraine say a major prisoner swap is underway, exchanging 500 from each side
+<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTRXUDJhNmJSZHJCMXpRQkdwcjlrU3BBLWdjdXR4YjVzVFFtVDZ0NmhsVWhtRUdmaTZqOHF1eTV1MHFLdFM5eVFGdm9vM0QtTlQwUVBtRnlLZUpMNFRVWVVNNWRqYThkUTQ1N2VaTTRySWtwZlVPZXBfc0drT0ljWHlqWTBINFRIdVp3eWdMb3R0TFBLT2ptOWZuaFBYN19SLWc?oc=5">AP</a>｜<a href="https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says">France 24</a>
 
-<b>5. Strong earthquake in northwest China kills at least 61 as rescuers search in freezing temperatures</b>
-國家：中國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Strong earthquake in northwest China kills at least 61 as rescuers search in freezing temperatures
-<a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures">The Guardian</a>
+<b>5. Tails of two planes collide on ground at New York&#x27;s JFK airport; three people slightly hurt</b>
+國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Tails of two planes collide on ground at New York&#x27;s JFK airport; three people slightly hurt
+<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOZGtmSExEZHIxVTZnMWhHR2t2R1NFdDlLdkdyUmtMWUlFdllmdThtV1JTMHdabnF5VFhsU29JOTNlbm5QS2ZQdU5CZEVwSXZlbERjckxTT09tMnNUd2lFNWJ6eDUxR1NCV01ZbzBSRGxBS2xidVVEUUplTWViU3lHUVJWZXpWODROelZsVDVSalNORnN4LXg0cFVTWQ?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGdvOXJsQ3pnd0g2UzFLRVhmMERkdVNQMUFUTE9Ed1JLc2dSQ0NHc1poWWNLN2FNMmtuZmh4dkV4SGgyMlo5MU9GWkU1RGxjWUd2MUJNWWh5Q2pXVVlpVFJ2T3poMVBQZ2FscXYya09tMk1iSGpBODF2clZZY1VvR2hSa3ZaUHRINU9wT2VhekJwVVE1aDBRWjZ6emVWcTlhQk1Nd2pVcU4wX3M?oc=5">Reuters</a>｜<a href="https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
 
-<b>6. Somalia&#x27;s national airline takes off again after 35 years on the ground</b>
-國家：肯亞｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Somalia&#x27;s national airline takes off again after 35 years on the ground
-<a href="https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu">The Guardian</a>
-
-<b>7. Trump will host new Israeli PM Eisenkot for talks in Florida, officials say</b>
-國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump will host new Israeli PM Eisenkot for talks in Florida, officials say
-<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPR01xaUJkai1Vc3Z6dF9tMy1yZG5BUEhrRkZLUjdWbnZ4ZG55d25taE5lN1hBcWZzbFpJUW9VQzZVTmVQRmUzNmFxZXBZY2J4VFVGUF85dTlFczBLVVloRTNlY29PLU9wbnVwZW5iMVJIcjJNaDByX1NLM0VHdV9VWktUMGVLMVdOTEtrOEVsQjdzcmlxUjVxcHRjb2tZdw?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
-
-<b>8. Israel&#x27;s Eisenkot expected to meet Trump in Florida this month, officials say</b>
+<b>6. Morocco appoints first ambassador to Israel to deepen ties</b>
 國家：以色列／加薩｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Israel&#x27;s Eisenkot expected to meet Trump in Florida this month, officials say
-<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month">France 24</a>
+摘要：（未翻譯）Morocco appoints first ambassador to Israel to deepen ties
+<a href="https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador">原始新聞</a>｜<a href="https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel">France 24</a>｜<a href="https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss">Al Jazeera</a>
 
-<b>9. Israel&#x27;s new government approves official inquiry into security failures around the Oct. 7 attacks</b>
-國家：以色列／加薩｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Israel&#x27;s new government approves official inquiry into security failures around the Oct. 7 attacks
-<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNaTNYTWNwWlVPX25ydkxWcmw5d3NzUmY0anpmS2Y5Y18wajN4T2poUXN1QnpWTG9qa2ZpQ0NmN1N0aTBBb3I1X0RXOXhUa09ZTDZhMEs4ZDBaZHJkb19mT3ZTalhXNW11WHNKemlSRFhVeHFnNkFDR2NwNjlLM2JZTm9Nd0h6cEdxOHFHOTJMVUxsYUgwT2Y0eDBReVVnclpZdzhnc1c1cw?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages">France 24</a>
+<b>7. India&#x27;s top court to review Air India crash report privately, decide later on release</b>
+國家：印度｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）India&#x27;s top court to review Air India crash report privately, decide later on release
+<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNdllWUzNQVUE4MVpHMWt3TmZSUDZGd2k4eEQ4YWhJUzJOUUszYnBfZ1EzdFdwcTc5OGVMQWp2MjNLNzNZZzJsck4yLXZuT0hvMDNyVF9NdzF6SEE5R01DY2JZQ0puZHlrQ2lpcHBCck8wZnpNcTJuTk9XSlp1d203cmRUcU1wa3JpLWdyTU1rZHFKRTc3aW9NbGdzUDg3bEhtMFE0SmpZeWJTRTBKOWxWMURn?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.ft.com/content/87b6050f-ad26-45c4-859d-98ab80e9c55d?syn-25a6b1a6=1">Financial Times</a>
 
-<b>10. Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders</b>
-國家：美國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders
-<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5">AP</a>
+<b>8. California Supreme Court indicates governor is 1 vote short in bid to commute death sentences</b>
+國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）California Supreme Court indicates governor is 1 vote short in bid to commute death sentences
+<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPdEdTVVk0bUJkdGNqRFZzN2QzTVlSUTh4OUw2VjBzbVBScEFmZGVSOGpycWg4QzFoQmRueXh5NWJBWEtBNGNpdWN3cncxQkdiZWRMV0dIV1h0MXRkRnFtaWJneGlEcDRFOHlpOXRiY3kwMHJXb2haVEdVMWFGNUlFMXJYRFJiaDZLTUE0VzBCeWNGNE1xaGp1N1dNZ3EwNEp2dUg0czhRNA?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/us-news/2026/dec/15/california-supreme-court-death-sentence-commutations">The Guardian</a>
+
+<b>9. Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ</b>
+國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ
+<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXJmU1RwZjF1V2hHcEhYMnZNRl81eHptd002RlhUWlhFbUFhaDk3TFI4cHp2VjZuOFNON0NfTmFiUkhMTU1oQ2otMVVqSTZLOFRXUXB2QzBSaXNVajlPcXpPMDdCUXZIOU11VF9zbTZEMzN2cWk3Wk5DMjdlSzFsekxjcXJsX2FZTEdudGVsX2JHNHF4dC1UVnhpUU41dnNOeHR5Q2dwVFh5eG5nWXRQc0pYanI0aXFQaXAyZlc1dG0?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+
+<b>10. New York Times signs expanded AI content deal with Google</b>
+國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）New York Times signs expanded AI content deal with Google
+<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0NWcGV4Sl8xLXhXb2Q1WVhHTU9HMHZLZ0FTWDRMWVpVcld6MEFSdjZ2dnZFbTdGdnZsWTJ0NlZxX3Z0amUxc25kLXU5XzBEMmdTcjNOZ1AxN21TMWdsNzBXWm5tNUxtMlZDVFlMVjJGZURPQUJCd3BpQXB0VjVtR2pmV2lVQ3EwMm5KbUNFSVB5RzlRbFphQ2daeUQwamRVY0kwRFVwVDFrVkxTaksw?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016">CNA (Channel NewsAsia)</a>
