@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/12/16
+日期：2026/12/17
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Russia and Ukraine say they&#x27;ve exchanged 500 prisoners from each side in the first stage of a swap</b>
-國家：俄羅斯｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Russia and Ukraine say they&#x27;ve exchanged 500 prisoners from each side in the first stage of a swap
-<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTRXUDJhNmJSZHJCMXpRQkdwcjlrU3BBLWdjdXR4YjVzVFFtVDZ0NmhsVWhtRUdmaTZqOHF1eTV1MHFLdFM5eVFGdm9vM0QtTlQwUVBtRnlLZUpMNFRVWVVNNWRqYThkUTQ1N2VaTTRySWtwZlVPZXBfc0drT0ljWHlqWTBINFRIdVp3eWdMb3R0TFBLT2ptOWZuaFBYN19SLWc?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5">Reuters</a>｜<a href="https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says">France 24</a>
-
-<b>2. G20 declaration makes no mention of Ukraine war after Lavrov controversy</b>
+<b>1. Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump</b>
 國家：美國｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）G20 declaration makes no mention of Ukraine war after Lavrov controversy
-<a href="https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html">CNBC</a>
+摘要：（未翻譯）Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump
+<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNenY2cl9DaE02VUNPT1RiaGhsYm5acGFfaGxlenFXOW8yZldQa3J2WVZHMlU2a3puUlhtZlR5MnNVZlJqaHV5OHkzRVVCUVpDV1FjNUp3NzluQmNmQVFpbndLN3A0eUFvREhfVHVnSDNvLWFSNEpsYVc1VnpuVUNGdGpYUGpSMzZPVkVvM0tvVll0TFJkYm9fZVhPSVBkVEw3RzY3OC1MQmJpem1SblhFVWZHdFo5dlU?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNSk1qZi0xd3VWWHNPVktVOXBVdEdjSUNJc3FKVFF5a25YT1pXVG53ZzJpTGhVYUNHZC1PWjlGRnoxS3EtRDlmZHZ0cXRaMWs5RlZVU3ZaYk81NzhlVEREZEtPOFdqalVjY1RmczFEbzA4RlNJaUdBZThKRGVRUWtfTmpjaTVkeS1rZlFuaHFVc2cxc1o4eVdjZll3?oc=5">AP</a>｜<a href="https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&amp;at_campaign=rss">BBC</a>
 
-<b>3. Trump closes G20 summit saying Putin wants a deal, but Zelensky does not</b>
+<b>2. Trump closes G20 summit saying Putin wants a deal, but Zelensky does not</b>
 國家：烏克蘭｜重要性：8/10｜多來源報導（已交叉比對）
 摘要：（未翻譯）Trump closes G20 summit saying Putin wants a deal, but Zelensky does not
 <a href="https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html">CNBC</a>
 
-<b>4. Nvidia CEO Huang acknowledged more affairs with foreigners, sources say</b>
-國家：台灣｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Nvidia CEO Huang acknowledged more affairs with foreigners, sources say
-<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html">CNBC</a>
-
-<b>5. Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened</b>
-國家：烏克蘭｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened
-<a href="https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates">原始新聞</a>｜<a href="https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-all-1573-rdf">DW</a>
-
-<b>6. EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war</b>
-國家：俄羅斯｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war
-<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war">France 24</a>
-
-<b>7. Three Salvadoran soldiers killed in Haiti gang raid</b>
+<b>3. Oil prices rise as Middle East tanker attacks revive supply concerns</b>
 國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Three Salvadoran soldiers killed in Haiti gang raid
-<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPSTNiRFRqUDBtR2VmRFI0REhmSVJfX2FBRTVtbGFSLUpULWcxVGc1N0xYSDREYTlmajFkNURxYXpFS0otSUl6TzA5RXY5VUZ5TUI2MFMydzEydDBQcEozMXVDc0MydXRFa3A0QjIwMVotQzRKWmZWdzhWRGRuMldRYW1KRmJQWWtRMWpsSnpsbVRKVXF6YjQ4b0Qyb1lwSzc3?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti">France 24</a>｜<a href="https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss">Al Jazeera</a>
+摘要：（未翻譯）Oil prices rise as Middle East tanker attacks revive supply concerns
+<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-6721801">CNA (Channel NewsAsia)</a>
 
-<b>8. Australia probes criminal links to cyberattacks as Albanese urges AI safeguards</b>
-國家：澳洲｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Australia probes criminal links to cyberattacks as Albanese urges AI safeguards
-<a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTljT3hXSWR4MGtod1lXNG1GSEFpd00xSExmNUxaczJWU3pueWlDbG5aaG85clBBTlRiblFCcHlTUGxtZXZ0bmFDUkRnNWMzQ3A5dHdWVVJ4ZXVxQlFIS3ZTQmFVNFRlNHJEd1VrT215dlZOVGFOZTJtZnk3VVd5V05Oajd1eFJPdDM2TW11T3lDNFVqTWpQVk51TTdKUDgwaU5tZGNNbDZNY0dRbHZSZmcwOE95UEtJZnpaV0VGbnItYW9L?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss">Al Jazeera</a>
+<b>4. EU leaders agree Ukraine can take further step in membership bid</b>
+國家：烏克蘭｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）EU leaders agree Ukraine can take further step in membership bid
+<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOLUpMd0gxcFdLTDNHTDlub01LeWd4ck80QVQ1UFRLVlloVHl1enZ3R0U2cjlUQmFlNEZEbFczLXM4dWtGb3J1cFJCVXVOVks5ZzdDWmtiZ3RrdF9IbGl2UWlJbnQ4cDV2NnYzTDhGcVlpT3Z5TmF0cUVJbFd0SEtnWUM2ZmJSdEVvWW91clR0SUlYczQ3dGNLeHV1SkhBUENNaGdQR1lR?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/eu-leaders-agree-ukraine-can-take-further-step-membership-bid-6721606">CNA (Channel NewsAsia)</a>
 
-<b>9. Trump says he spoke to China&#x27;s Xi about Nvidia&#x27;s Huang</b>
-國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump says he spoke to China&#x27;s Xi about Nvidia&#x27;s Huang
-<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNVXBsSnZveWZtOFk3NzFlQ1NHbkFKWElER2VIZHE0MXgtRC01ZGtiaVdOLUc5NUZvTENiWTlSdDM0T2FlbklxTTNyaVpLbEhFSjk4VU40OXZoVnZsV0FqXzJrZjJnVmxIN1B1czVhUk9oV2dRSU9vRWhiT2ZnZVFOSE9Ha0VuVjN5ekdUOUNoT2NkNllzbm9RR2JsXzZzUQ?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html">CNBC</a>
+<b>5. Trump says Amazon, Microsoft will be allowed to sign White House Accord</b>
+國家：美國｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Trump says Amazon, Microsoft will be allowed to sign White House Accord
+<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-6721766">CNA (Channel NewsAsia)</a>
 
-<b>10. Woolworths says online shopping won’t return until 2027 after cyber-attacks</b>
-國家：澳洲｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Woolworths says online shopping won’t return until 2027 after cyber-attacks
-<a href="https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks">原始新聞</a>｜<a href="https://www.france24.com/en/asia-pacific/20261216-australian-woolworths-says-cyberattack-hit-online-shopping-won-t-be-fixed-until-2027">France 24</a>
+<b>6. Donald Trump</b>
+國家：美國｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Donald Trump
+<a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wVk5Dek1LUTk3V2t2cml3Q0lRWEhETXdYUzNTaUtrYW9ZYU5ybFVkbFduc3ZvV3VVTDVXMkl1NktRX3l6OU56M0h2MA?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/cd85648d-6aa1-474f-8ea3-7fdfdc9a8b89?syn-25a6b1a6=1">Financial Times</a>
+
+<b>7. TSMC confirms new $22.6 billion factory in Texas</b>
+國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）TSMC confirms new $22.6 billion factory in Texas
+<a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3V6ckRPNkUwSXVEUlBCZXZUeHM0X0hXVnoyM2tablBvY3Y3RTBLOEFnc0ZGdHJ3QTllOG5CamYtaG94SldzQnpqbVh5TFNZb01fV1A3eU9LOE5UNi1sZkhwZmVSQmJBQzdtbmZiWUtvcGlXSTVRYUhnQUx4eWhsTk9DV2MwRjhDQ2dBWkhPdlo2VFVqRzFHVEFtTmNnWWM?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/tsmc-confirms-new-226-billion-factory-in-texas-6721661">CNA (Channel NewsAsia)</a>
+
+<b>8. California police nab more than $200 million in stolen Nvidia chips</b>
+國家：美國｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）California police nab more than $200 million in stolen Nvidia chips
+<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPRl9SbEFObUd1dldtMy1kenYwY0F0X1pscUI0dnlYbUxnWDBuaEloeTJvVnRUNHVsWHUySGxnMUJqRS03OVpURXllNjROSnJVaVhwWjFuM1FDT2NuT2NpWUFSYTZ4dUViSTB0QUhuQXV5RTd1b1F3TFQtcFM4VmR6em5SX285YkxOQjBFa3Q0NC1idjJjcEFjZjdvSFFJd3RlUHVqYjUxU3E5S2tC?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html">CNBC</a>
+
+<b>9. UN Security Council fails to break deadlock over UN chief</b>
+國家：全球｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）UN Security Council fails to break deadlock over UN chief
+<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSW0wTXRBZzNmNVJWMGZtbXBpb1pGYnJWamR2WHUzZVVRMGNpczZ0RU5aVUhFNzhSOXJjWVBPSER4cTY1MzRVTGMxdHB5QVVoRy1pSjNSUVVfc2VYMnJPb1g2d2FYRjd0YUNIcGRqbHpCeWhDV2V6M2t6RTIwRmdwb0F3NE5tOTRGbGtJVnM5T1N1TGdiSHRhYUJQRm5FSTRrTXpFVzFSN2VHYi1DRHRFSEFsUDJoVDFr?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/4a46e451-5f82-49b5-827e-83351083409d?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss">Al Jazeera</a>
+
+<b>10. India and the EU sign ‘mother of all deals’ as they build trade partnerships away from the US</b>
+國家：歐盟｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）India and the EU sign ‘mother of all deals’ as they build trade partnerships away from the US
+<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcXc2Sy12ZGhIaWVRU0wtXy1fbkhLSnktbVI1S2MwN0RuUVpNaGlrak13RWZVampOT0s1WVl2eVBFUU90a014R2FiYlc2N3RweVhvT3NQX1FjdUUtTTFBd1lMTDh5OGZZczRYSDJJaXZLY3p4WXhQMzdOVUl6Wl9EQTZtRDJYdTN5SW5LMXN5MVFvRUlpSlo0cVB0SU1SbDNsemlockRsWHM?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTB1V3dsTWJrMWlwSFJ2LVFRU19yS1FndklBQS1mNkFjbzdPVVpzZFlhTVl0MFBtZTZIak5MMUtqLVFqTzdCNkppVlhrUjA4ckJJeXhmbWxBWnpTZFRRbW5rZXNNOElwS0pEMWNjRldwSlZoYnFzQ2lDRWdveXBaR1oxZkxNZzU1amc?oc=5">Reuters</a>｜<a href="https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals">France 24</a>
