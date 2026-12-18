@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/12/17
+日期：2026/12/18
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump</b>
+<b>1. New Epstein files bill becomes law after US Congress overrides Trump veto</b>
+國家：美國｜重要性：10/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）New Epstein files bill becomes law after US Congress overrides Trump veto
+<a href="https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates">The Guardian</a>
+
+<b>2. Trump&#x27;s Board of Peace signs Egypt deal to train new Gaza police force</b>
+國家：以色列／加薩｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Trump&#x27;s Board of Peace signs Egypt deal to train new Gaza police force
+<a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxPUjNidVRpWnlZV2RaVThzcmNjZHdsaFZveVJ4cDN5ME5vQ1p6aWh2bHcySTBQSjVFWklaX3RZMkdUZi16eEcxVUJweVBYdW1XYVIxLXhyd1VvYzFVWE5GOE1JZ1pXeGZGTmV0ZE5oSUt1ZzhwanluZ0J2dXV2c0pNNTBGamJUWXJyLU4zdXJZYlQ1Q3p1MlEzSE5melZ0ZHRJZWpmZjVfRzRQQkVaTTJWYlplR3ZvZw?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump">The Guardian</a>
+
+<b>3. European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war</b>
+國家：伊朗｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war
+<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1F4VnZfU0pCOUJNcnMxb2NmY0x2MkliZzdsSWEyajdDNlJ2NnZPdEpRbEd0Q01Dazdfb0REN3JhbTljSVJzV2lBeHJkaFoxT0xDNTdwTmpzcGdRSS1waWpVY2FYdlJHQXBOaDJPdmRxR3RfUUQ4NXlGMWZ2Nm1VNk5xNG1MLUdlRWZRWXAzeW5wMHVHWjM3enEySGxzN0tU?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf">DW</a>
+
+<b>4. Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override</b>
 國家：美國｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump
-<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNenY2cl9DaE02VUNPT1RiaGhsYm5acGFfaGxlenFXOW8yZldQa3J2WVZHMlU2a3puUlhtZlR5MnNVZlJqaHV5OHkzRVVCUVpDV1FjNUp3NzluQmNmQVFpbndLN3A0eUFvREhfVHVnSDNvLWFSNEpsYVc1VnpuVUNGdGpYUGpSMzZPVkVvM0tvVll0TFJkYm9fZVhPSVBkVEw3RzY3OC1MQmJpem1SblhFVWZHdFo5dlU?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNSk1qZi0xd3VWWHNPVktVOXBVdEdjSUNJc3FKVFF5a25YT1pXVG53ZzJpTGhVYUNHZC1PWjlGRnoxS3EtRDlmZHZ0cXRaMWs5RlZVU3ZaYk81NzhlVEREZEtPOFdqalVjY1RmczFEbzA4RlNJaUdBZThKRGVRUWtfTmpjaTVkeS1rZlFuaHFVc2cxc1o4eVdjZll3?oc=5">AP</a>｜<a href="https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+摘要：（未翻譯）Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override
+<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGdqclZzcWZWejBhMjNzdU84U3dnQWxyMC1FSHp1Ym1TTnYwVDc2eWtrUFcwN2lBLXQ2eldMaFJMTDNFWU1BdTI0OUhwZElKeFp0UWpVcWRQaEUxZER6V0p0c1ZVV2pqRmJpaDdSWDlHbFFHNGhYaWI4Z21mM2ZWZmtUUUtZOFdzbU4xVFQtWmJIdGNwY1AxSjFGTGVEOTN3eERVamVZTGo2eEMzRVpNQWo5MnVnR3Nh?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxONHowcEdEVG9hWWF2NHRxcEdzTGlhXzl4Zi1aMXF4bkJHWGp3OGI4Z3l2LWdaaWpaNDdhUXNaU2RjVFJTem5pWXJWVVVMRVVxaExDWEtfY2szQWtua1NMWlhjeUNlS0JwUWJUMmlobXpXZU4taGR4SkJLNHI2M0VWY2R6dGtJS3otVzhVamhTWDVmLVpzVTlkWjlLekpMVkxjQ2ZoUQ?oc=5">AP</a>｜<a href="https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill">France 24</a>
 
-<b>2. Trump closes G20 summit saying Putin wants a deal, but Zelensky does not</b>
-國家：烏克蘭｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump closes G20 summit saying Putin wants a deal, but Zelensky does not
-<a href="https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html">CNBC</a>
+<b>5. Lutnick grilled in US Senate over Nvidia scandal</b>
+國家：美國｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Lutnick grilled in US Senate over Nvidia scandal
+<a href="https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss">Al Jazeera</a>
 
-<b>3. Oil prices rise as Middle East tanker attacks revive supply concerns</b>
-國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Oil prices rise as Middle East tanker attacks revive supply concerns
-<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-6721801">CNA (Channel NewsAsia)</a>
-
-<b>4. EU leaders agree Ukraine can take further step in membership bid</b>
-國家：烏克蘭｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）EU leaders agree Ukraine can take further step in membership bid
-<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOLUpMd0gxcFdLTDNHTDlub01LeWd4ck80QVQ1UFRLVlloVHl1enZ3R0U2cjlUQmFlNEZEbFczLXM4dWtGb3J1cFJCVXVOVks5ZzdDWmtiZ3RrdF9IbGl2UWlJbnQ4cDV2NnYzTDhGcVlpT3Z5TmF0cUVJbFd0SEtnWUM2ZmJSdEVvWW91clR0SUlYczQ3dGNLeHV1SkhBUENNaGdQR1lR?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/eu-leaders-agree-ukraine-can-take-further-step-membership-bid-6721606">CNA (Channel NewsAsia)</a>
-
-<b>5. Trump says Amazon, Microsoft will be allowed to sign White House Accord</b>
-國家：美國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump says Amazon, Microsoft will be allowed to sign White House Accord
-<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-6721766">CNA (Channel NewsAsia)</a>
-
-<b>6. Donald Trump</b>
-國家：美國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Donald Trump
-<a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wVk5Dek1LUTk3V2t2cml3Q0lRWEhETXdYUzNTaUtrYW9ZYU5ybFVkbFduc3ZvV3VVTDVXMkl1NktRX3l6OU56M0h2MA?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/cd85648d-6aa1-474f-8ea3-7fdfdc9a8b89?syn-25a6b1a6=1">Financial Times</a>
-
-<b>7. TSMC confirms new $22.6 billion factory in Texas</b>
+<b>6. Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing</b>
 國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）TSMC confirms new $22.6 billion factory in Texas
-<a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3V6ckRPNkUwSXVEUlBCZXZUeHM0X0hXVnoyM2tablBvY3Y3RTBLOEFnc0ZGdHJ3QTllOG5CamYtaG94SldzQnpqbVh5TFNZb01fV1A3eU9LOE5UNi1sZkhwZmVSQmJBQzdtbmZiWUtvcGlXSTVRYUhnQUx4eWhsTk9DV2MwRjhDQ2dBWkhPdlo2VFVqRzFHVEFtTmNnWWM?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/tsmc-confirms-new-226-billion-factory-in-texas-6721661">CNA (Channel NewsAsia)</a>
+摘要：（未翻譯）Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing
+<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQYTdGWTJRak1QNnFvSFNuVFBqUmEwMUMxbXRIQ1lRWkZtck5LaWZtckViNzE2WkRFT2xYd25sZWJSclBfX2Fxa0J2NkRJUlFoR0xsQVBTX1ZFOW5xbTZEbmYxbmFpT0IxZU8xT2Rmb2cwR3kyVGRJTUZkUlNENVdYWENNd2lqc0FWLThDQjZsbkZXUkd4V2ZCOWlrekVpWlBsd0dOVE1hZTRfU3ZlYmlfRXBHVQ?oc=5">Reuters</a>
 
-<b>8. California police nab more than $200 million in stolen Nvidia chips</b>
-國家：美國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）California police nab more than $200 million in stolen Nvidia chips
-<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPRl9SbEFObUd1dldtMy1kenYwY0F0X1pscUI0dnlYbUxnWDBuaEloeTJvVnRUNHVsWHUySGxnMUJqRS03OVpURXllNjROSnJVaVhwWjFuM1FDT2NuT2NpWUFSYTZ4dUViSTB0QUhuQXV5RTd1b1F3TFQtcFM4VmR6em5SX285YkxOQjBFa3Q0NC1idjJjcEFjZjdvSFFJd3RlUHVqYjUxU3E5S2tC?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html">CNBC</a>
+<b>7. ICC unseals arrest warrants for 2 Venezuelan officials in crimes against humanity probe</b>
+國家：委內瑞拉｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）ICC unseals arrest warrants for 2 Venezuelan officials in crimes against humanity probe
+<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxQLUd1MDYweTlWRjNnaDNfb29jTUxRb2xJZ21XVncwb1d1eW1zZjU2WThmbFBIR3k0TDVnTERiZzctT0t4eU1la01zSng3OTdBbS1LUk1pMHBWVzlfWVQ4MWl5VnRaMjVzTmJZeUlSNXhUYjVHSFF0YVNQSkwwMl93QUlDdnR6U2U5LV9QdHBVdnB4Smx0WGNPeVNGYw?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela">The Guardian</a>
 
-<b>9. UN Security Council fails to break deadlock over UN chief</b>
+<b>8. Netflix wins US rights for 2030 and 2034 World Cup, FIFA confirms</b>
+國家：美國｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Netflix wins US rights for 2030 and 2034 World Cup, FIFA confirms
+<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYjBDX0JsN0w0aXZtbXlsSmcwTXQtSkpTbEZCd2lCYmJ5enQwT3BaSE5SeWRMVjIzWkxoTXJrUGF1SDdoQnJ3Q1lheXZ6MlZSQmJ1NGhDdFd3am1PcTRtSkNfLThkVXQydEhnaGZQUE83VXZ0SW1tZDlsaWhhSGFOc2VKbHFmTFY5VDNSMGswdWNJMkdfNF9taG9BM0xNWUhoU2JXbmNQempjZw?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html">CNBC</a>｜<a href="https://www.channelnewsasia.com/business/netflix-wins-us-rights-2030-and-2034-world-cup-fifa-confirms-6724216">CNA (Channel NewsAsia)</a>
+
+<b>9. Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal</b>
 國家：全球｜重要性：5/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）UN Security Council fails to break deadlock over UN chief
-<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSW0wTXRBZzNmNVJWMGZtbXBpb1pGYnJWamR2WHUzZVVRMGNpczZ0RU5aVUhFNzhSOXJjWVBPSER4cTY1MzRVTGMxdHB5QVVoRy1pSjNSUVVfc2VYMnJPb1g2d2FYRjd0YUNIcGRqbHpCeWhDV2V6M2t6RTIwRmdwb0F3NE5tOTRGbGtJVnM5T1N1TGdiSHRhYUJQRm5FSTRrTXpFVzFSN2VHYi1DRHRFSEFsUDJoVDFr?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/4a46e451-5f82-49b5-827e-83351083409d?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss">Al Jazeera</a>
+摘要：（未翻譯）Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal
+<a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPcmM0cDAxNTM5aEZ4Sl9lN2gyVi1aRnFWV0ZJSWlqcUM4eFp1OXlzYnRiUjJsVUd3NWR0RzlBVDVGLU9CWUhvbGUtdExhZE1LSi1xSVhETEVwbjJ4TTBQVVdodFV2ZTZyelZsTm1pLXRhZEVyZVpGcnJmVDhtdEZlbHhzOTN5SFoybkl0NFhoVVM?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQNFRWUUV2SXZSbnVkdjZ0MkFkZmtLRXlDWjVvbjJfMUhGaU56NkVJcmNSOUZTVzcwbTI2YWxnRTB2VEgxTURqQ2wtaUVaNjRmbUI0T2t1NGhIREpGTlBXSXdWNU5vSW9yTjc3cXFNR2JseDR5SUpkUUdZd0plSG1WV1pWWlBRZ0p4TzBFT1ZlRE44aWowdEtScHcwMnAyZ0o4dTFNQllTNmlJS213TFo2R01aSFBjamVicVZyVA?oc=5">Reuters</a>
 
-<b>10. India and the EU sign ‘mother of all deals’ as they build trade partnerships away from the US</b>
-國家：歐盟｜重要性：5/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）India and the EU sign ‘mother of all deals’ as they build trade partnerships away from the US
-<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcXc2Sy12ZGhIaWVRU0wtXy1fbkhLSnktbVI1S2MwN0RuUVpNaGlrak13RWZVampOT0s1WVl2eVBFUU90a014R2FiYlc2N3RweVhvT3NQX1FjdUUtTTFBd1lMTDh5OGZZczRYSDJJaXZLY3p4WXhQMzdOVUl6Wl9EQTZtRDJYdTN5SW5LMXN5MVFvRUlpSlo0cVB0SU1SbDNsemlockRsWHM?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTB1V3dsTWJrMWlwSFJ2LVFRU19yS1FndklBQS1mNkFjbzdPVVpzZFlhTVl0MFBtZTZIak5MMUtqLVFqTzdCNkppVlhrUjA4ckJJeXhmbWxBWnpTZFRRbW5rZXNNOElwS0pEMWNjRldwSlZoYnFzQ2lDRWdveXBaR1oxZkxNZzU1amc?oc=5">Reuters</a>｜<a href="https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals">France 24</a>
+<b>10. Japan&#x27;s core consumer inflation jumps in November</b>
+國家：日本｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Japan&#x27;s core consumer inflation jumps in November
+<a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUdHMDllZGxsZVpqcWd1bi1uZEs1YUlvRVZpNFh1bmp1cVQ5QXN5WG5nX3JIOUNkanVpS2RORXMzOWppckttenZaNm9oLVNrTHBTUUQ0UjlTT21HbGl4Y3dGdk9SZnBZNmxqYk1maFhza0VPU0R0OEZJMkMwOThvNHFwejVDWW82N1NQbU9YWVpleVlZ?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/japans-core-consumer-inflation-jumps-in-november-6724371">CNA (Channel NewsAsia)</a>
