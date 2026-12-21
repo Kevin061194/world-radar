@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/12/20
+日期：2026/12/21
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Melania Trump accuses Republican lawmaker of &#x27;baseless lies&#x27; about Epstein files</b>
-國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Melania Trump accuses Republican lawmaker of &#x27;baseless lies&#x27; about Epstein files
-<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkY1SWEyXzRLN2k4TXZjQ2k5R2laTVZ1SDR4cWFIdlZSV3N1a1lhelRxWXNURGszSDVCcjdYalpxSnRyYXhoN3NsWjgyUTJEZFlNRE9HSFplejNmRXUyaEp5a3VNWGtfdGN3Q3FkTGRyMDlfSzNmT1lhSUtGbXNkY1NzMXhUMjJuSUF0RmxIVG5wUGhpYTgtcFZiTkppWjVhMERELWdtQnpmSTg3SFBXOGV4d2JDYlBheW9BMA?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.channelnewsasia.com/world/melania-trump-demand-apology-lawmaker-epstein-6727511">CNA (Channel NewsAsia)</a>
+<b>1. US Senate passes export-control legislation amid Nvidia concerns</b>
+國家：美國｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）US Senate passes export-control legislation amid Nvidia concerns
+<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia">The Guardian</a>｜<a href="https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss">Al Jazeera</a>
 
-<b>2. Romanian president blames Russia for drone strikes on ships in the Black Sea</b>
+<b>2. Shares rise in Asia, inflation and Nvidia remain a risk</b>
+國家：全球｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Shares rise in Asia, inflation and Nvidia remain a risk
+<a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/shares-rise-in-asia-inflation-and-nvidia-remain-risk-6728621">CNA (Channel NewsAsia)</a>
+
+<b>3. Senate confirms more than 100 Trump nominees in one of the Republican majority&#x27;s final acts</b>
+國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Senate confirms more than 100 Trump nominees in one of the Republican majority&#x27;s final acts
+<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2hfNHo0UmFWeFhBRkI5eEN3aGQta090VXhPa2prQWlHNDl5RWVITHgxRVRaekFhS0xNRTltX2p4S21ZMUF3WldCTVZtbzZ0Smc1TjRvRHJsWkRoeHZnUi1PandKd1ZmRXRPdjI4UXdQb0libjhESEVtREJQYzBGNzEtUzB0RXpWcWI5UjdITTBsSVNVM1lUTEZrNjlJbHRET0ZFTk1JVVBEZU5falk1WUlOTF9qb3BRamQ0?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats">France 24</a>｜<a href="https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss">Al Jazeera</a>
+
+<b>4. Oil prices rise on supply worries stoked by Middle East attacks</b>
+國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Oil prices rise on supply worries stoked by Middle East attacks
+<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/oil-prices-rise-supply-worries-stoked-middle-east-attacks-6728671">CNA (Channel NewsAsia)</a>
+
+<b>5. Fresh strikes on Putin&#x27;s Crimean Bridge halt rail traffic, Ukraine says</b>
 國家：俄羅斯｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Romanian president blames Russia for drone strikes on ships in the Black Sea
-<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5">Reuters</a>｜<a href="https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf">DW</a>
+摘要：（未翻譯）Fresh strikes on Putin&#x27;s Crimean Bridge halt rail traffic, Ukraine says
+<a href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>3. US strike on alleged drug vessel in Pacific Ocean leaves three survivors</b>
-國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US strike on alleged drug vessel in Pacific Ocean leaves three survivors
-<a href="https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss">Al Jazeera</a>
+<b>6. Australia&#x27;s Home Affairs department hit in latest wave of cyber-attacks</b>
+國家：澳洲｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Australia&#x27;s Home Affairs department hit in latest wave of cyber-attacks
+<a href="https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more">The Guardian</a>
 
-<b>4. Cuba leader vows &#x27;hell on Earth&#x27; if attacked, after Trump comments</b>
-國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Cuba leader vows &#x27;hell on Earth&#x27; if attacked, after Trump comments
-<a href="https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/cuba-leader-vows-hell-earth-trump-comment-6727406">CNA (Channel NewsAsia)</a>
+<b>7. Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut</b>
+國家：黎巴嫩｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut
+<a href="https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon">原始新聞</a>｜<a href="https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>5. Netanyahu urges protesters in Tel Aviv to fight new Israeli government &#x27;everywhere&#x27;</b>
-國家：以色列／加薩｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Netanyahu urges protesters in Tel Aviv to fight new Israeli government &#x27;everywhere&#x27;
-<a href="https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/netanyahu-israel-protest-eisenkot-fight-everywhere-6727456">CNA (Channel NewsAsia)</a>
-
-<b>6. Jordan to execute three men over deadly church attack, state media says</b>
+<b>8. OpenAI halts AI experiment after agents begin pursuing own goals</b>
 國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Jordan to execute three men over deadly church attack, state media says
-<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss">Al Jazeera</a>
+摘要：（未翻譯）OpenAI halts AI experiment after agents begin pursuing own goals
+<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-6728571">CNA (Channel NewsAsia)</a>
 
-<b>7. Sydney to host William&#x27;s environmental Earthshot Prize in 2027</b>
-國家：澳洲｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Sydney to host William&#x27;s environmental Earthshot Prize in 2027
-<a href="https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation">The Guardian</a>
+<b>9. Trump says report on election fraud, foreign interference submitted on time</b>
+國家：美國｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Trump says report on election fraud, foreign interference submitted on time
+<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOMzNyeWFQd0RZV0h2d0xFSkEyc2dIYVU5Q1hBQTBydGFZcWdiYzNsSWR4RF9SZFFJWTdWSlB3MmRmUDBLc09sM0xHY1FKTGJvOU5Eci1qR0VHOFFKYjdFYXY2R3JjaUZ2NVJQUWRxZ1l3eEtnaTd2SXNDdDFJaWh6M1Zja1VXREExZ2hWRnNjZFQ4REtucmpjZTR0d0lEaHNKQmNwd01GYjgyZ0Uxc2Z2ZjFqbw?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference">The Guardian</a>
 
-<b>8. 3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific</b>
+<b>10. US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific</b>
 國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific
+摘要：（未翻譯）US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific
 <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RYVU9QMU96TWN3OVB5eUVIMTdmT0FrNEpIS0pBZzMzMVdQWHN6QkVUeml6M3hfSmk0SGFoQVcyNVFncnczaEhkTE16dGczLW5TZ3k3ckJqR1R4YnctTjZvdGgwOVJPMzBTT0lGU201RnRZREE5TTRPUGpWWmt5dzRlM195S2pOY0x0UE5jX3BjRzB4ak95WmNyQzZxcGZrTHZxa2VaZHROelU?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5">Reuters</a>
-
-<b>9. Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers</b>
-國家：以色列／加薩｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers
-<a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers">France 24</a>
-
-<b>10. Ukraine charges a suspect in the Kyiv car bomb that killed a military commander</b>
-國家：烏克蘭｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Ukraine charges a suspect in the Kyiv car bomb that killed a military commander
-<a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander">The Guardian</a>
