@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/12/21
+日期：2026/12/22
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. US Senate passes export-control legislation amid Nvidia concerns</b>
-國家：美國｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US Senate passes export-control legislation amid Nvidia concerns
-<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia">The Guardian</a>｜<a href="https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss">Al Jazeera</a>
+<b>1. US lawmakers vote for sweeping controls on AI chip exports to China</b>
+國家：中國｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）US lawmakers vote for sweeping controls on AI chip exports to China
+<a href="https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1">原始新聞</a>｜<a href="https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china">France 24</a>
 
-<b>2. Shares rise in Asia, inflation and Nvidia remain a risk</b>
-國家：全球｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Shares rise in Asia, inflation and Nvidia remain a risk
-<a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/shares-rise-in-asia-inflation-and-nvidia-remain-risk-6728621">CNA (Channel NewsAsia)</a>
+<b>2. Mohamed Mounir, renowned Egyptian singer who brought Nubian culture into the mainstream, dies at 72</b>
+國家：埃及｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Mohamed Mounir, renowned Egyptian singer who brought Nubian culture into the mainstream, dies at 72
+<a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPTW02M3FobVQyV0xsakRNQVhTdmJEMXM5a012WEprcWYzcUZSOVRDcDN0Q0laQkE4dE55N01yV3dCeDBQM3BrMXFGNnNab0ZXMWNuc0dCU1QxZXlfSUZWQk02V3l2TWFoSEc5MlRndzNITnRjNzVJUFFEamRuU3BualFTd1ROd0dWSE9iMUxEdGdrRjF0aWY0?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdW55ZkNYQ1Y4TlJRbjJEb1pwdmR4RnlPQ0QzelE2NTZZN25UVUdEYzltMjA4dzhHeHNfbWxwWFQtSUVhNUQwZThReTlFa0V2N1RiamNqU1FTeGw5QjVINjdjd0ZUTnM1MzhheFlhWUNXTGVxaVlzcElXMWxPdjZaV2hNWjlpNUxzQ3E3aFQ3U3NSTC1aaE1UOGpPbFZvUGtLRGthVnktNHdSLWZHVTlpNi0zR3dMUE9pa3ZKcklKeTZkZXNrUTZYdw?oc=5">Reuters</a>｜<a href="https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies">The Guardian</a>
 
-<b>3. Senate confirms more than 100 Trump nominees in one of the Republican majority&#x27;s final acts</b>
+<b>3. Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92</b>
 國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Senate confirms more than 100 Trump nominees in one of the Republican majority&#x27;s final acts
-<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2hfNHo0UmFWeFhBRkI5eEN3aGQta090VXhPa2prQWlHNDl5RWVITHgxRVRaekFhS0xNRTltX2p4S21ZMUF3WldCTVZtbzZ0Smc1TjRvRHJsWkRoeHZnUi1PandKd1ZmRXRPdjI4UXdQb0libjhESEVtREJQYzBGNzEtUzB0RXpWcWI5UjdITTBsSVNVM1lUTEZrNjlJbHRET0ZFTk1JVVBEZU5falk1WUlOTF9qb3BRamQ0?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats">France 24</a>｜<a href="https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss">Al Jazeera</a>
+摘要：（未翻譯）Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92
+<a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFQzX0dZdWhMZFpWMWVKNlIzc3FYMWxzU2VpeGlrYVQxS2M4SzZ3RHFyZ2szZ2lMVmQwV29aTVU4d3QxcHh3Ujg3aXB3RTItaHo5eF9yX211QTJBVFpyNlpJcHZOODVsZHoyaEtsbkhMNWg3eE0zc0hXcWVCQW81NWlwamgzdnRzaF9ZMGNMUUh6eUcwOEtoNHQ5Y0FEUmdoYnI1XzhESnBySG81TzV6S2Zn?oc=5">Reuters</a>｜<a href="https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&amp;at_campaign=rss">BBC</a>
 
-<b>4. Oil prices rise on supply worries stoked by Middle East attacks</b>
+<b>4. Lebanon arrests 9 former security officials as an indictment is unsealed in 2020 Beirut port blast</b>
+國家：黎巴嫩｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Lebanon arrests 9 former security officials as an indictment is unsealed in 2020 Beirut port blast
+<a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0lkVmJpcjJpckRhZERVa2Z1QnZjVVFVVWJUSHlXcEZPZ2F4VXFWcnhWeUFyRmZtcGhKUmpxVWpETnU0eklhOXdWdjhabm16QlZ1aTVkM3lTNi0tWXpaek01bTJfWEZUYkprNWhtM0ZSVkc2YTJGQTFPUFlmeFlIMjhPMnpldUFxZVIyU1FWQUNaM082bmlRV2d0dFJCM3AwT0hiWmFJV0I4TDViRF9ZNklfSTRPalM3NkJIQ3p1TFN4VEJoU3d4VUtyMVlYQQ?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXFVNVRDbzBIbkJNeEtHd3BNc05YZUIzaENRRGJfeTFyaElNMV85OV9ick1kTW8tOF9WTFNseU8xRTlEV2t2Mjlla0picjVLTlNnR2tXb0JQc2hhZ2E0Y2pYVmpkc1J3M2JCc0hWZmFyXzhnNU91VHZJdkFrdjVWN3N6SnNqQmFNWHRWM2U1cWlSVFRwNDJRbW5VUQ?oc=5">AP</a>｜<a href="https://www.ft.com/content/d0337b2d-c50f-4ef7-a477-2f04a6c43d6e?syn-25a6b1a6=1">Financial Times</a>
+
+<b>5. North Korea adopts new measures to bolster nuclear forces, Kim says</b>
+國家：北韓｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）North Korea adopts new measures to bolster nuclear forces, Kim says
+<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-nuclear-forces-party-meeting-6730921">CNA (Channel NewsAsia)</a>｜<a href="https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss">Al Jazeera</a>
+
+<b>6. Saddam Haftar to take over as Libya&#x27;s eastern military chief, cementing family hold on power, official says</b>
 國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Oil prices rise on supply worries stoked by Middle East attacks
-<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/oil-prices-rise-supply-worries-stoked-middle-east-attacks-6728671">CNA (Channel NewsAsia)</a>
+摘要：（未翻譯）Saddam Haftar to take over as Libya&#x27;s eastern military chief, cementing family hold on power, official says
+<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXlXMFJzcFZ5YzJ0WTRKWl9XZzBYaUM2R3d4RkdHbDc1OUlrZ0FhRm8xVnM4RnJZVE8yeHF3aXpZcUlUbW1jU29rZnlpMmh1ek9FQ0x2SHdfZnVOa1g0b0E5XzZrS2lnY0UwM2wxYlp3d2pMcHp1OThEZHpMLU0zRk43c0dJbkpHSDBNQmJzMF95NGJtVjJpS3p3SlJPSWZqMGdaRGltU1VfamgzSWhiMVowMlpMMjVxTU40WERINUZBX0JEa3FiVg?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military">France 24</a>｜<a href="https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss">Al Jazeera</a>
 
-<b>5. Fresh strikes on Putin&#x27;s Crimean Bridge halt rail traffic, Ukraine says</b>
-國家：俄羅斯｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Fresh strikes on Putin&#x27;s Crimean Bridge halt rail traffic, Ukraine says
-<a href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>7. Australia&#x27;s Albanese vows to protect supply chains amid wave of cyberattacks</b>
+國家：澳洲｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Australia&#x27;s Albanese vows to protect supply chains amid wave of cyberattacks
+<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanVuQm5zRTh2QUZRelJnZU8tUmp4b3d2bHRkZkxOd0pQUDc5YTNhWkctU1U4Z2g1YVF1U1Z6T21FN0xqX2xiejBvUVdZMjFwUnIyQTR1QjlLSTRpTzR1RXdFMGFiYm1rZThQUUpLVkljVl9KRjZDOHJMekFyelI2SWF3VTFtSDZyb2FHcWdScDFUZXRCVlRsWm8zNVRqckZlTDByR01HN0dkeG5BY3RZbzUxZl9WMGdXbjczRmxhY0ZCUQ?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/australia-albanese-vows-protect-supply-chains-amid-cyberattacks-6731011">CNA (Channel NewsAsia)</a>
 
-<b>6. Australia&#x27;s Home Affairs department hit in latest wave of cyber-attacks</b>
-國家：澳洲｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Australia&#x27;s Home Affairs department hit in latest wave of cyber-attacks
-<a href="https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more">The Guardian</a>
+<b>8. US House votes to tighten AI chip exports to China amid Nvidia scandal</b>
+國家：中國｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）US House votes to tighten AI chip exports to China amid Nvidia scandal
+<a href="https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss">Al Jazeera</a>
 
-<b>7. Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut</b>
-國家：黎巴嫩｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut
-<a href="https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon">原始新聞</a>｜<a href="https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf">DW</a>
-
-<b>8. OpenAI halts AI experiment after agents begin pursuing own goals</b>
+<b>9. OpenAI shuts down AI model after it created virtual world for &#x27;wedding&#x27;</b>
 國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）OpenAI halts AI experiment after agents begin pursuing own goals
-<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-6728571">CNA (Channel NewsAsia)</a>
+摘要：（未翻譯）OpenAI shuts down AI model after it created virtual world for &#x27;wedding&#x27;
+<a href="https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html">CNBC</a>
 
-<b>9. Trump says report on election fraud, foreign interference submitted on time</b>
-國家：美國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump says report on election fraud, foreign interference submitted on time
-<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOMzNyeWFQd0RZV0h2d0xFSkEyc2dIYVU5Q1hBQTBydGFZcWdiYzNsSWR4RF9SZFFJWTdWSlB3MmRmUDBLc09sM0xHY1FKTGJvOU5Eci1qR0VHOFFKYjdFYXY2R3JjaUZ2NVJQUWRxZ1l3eEtnaTd2SXNDdDFJaWh6M1Zja1VXREExZ2hWRnNjZFQ4REtucmpjZTR0d0lEaHNKQmNwd01GYjgyZ0Uxc2Z2ZjFqbw?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference">The Guardian</a>
-
-<b>10. US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific</b>
-國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific
-<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RYVU9QMU96TWN3OVB5eUVIMTdmT0FrNEpIS0pBZzMzMVdQWHN6QkVUeml6M3hfSmk0SGFoQVcyNVFncnczaEhkTE16dGczLW5TZ3k3ckJqR1R4YnctTjZvdGgwOVJPMzBTT0lGU201RnRZREE5TTRPUGpWWmt5dzRlM195S2pOY0x0UE5jX3BjRzB4ak95WmNyQzZxcGZrTHZxa2VaZHROelU?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5">Reuters</a>
+<b>10. UK man who raped wife in Pelicot-like case given life sentence</b>
+國家：英國｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）UK man who raped wife in Pelicot-like case given life sentence
+<a href="https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss">Al Jazeera</a>
