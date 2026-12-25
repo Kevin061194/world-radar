@@ -1,0 +1,127 @@
+2026-12-25 03:15:30,600 INFO === WORLD RADAR 2026-12-25 開始 ===
+2026-12-25 03:15:32,870 WARNING fetch 失敗 (1/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-12-25 03:15:33,940 WARNING fetch 失敗 (2/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-12-25 03:15:36,001 WARNING fetch 失敗 (3/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-12-25 03:15:36,001 ERROR 來源失敗 NHK WORLD: HTTP Error 404: Not Found
+2026-12-25 03:15:49,898 WARNING fetch 失敗 (1/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2026-12-25 03:16:08,845 INFO 蒐集完成：545 篇，來源成功 13/14
+2026-12-25 03:16:09,011 INFO 事件 301 件，選出 10 則
+2026-12-25 03:16:13,126 WARNING fetch 失敗 (1/1) https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding: HTTP Error 403: Forbidden
+2026-12-25 03:16:13,277 WARNING fetch 失敗 (1/1) https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-ac: HTTP Error 403: Forbidden
+2026-12-25 03:16:14,492 WARNING fetch 失敗 (1/1) https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against: HTTP Error 403: Forbidden
+2026-12-25 03:16:15,243 WARNING fetch 失敗 (1/1) https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1: HTTP Error 403: Forbidden
+2026-12-25 03:16:15,832 INFO 取得全文：10/10 則
+2026-12-25 03:16:15,933 ERROR AI 分析失敗 (1) Trump to sign bill restricting China's access to AI chips; B: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:16:23,014 ERROR AI 分析失敗 (2) Trump to sign bill restricting China's access to AI chips; B: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:16:37,093 ERROR AI 分析失敗 (1) Ukraine and Russia trade blame over violations as Christmas : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:16:44,175 ERROR AI 分析失敗 (2) Ukraine and Russia trade blame over violations as Christmas : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:16:58,251 ERROR AI 分析失敗 (1) Trump says weighing whether Cuba military action necessary: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:17:05,326 ERROR AI 分析失敗 (2) Trump says weighing whether Cuba military action necessary: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:17:19,417 ERROR AI 分析失敗 (1) Meta ordered to halt sales of smart glasses in the Netherlan: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:17:26,493 ERROR AI 分析失敗 (2) Meta ordered to halt sales of smart glasses in the Netherlan: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:17:40,574 ERROR AI 分析失敗 (1) Judge throws out lawsuit challenging Donald Trump’s planned : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:17:47,654 ERROR AI 分析失敗 (2) Judge throws out lawsuit challenging Donald Trump’s planned : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:18:01,735 ERROR AI 分析失敗 (1) At least 19 people killed in suicide bombing at Pakistan fun: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:18:08,832 ERROR AI 分析失敗 (2) At least 19 people killed in suicide bombing at Pakistan fun: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:18:22,913 ERROR AI 分析失敗 (1) Macron condemns Tehran's 'hostile actions' against France in: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:18:29,987 ERROR AI 分析失敗 (2) Macron condemns Tehran's 'hostile actions' against France in: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:18:44,080 ERROR AI 分析失敗 (1) US, China extend trade truce but Trump says he'll let contro: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:18:51,203 ERROR AI 分析失敗 (2) US, China extend trade truce but Trump says he'll let contro: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:19:05,278 ERROR AI 分析失敗 (1) US and China agree 6-month extension to trade truce: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:19:12,352 ERROR AI 分析失敗 (2) US and China agree 6-month extension to trade truce: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:19:26,436 ERROR AI 分析失敗 (1) Libyan authorities reopen Tripoli International Airport afte: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:19:33,523 ERROR AI 分析失敗 (2) Libyan authorities reopen Tripoli International Airport afte: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:19:47,600 ERROR AI 摘要失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:19:54,681 ERROR AI 摘要失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:20:01,754 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:20:08,825 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:20:22,900 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:20:29,982 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:20:44,053 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:20:51,125 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-25 03:21:08,750 INFO Telegram 已傳送 3 則
+2026-12-25 03:21:08,752 INFO === 完成，狀態：ok ===
