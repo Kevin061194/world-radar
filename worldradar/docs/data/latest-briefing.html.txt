@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/12/25
+日期：2026/12/26
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Trump to sign bill restricting China&#x27;s access to AI chips; Beijing threatens retaliation</b>
-國家：中國｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump to sign bill restricting China&#x27;s access to AI chips; Beijing threatens retaliation
-<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw?oc=5">AP</a>｜<a href="https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406">CNA (Channel NewsAsia)</a>
+<b>1. King Charles warns AI must not eclipse humanity in Christmas message</b>
+國家：英國｜重要性：10/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）King Charles warns AI must not eclipse humanity in Christmas message
+<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message">France 24</a>｜<a href="https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss">Al Jazeera</a>
 
-<b>2. Ukraine and Russia trade blame over violations as Christmas truce begins</b>
-國家：烏克蘭｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Ukraine and Russia trade blame over violations as Christmas truce begins
-<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides">France 24</a>｜<a href="https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511">CNA (Channel NewsAsia)</a>
+<b>2. Finland says object it shot down was &#x27;highly likely&#x27; Russian cruise missile, reports new airspace violation</b>
+國家：俄羅斯｜重要性：10/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Finland says object it shot down was &#x27;highly likely&#x27; Russian cruise missile, reports new airspace violation
+<a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5">AP</a>｜<a href="https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1">Financial Times</a>
 
-<b>3. Trump says weighing whether Cuba military action necessary</b>
+<b>3. US warship spotted off Cuba as fears of military strike mount</b>
+國家：美國｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）US warship spotted off Cuba as fears of military strike mount
+<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss">Al Jazeera</a>｜<a href="https://www.channelnewsasia.com/world/us-warship-spotted-cuba-tension-6737286">CNA (Channel NewsAsia)</a>
+
+<b>4. Trump refuses to rule out military action against Cuba</b>
 國家：美國｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump says weighing whether Cuba military action necessary
-<a href="https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/donald-trump-weighing-cuba-military-action-necessary-nbc-6736626">CNA (Channel NewsAsia)</a>
+摘要：（未翻譯）Trump refuses to rule out military action against Cuba
+<a href="https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba">原始新聞</a>｜<a href="https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>4. Meta ordered to halt sales of smart glasses in the Netherlands</b>
-國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Meta ordered to halt sales of smart glasses in the Netherlands
-<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>5. Bangladesh&#x27;s ousted leader Hasina plans to end exile in India and return home Saturday, aide says</b>
+國家：孟加拉｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Bangladesh&#x27;s ousted leader Hasina plans to end exile in India and return home Saturday, aide says
+<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQaGFfbVlCX2U5bXBBazRPRWFEbkl6TEo0UmRXNzBJM1NMUTZvZURWSHdUWlVXZUV0ejRYb1hHTno0VjdwLXoxbTcwU2hOdURvTmNTbklubVFKdFR4bWhUUkRMMl9xclF6QUtsYmc4S0t0ZFF4WkJSNmQ3bUZrQWtlXzdNcU94R0EwNkJ6eEE1TjFmanFQZDBDRjlpWXFXdw?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5">Reuters</a>｜<a href="https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>5. Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami</b>
-國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami
-<a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGE0azJHVWZEeXZJTUtxa1pMbkdiZDFvSloyVVItcVVabktORDlHQzVDRjZPaWM0M0JDNVRiYTRmLXdEQmN4MVcwbXYwRjFzRjhDM18zX1AxRGI2ZzhOZ3NhY3Q3WjFvenlzMk1BVUVJdW81VzNELWNhaTJmX0NiQzZNM3c5VzdWSnJ2WVhNcUk?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPOHdFRW9kb3BTWnhJSlFyVmUtU3ZHVUljN0hsbU5RVm81bXI3dU1oOWdSSlJBeGgzNDhBWGNOQWM4SXNXbzlUVUhBc0syT0NhQVJmVEV4UV9CNjNSQlJKMUV4d3hMY0lUT2VSQkxkVFN2SVNvSTNYTEpZSVN4M2ZmVDEwY2hySkQxWHZXam5jbjBKcm9FZEEzMzN6WVNERUM1UzJTVms3VmJlSFRFTUJDRVBQVU9GT3RzOEZOVk5B?oc=5">Reuters</a>｜<a href="https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami">The Guardian</a>
+<b>6. Russian missile attack hits Kyiv after Christmas truce ends, says mayor</b>
+國家：俄羅斯｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Russian missile attack hits Kyiv after Christmas truce ends, says mayor
+<a href="https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251">CNA (Channel NewsAsia)</a>
 
-<b>6. At least 19 people killed in suicide bombing at Pakistan funeral</b>
-國家：巴基斯坦｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）At least 19 people killed in suicide bombing at Pakistan funeral
-<a href="https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan">France 24</a>
+<b>7. Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations</b>
+國家：俄羅斯｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations
+<a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations">France 24</a>
 
-<b>7. Macron condemns Tehran&#x27;s &#x27;hostile actions&#x27; against France in call with Iranian president</b>
-國家：法國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Macron condemns Tehran&#x27;s &#x27;hostile actions&#x27; against France in call with Iranian president
-<a href="https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/macron-says-he-asked-iranian-president-stop-hostile-actions-against-france-6736476">CNA (Channel NewsAsia)</a>
+<b>8. An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news</b>
+國家：伊朗｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news
+<a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5">AP</a>
 
-<b>8. US, China extend trade truce but Trump says he&#x27;ll let controls on computer chip exports become law</b>
-國家：中國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US, China extend trade truce but Trump says he&#x27;ll let controls on computer chip exports become law
-<a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>9. Sudan&#x27;s military and rival RSF battle near Ethiopian border</b>
+國家：衣索比亞｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Sudan&#x27;s military and rival RSF battle near Ethiopian border
+<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>9. US and China agree 6-month extension to trade truce</b>
-國家：中國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US and China agree 6-month extension to trade truce
-<a href="https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1">Financial Times</a>
-
-<b>10. Libyan authorities reopen Tripoli International Airport after 12 years of closure</b>
-國家：全球｜重要性：5/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Libyan authorities reopen Tripoli International Airport after 12 years of closure
-<a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0dISUpoUk1PN2liSGdFZjgwY3FvQzE3bVlCcHYzX2xwcnZ6RVVBYktrRWdwbllSbVBBWTVoeGtUUFA2ZVlEV2tOVW1qd21vTzFPNEd5bFRXYmJ1ZnBPMHBXZ0wxR0ROMnVERHhFZlFXRUJJTUlDT0c2WTNLYXZQNVh2a3FDeHlQZk9mTG1yN3hmN2ROUmNKcU9DVjhocDVySXZMSWM1a2RBOEhnN1p0SDF2UEVOZWxTejdUNHdyNTB2ckgxQlE?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss">Al Jazeera</a>
+<b>10. What has Trump said on bill passed by Congress to restrict China&#x27;s access to AI chips?</b>
+國家：美國｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）What has Trump said on bill passed by Congress to restrict China&#x27;s access to AI chips?
+<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxOb3BBVmdUQUFIX3NvSWJWbk5PeDhEd2R0Vm5YVHBsNVBhWGZfdjV0UEhqMVJzcW5xZkkxd1ktZ1lDLVlQXzRzOTZqUTFqVng4S3dPUTF5ZENiUXllbGQzOXYxYlIwcXQzYm4xVDJjNEZEUE5Sb0NuVGhHM0kzNy1kaG1kb3Q0VVdKTUxEdUZ3cTl2a2JVelRaOFhVNnNtZkNvSDBaVkhuY0lPMHViY05ZcmJnTktjNlZzeU5tWlpLWWYwaWRMYXJV?oc=5">Reuters</a>
