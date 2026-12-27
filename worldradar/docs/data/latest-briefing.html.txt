@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/12/26
+日期：2026/12/27
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. King Charles warns AI must not eclipse humanity in Christmas message</b>
-國家：英國｜重要性：10/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）King Charles warns AI must not eclipse humanity in Christmas message
-<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message">France 24</a>｜<a href="https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss">Al Jazeera</a>
+<b>1. A Boko Haram raid kills 56 Chadian soldiers</b>
+國家：全球｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）A Boko Haram raid kills 56 Chadian soldiers
+<a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>2. Finland says object it shot down was &#x27;highly likely&#x27; Russian cruise missile, reports new airspace violation</b>
-國家：俄羅斯｜重要性：10/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Finland says object it shot down was &#x27;highly likely&#x27; Russian cruise missile, reports new airspace violation
-<a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5">AP</a>｜<a href="https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1">Financial Times</a>
+<b>2. Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights</b>
+國家：黎巴嫩｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights
+<a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss">Al Jazeera</a>｜<a href="https://www.channelnewsasia.com/world/hezbollah-longest-protest-beirut-airport-6737771">CNA (Channel NewsAsia)</a>
 
-<b>3. US warship spotted off Cuba as fears of military strike mount</b>
-國家：美國｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US warship spotted off Cuba as fears of military strike mount
-<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss">Al Jazeera</a>｜<a href="https://www.channelnewsasia.com/world/us-warship-spotted-cuba-tension-6737286">CNA (Channel NewsAsia)</a>
+<b>3. Pro-Netanyahu protesters clash with Israeli police, set fires</b>
+國家：以色列／加薩｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Pro-Netanyahu protesters clash with Israeli police, set fires
+<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.channelnewsasia.com/world/israel-protest-clash-police-set-fire-6737851">CNA (Channel NewsAsia)</a>
 
-<b>4. Trump refuses to rule out military action against Cuba</b>
-國家：美國｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump refuses to rule out military action against Cuba
-<a href="https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba">原始新聞</a>｜<a href="https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>4. Brazil retirement home fire kills at least 14 on Christmas Day</b>
+國家：巴西｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Brazil retirement home fire kills at least 14 on Christmas Day
+<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil">The Guardian</a>
 
-<b>5. Bangladesh&#x27;s ousted leader Hasina plans to end exile in India and return home Saturday, aide says</b>
-國家：孟加拉｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Bangladesh&#x27;s ousted leader Hasina plans to end exile in India and return home Saturday, aide says
-<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQaGFfbVlCX2U5bXBBazRPRWFEbkl6TEo0UmRXNzBJM1NMUTZvZURWSHdUWlVXZUV0ejRYb1hHTno0VjdwLXoxbTcwU2hOdURvTmNTbklubVFKdFR4bWhUUkRMMl9xclF6QUtsYmc4S0t0ZFF4WkJSNmQ3bUZrQWtlXzdNcU94R0EwNkJ6eEE1TjFmanFQZDBDRjlpWXFXdw?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5">Reuters</a>｜<a href="https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>5. Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response</b>
+國家：剛果｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response
+<a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29wWm4wN3dkb0pIb3EzdzRXNHlJX2NvVEdKOTV2QkRGRFRUbTVacGlTNXVWUS05bmZZQ2MxYTU3ajhFemRQN2RvOVB5eDgwdjRoVEs3WlFJdkM4YS16dUp0dGU4X0hjbGlJSURRaXJZZk5vREYxQ0dSbzdlbXBiTVUyV1pXZ2M?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5">Reuters</a>｜<a href="https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf">DW</a>
 
-<b>6. Russian missile attack hits Kyiv after Christmas truce ends, says mayor</b>
-國家：俄羅斯｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Russian missile attack hits Kyiv after Christmas truce ends, says mayor
-<a href="https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251">CNA (Channel NewsAsia)</a>
+<b>6. Israeli military says it struck Hezbollah&#x27;s chief of staff</b>
+國家：黎巴嫩｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Israeli military says it struck Hezbollah&#x27;s chief of staff
+<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/israel-military-strike-senior-hezbollah-member-6737841">CNA (Channel NewsAsia)</a>
 
-<b>7. Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations</b>
-國家：俄羅斯｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations
-<a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations">France 24</a>
+<b>7. Aftermath of Russian attack on Ukraine after Christmas truce ends</b>
+國家：烏克蘭｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Aftermath of Russian attack on Ukraine after Christmas truce ends
+<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenNJRk44cHVtdG9EdmVMOWtsQVhKN3FmbS1DajBHcjlzVU5mS2h3TVRtZFpVdkhMbFAwclhwN2ViWUNlNG95VDQ2WmMteGZEejR6NFZHVWExYnV5WlJRcEY5MUc4Z2NzTW04aC1TNDZSMGpxY1V4ZUlvWkNRZDdCOGdrRjU2RXp4alNuRG5WOFFnSmdhdnF2QWFic0pReFQxakZiOHpYdmZadl9IZ0RyZjg0MmJNUGlET3BYSXN3OUo?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends">France 24</a>
 
-<b>8. An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news</b>
-國家：伊朗｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news
-<a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5">AP</a>
-
-<b>9. Sudan&#x27;s military and rival RSF battle near Ethiopian border</b>
-國家：衣索比亞｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Sudan&#x27;s military and rival RSF battle near Ethiopian border
-<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf">DW</a>
-
-<b>10. What has Trump said on bill passed by Congress to restrict China&#x27;s access to AI chips?</b>
+<b>8. US warship spotted off Cuba as fears of military strike mount</b>
 國家：美國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）What has Trump said on bill passed by Congress to restrict China&#x27;s access to AI chips?
-<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxOb3BBVmdUQUFIX3NvSWJWbk5PeDhEd2R0Vm5YVHBsNVBhWGZfdjV0UEhqMVJzcW5xZkkxd1ktZ1lDLVlQXzRzOTZqUTFqVng4S3dPUTF5ZENiUXllbGQzOXYxYlIwcXQzYm4xVDJjNEZEUE5Sb0NuVGhHM0kzNy1kaG1kb3Q0VVdKTUxEdUZ3cTl2a2JVelRaOFhVNnNtZkNvSDBaVkhuY0lPMHViY05ZcmJnTktjNlZzeU5tWlpLWWYwaWRMYXJV?oc=5">Reuters</a>
+摘要：（未翻譯）US warship spotted off Cuba as fears of military strike mount
+<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html">CNBC</a>
+
+<b>9. Two women killed in Riyadh by shrapnel from intercepted Houthi missile</b>
+國家：沙烏地阿拉伯｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Two women killed in Riyadh by shrapnel from intercepted Houthi missile
+<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/world/two-women-killed-riyadh-houthi-missile-6737761">CNA (Channel NewsAsia)</a>
+
+<b>10. Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70</b>
+國家：全球｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70
+<a href="https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73">原始新聞</a>｜<a href="https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru">The Guardian</a>

@@ -1,0 +1,128 @@
+2026-12-27 02:41:27,264 INFO === WORLD RADAR 2026-12-27 開始 ===
+2026-12-27 02:41:29,373 WARNING fetch 失敗 (1/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-12-27 02:41:30,532 WARNING fetch 失敗 (2/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-12-27 02:41:32,597 WARNING fetch 失敗 (3/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2026-12-27 02:41:32,597 ERROR 來源失敗 NHK WORLD: HTTP Error 404: Not Found
+2026-12-27 02:41:45,275 WARNING fetch 失敗 (1/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2026-12-27 02:42:16,863 WARNING fetch 失敗 (2/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: The read operation timed out
+2026-12-27 02:42:30,767 WARNING fetch 失敗 (3/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2026-12-27 02:42:30,767 ERROR 來源失敗 GDELT: HTTP Error 429: Too Many Requests
+2026-12-27 02:42:30,767 INFO 蒐集完成：546 篇，來源成功 12/14
+2026-12-27 02:42:30,883 INFO 事件 258 件，選出 10 則
+2026-12-27 02:42:36,767 WARNING fetch 失敗 (1/1) https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce: HTTP Error 403: Forbidden
+2026-12-27 02:42:37,160 WARNING fetch 失敗 (1/1) https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73: HTTP Error 403: Forbidden
+2026-12-27 02:42:37,315 INFO 取得全文：9/10 則
+2026-12-27 02:42:37,418 ERROR AI 分析失敗 (1) A Boko Haram raid kills 56 Chadian soldiers: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:42:44,510 ERROR AI 分析失敗 (2) A Boko Haram raid kills 56 Chadian soldiers: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:42:58,583 ERROR AI 分析失敗 (1) Hezbollah stages longest sit-in yet outside Beirut airport, : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:43:05,659 ERROR AI 分析失敗 (2) Hezbollah stages longest sit-in yet outside Beirut airport, : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:43:19,737 ERROR AI 分析失敗 (1) Pro-Netanyahu protesters clash with Israeli police, set fire: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:43:26,821 ERROR AI 分析失敗 (2) Pro-Netanyahu protesters clash with Israeli police, set fire: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:43:40,904 ERROR AI 分析失敗 (1) Brazil retirement home fire kills at least 14 on Christmas D: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:43:47,971 ERROR AI 分析失敗 (2) Brazil retirement home fire kills at least 14 on Christmas D: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:44:02,054 ERROR AI 分析失敗 (1) Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:44:09,126 ERROR AI 分析失敗 (2) Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:44:23,195 ERROR AI 分析失敗 (1) Israeli military says it struck Hezbollah's chief of staff: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:44:30,273 ERROR AI 分析失敗 (2) Israeli military says it struck Hezbollah's chief of staff: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:44:44,341 ERROR AI 分析失敗 (1) Aftermath of Russian attack on Ukraine after Christmas truce: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:44:51,422 ERROR AI 分析失敗 (2) Aftermath of Russian attack on Ukraine after Christmas truce: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:45:05,491 ERROR AI 分析失敗 (1) US warship spotted off Cuba as fears of military strike moun: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:45:12,559 ERROR AI 分析失敗 (2) US warship spotted off Cuba as fears of military strike moun: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:45:26,629 ERROR AI 分析失敗 (1) Two women killed in Riyadh by shrapnel from intercepted Hout: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:45:33,711 ERROR AI 分析失敗 (2) Two women killed in Riyadh by shrapnel from intercepted Hout: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:45:47,778 ERROR AI 分析失敗 (1) Ecuador landslides kill at least 17 as mudslide death toll i: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:45:54,855 ERROR AI 分析失敗 (2) Ecuador landslides kill at least 17 as mudslide death toll i: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:46:08,925 ERROR AI 摘要失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:46:16,003 ERROR AI 摘要失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:46:23,087 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:46:30,159 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:46:44,243 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:46:51,300 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:47:05,368 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:47:12,445 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2026-12-27 02:47:28,989 INFO Telegram 已傳送 2 則
+2026-12-27 02:47:28,991 INFO === 完成，狀態：ok ===
