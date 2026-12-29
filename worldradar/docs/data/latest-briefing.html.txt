@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/12/28
+日期：2026/12/29
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Trump says he won’t sign chips export control bill but it will become law without him</b>
-國家：美國｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump says he won’t sign chips export control bill but it will become law without him
-<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5">AP</a>｜<a href="https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1">Financial Times</a>
+<b>1. Explainer: Is the US attack on Cuba legal?</b>
+國家：全球｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Explainer: Is the US attack on Cuba legal?
+<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.channelnewsasia.com/world/us-attack-strike-cuba-havana-legality-6740356">CNA (Channel NewsAsia)</a>
 
-<b>2. Serbia’s student movement says its candidate Radomir Saicic won the presidential election</b>
-國家：全球｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Serbia’s student movement says its candidate Radomir Saicic won the presidential election
-<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite">France 24</a>
+<b>2. Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips</b>
+國家：新加坡｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips
+<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXFtWTB6LUh2OWpMeXFMUXJYRVdROGdUbnAyOUZLOTByc2dJQ2pPaUJXd0lEdU15YjI0SDQ1U3Y4TVpseG1CaS1kZG5mamY2bEN2d2RaX2VMYjc1dWtVal9hTkRZSGVTMDU1S2lWd2NfdGFLd2t2NWVFYXNTLUxFOWE4eTU0M1NLWDFfVkI0X2NZY3dKS3p4ZlA4UlBDMXBmTUVHaC1qa1VMMkVZa1lj?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html">CNBC</a>
 
-<b>3. The number of confirmed Ebola cases in Congo tops 14,000, government says</b>
-國家：剛果｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）The number of confirmed Ebola cases in Congo tops 14,000, government says
-<a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxOQnNqNFgwRFZkYVJNd0c0QnNPQmtQeTdHcUF0Q19GMUd4Y3pUeUlraWo3d3RJVWMyQlZVTW9FVFdBVDRmSThab3B3VWZLNG81THg3MktISm5xS253b2RCcmhFbzZhNTZHdGM4V0FQOUNjRFBlZEVSQWc1V1RyeHZrdGh3dktTUG8?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOWV9MNnpJZFNhM2p1em1PYkhpYWl1ZV85b1h2Zy1pUlNveUFXd0V3WFphNkxEUkNwTndDRWFJejZ0NGJraDlOWmZjS2lmMGt1M19IZEg3N0wySjNrVWNEUkVudDVwQkJCcUpBeUxHSjZOVUpOQlNyYnhvOG9FU2daQnZXWW9ha1pIQ0RQWGdPc2FGZjJleHVQOTVkalp0MWR5VjAtXzVZUlVHb3ZnQ2V0Q1gtUF9GRUtuM1UwYQ?oc=5">Reuters</a>｜<a href="https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss">Al Jazeera</a>
+<b>3. Thai court suspends 25 senators in vote manipulation case</b>
+國家：泰國｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Thai court suspends 25 senators in vote manipulation case
+<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPdnAwaG5XZExCSEZvN1k4LXRreW5KTjBIcTBKczBmWHVuSVU3VEZMZXh3UU9mVEt0cm42RjZZbVdhNVNvaV92WjhVNWhRdEYtNnk2TTRlSXUzODVObzJPLWtaQnplclBzWGQyeVFTTkg0emlyTXRFR3dZN3ZhZkppMThGZ1FIRDgzdHU2d3dRT3daQXkxRGJCYmFwa19Bd1NPRkJwekFvVmRNQUk5emc?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/asia/thai-court-suspends-senators-vote-manipulation-case-6740516">CNA (Channel NewsAsia)</a>｜<a href="https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss">Al Jazeera</a>
 
-<b>4. A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate</b>
+<b>4. Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident</b>
+國家：俄羅斯｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident
+<a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf">DW</a>
+
+<b>5. Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire</b>
+國家：烏克蘭｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire
+<a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire">France 24</a>
+
+<b>6. What we know so far about US strikes on Cuba</b>
 國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate
-<a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlpFXzd3aGZRam91TVpNbmpwVGhJXzhneHZPbVc3OXlFMFpsWE0zWHFMbWh1QXdLbVVvWHM5OC1ONGs0MmlReFBQci1ZS3hfOXFJUHJYSTFUck91UWl6QnpycDM0eGtoX3JNVGZPY0ZwR3Q0ZTJoM2FHMnFoTmJxSFRPZEFrZDF0X2dNc2RIelVZalI1VENqM0hHV3lEbUF5WFZiU05WVjNTTW1NY2p1S3VLNVBMZw?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss">Al Jazeera</a>
+摘要：（未翻譯）What we know so far about US strikes on Cuba
+<a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPWktidWwyWUhfU0ZING5zRGpfSDN1SmM5aDRVZmVhVFpzeUxUM3dMNVVlYTJHTWFsaElSa3ZzcWh2dHBPT1Y2dk5MWWkzUU9pWDBUeUhmeVM2ZFdTZU1CVG1OX1RzbE5VMWZkQ25FVlVNZ2ZIUmRURHB1enpZOVpydExkeUtnTmdkZXhZbmxLWQ?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&amp;at_campaign=rss">BBC</a>
 
-<b>5. Funeral held for Hezbollah commander killed in Israeli strike</b>
-國家：黎巴嫩｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Funeral held for Hezbollah commander killed in Israeli strike
-<a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire">The Guardian</a>
+<b>7. Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes</b>
+國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes
+<a href="https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html">CNBC</a>
 
-<b>6. Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says</b>
-國家：烏克蘭｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says
-<a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>8. US strikes Cuba in a major escalation leading to a diplomatic rupture</b>
+國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）US strikes Cuba in a major escalation leading to a diplomatic rupture
+<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture">France 24</a>
 
-<b>7. Organisers detained after 21 die at Tiakola concert crush in Cameroon</b>
-國家：法國｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Organisers detained after 21 die at Tiakola concert crush in Cameroon
-<a href="https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>9. Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says</b>
+國家：以色列／加薩｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says
+<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says">France 24</a>
 
-<b>8. Ex PM Hasina to return to Bangladesh</b>
-國家：孟加拉｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Ex PM Hasina to return to Bangladesh
-<a href="https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh">原始新聞</a>｜<a href="https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss">Al Jazeera</a>
-
-<b>9. Iran says it will continue nuclear activities &#x27;stronger than before&#x27;</b>
-國家：伊朗｜重要性：6/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Iran says it will continue nuclear activities &#x27;stronger than before&#x27;
-<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html">CNBC</a>
-
-<b>10. BOJ debated inflationary impact of weak yen, December meeting summary shows</b>
-國家：日本｜重要性：5/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）BOJ debated inflationary impact of weak yen, December meeting summary shows
-<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTM2TEZzNWpBaDE1bkJ0azZRUDNrUzJ1QkxVVGQwcVFVeU5QcDFnQU5LcmlhbFJsZlVVa2oyemQ0SG15TXA4NXlEQUNXMHBKS09rVE1ZbzJIbmQ5bFk5WHZKT0FhZEx1YW1leXZ4SThQbDk0eDJuZ2gxdUtjSmtfYV9uQ0MzWkU1T2p5VUxMaU91X0VhdzN1N1ZPVWNEQ25Xdmd0MC1IMGZZek5rdzZ1U1dYcGdDWjA?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/bank-japan-debated-inflationary-impact-weak-yen-december-summary-shows-6738791">CNA (Channel NewsAsia)</a>
+<b>10. Australia does not support US strikes on Cuba, PM Albanese says</b>
+國家：澳洲｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Australia does not support US strikes on Cuba, PM Albanese says
+<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxObnFRUUVCMjI1RHJVV3hIMnZOOXg0UUhSWUVocjdDVzd0cGNQVy1HTVI5MGRKWFhaVnp3dWIzam1tVHREdVZRVjloV0lCT2llRkZINnpnUWNXU3p0VC1Nbmctd21oOUVtMkpGOHVoem44eFFzZ0JDQXo5dENXRE1yeDlIWGRJa2RvdWpkMFV6TmlHQVJyczR4b1dVWUZxRzAwRnZjMl92MWhPUmNUMENF?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says">The Guardian</a>
