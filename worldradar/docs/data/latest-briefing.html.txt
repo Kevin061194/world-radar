@@ -1,59 +1,56 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2026/12/29
+日期：2026/12/30
+
+今日符合重大新聞標準的事件只有 9 則，系統不會用不重要的新聞湊數。
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Explainer: Is the US attack on Cuba legal?</b>
-國家：全球｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Explainer: Is the US attack on Cuba legal?
-<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜<a href="https://www.channelnewsasia.com/world/us-attack-strike-cuba-havana-legality-6740356">CNA (Channel NewsAsia)</a>
+<b>1. Google says hacker stole code of two Gemini AI models in data breach</b>
+國家：全球｜重要性：8/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Google says hacker stole code of two Gemini AI models in data breach
+<a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html">CNBC</a>
 
-<b>2. Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips</b>
-國家：新加坡｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips
-<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXFtWTB6LUh2OWpMeXFMUXJYRVdROGdUbnAyOUZLOTByc2dJQ2pPaUJXd0lEdU15YjI0SDQ1U3Y4TVpseG1CaS1kZG5mamY2bEN2d2RaX2VMYjc1dWtVal9hTkRZSGVTMDU1S2lWd2NfdGFLd2t2NWVFYXNTLUxFOWE4eTU0M1NLWDFfVkI0X2NZY3dKS3p4ZlA4UlBDMXBmTUVHaC1qa1VMMkVZa1lj?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html">CNBC</a>
-
-<b>3. Thai court suspends 25 senators in vote manipulation case</b>
-國家：泰國｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Thai court suspends 25 senators in vote manipulation case
-<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPdnAwaG5XZExCSEZvN1k4LXRreW5KTjBIcTBKczBmWHVuSVU3VEZMZXh3UU9mVEt0cm42RjZZbVdhNVNvaV92WjhVNWhRdEYtNnk2TTRlSXUzODVObzJPLWtaQnplclBzWGQyeVFTTkg0emlyTXRFR3dZN3ZhZkppMThGZ1FIRDgzdHU2d3dRT3daQXkxRGJCYmFwa19Bd1NPRkJwekFvVmRNQUk5emc?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/asia/thai-court-suspends-senators-vote-manipulation-case-6740516">CNA (Channel NewsAsia)</a>｜<a href="https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss">Al Jazeera</a>
-
-<b>4. Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident</b>
-國家：俄羅斯｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident
-<a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf">DW</a>
-
-<b>5. Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire</b>
-國家：烏克蘭｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire
-<a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire">France 24</a>
-
-<b>6. What we know so far about US strikes on Cuba</b>
+<b>2. North Korea&#x27;s Kim calls US strike on Cuba &#x27;barbaric&#x27; but he has &#x27;good feelings&#x27; toward Trump</b>
 國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）What we know so far about US strikes on Cuba
-<a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPWktidWwyWUhfU0ZING5zRGpfSDN1SmM5aDRVZmVhVFpzeUxUM3dMNVVlYTJHTWFsaElSa3ZzcWh2dHBPT1Y2dk5MWWkzUU9pWDBUeUhmeVM2ZFdTZU1CVG1OX1RzbE5VMWZkQ25FVlVNZ2ZIUmRURHB1enpZOVpydExkeUtnTmdkZXhZbmxLWQ?oc=5">原始新聞</a>｜<a href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+摘要：（未翻譯）North Korea&#x27;s Kim calls US strike on Cuba &#x27;barbaric&#x27; but he has &#x27;good feelings&#x27; toward Trump
+<a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnptMDFja1FrNzBCRVdka2RWMi1MdV9udU03bUctcWw5amFSTEE3NXp1SUJ4RG9yXzRPRXhmSE1iWGF0REN1Nl9XQ2l5TEJPZEpwV2hfOThRdnI2bnNTWElNTmxidW5ZWWVTNTNGRkVHTE1aX3JlS0I5eWdlVEZXTm9FaUp0ODZrTGhWVTEzZGVvT3RfekljMVNibER5dzVWalppSkdYN3MxdkdyeEpJQ2N3eTRBX1VaS1dwa2NjenZDQmlMXzBFdnVLMA?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-condemns-us-cuba-strike-trump-good-feelings-6742111">CNA (Channel NewsAsia)</a>
 
-<b>7. Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes</b>
+<b>3. US and Cuba trade barbs at an emergency UN Security Council meeting</b>
 國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes
-<a href="https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html">CNBC</a>
+摘要：（未翻譯）US and Cuba trade barbs at an emergency UN Security Council meeting
+<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUHNSNUdya3gzLTEwSkFzSEFvZkNRNEFpX25ISGdYNEZaYkpKUU5GR1pwTkxydE9leG5XU0hHNE85SXFUakRjRkIzdUdiVmpCcmtXX0xyd2ROTWxWTnVzd1VWMkk4OXI5MHlWUWNyQWw1M2laVlR1enVpTWlCMGlIOVl2WnNOMmlXVlhJdWh4OUJranBxN1FpZ2xwa0YtdElUM0dHN29BS09wd0E5bE9JeVl3OWxtWjJGbU94ZzVJQXhrYjktSkxDSw?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting">The Guardian</a>
 
-<b>8. US strikes Cuba in a major escalation leading to a diplomatic rupture</b>
-國家：美國｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）US strikes Cuba in a major escalation leading to a diplomatic rupture
-<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture">France 24</a>
+<b>4. Poland warns of Russian attempts to divide NATO over airspace incursions</b>
+國家：俄羅斯｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Poland warns of Russian attempts to divide NATO over airspace incursions
+<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations">France 24</a>
 
-<b>9. Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says</b>
-國家：以色列／加薩｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says
-<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says">France 24</a>
+<b>5. Is the US attack on Cuba legal?</b>
+國家：美國｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Is the US attack on Cuba legal?
+<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/e2148a65-1d10-4fa3-b307-3aa721a56f18?syn-25a6b1a6=1">Financial Times</a>
 
-<b>10. Australia does not support US strikes on Cuba, PM Albanese says</b>
-國家：澳洲｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Australia does not support US strikes on Cuba, PM Albanese says
-<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxObnFRUUVCMjI1RHJVV3hIMnZOOXg0UUhSWUVocjdDVzd0cGNQVy1HTVI5MGRKWFhaVnp3dWIzam1tVHREdVZRVjloV0lCT2llRkZINnpnUWNXU3p0VC1Nbmctd21oOUVtMkpGOHVoem44eFFzZ0JDQXo5dENXRE1yeDlIWGRJa2RvdWpkMFV6TmlHQVJyczR4b1dVWUZxRzAwRnZjMl92MWhPUmNUMENF?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says">The Guardian</a>
+<b>6. Two Arizona Air National Guard fighter jets collide on Tucson tarmac</b>
+國家：全球｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Two Arizona Air National Guard fighter jets collide on Tucson tarmac
+<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVFFQndlUXdrenNRcEtrSWtrS1RTTzR6T0dJeWNTX0NiWWFZNWQyVlUwZEVXM1BRX1NPUENDNkkyNHJOWnpIN01xcUVJYUtLTEo4NnlkbGl5ZUdROU9nMHNCeFBxTUxLdjB0V2dXdm9sT2hNNnNySTBIWlJKSVc4X2JRQlVQUUFaZHNCZnZ1SGxsMmQwREpYZ0tVR2p1QkhPWGJ0YVJPT05zcExSVzdvV0xZbFM?oc=5">原始新聞</a>｜<a href="https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf">DW</a>｜<a href="https://www.channelnewsasia.com/world/two-arizona-air-national-guard-fighter-jets-collide-tucson-tarmac-6742146">CNA (Channel NewsAsia)</a>
+
+<b>7. Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household</b>
+國家：全球｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household
+<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmJzZkZjM3JUemQ4YndwOXp1ZE5nanNScFdhcEVFdEcwMGFrWFktcEZwWXhWQUNoUzZFNjVIdUtTcXZGYmNvWktNTTBtbmxYbmt6YzdqR2ZTcnQtRzJFdDFtejFRdmQyeDFES01tcFBMcGZKMmp5Zk1fVW1EUVdfUGsyMHhZMWY3N2NvbkNfazJUdWtUeXNYOA?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVzU4SmNvc01CcHVHOVBuM0h1Y0EwQ1Z2MDIzMEdVbzRMcFA3RzhaTGVubmJrNWtYclF5akhKRGkxYkIyRUFrNUt3RmxRMzBneVdZVlFacXhpcmc2VmJmUlNpRlp1YzhxNnUzWXBrRkI2ajdzSVgzSl9TYmJUTzh4ZnkzZmZyQkZHQ0RmYUZ3V3h1NTFRcW5haXBkYjhYRVJpWDZUNl9HQnF1UQ?oc=5">Reuters</a>｜<a href="https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+
+<b>8. Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street</b>
+國家：美國｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street
+<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street">The Guardian</a>
+
+<b>9. Oil prices dip despite fresh Houthi strikes on Saudi energy facilities</b>
+國家：沙烏地阿拉伯｜重要性：5/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Oil prices dip despite fresh Houthi strikes on Saudi energy facilities
+<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/business/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-6742266">CNA (Channel NewsAsia)</a>
