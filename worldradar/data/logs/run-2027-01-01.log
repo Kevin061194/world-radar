@@ -1,0 +1,131 @@
+2027-01-01 03:53:07,092 INFO === WORLD RADAR 2027-01-01 開始 ===
+2027-01-01 03:53:14,226 WARNING fetch 失敗 (1/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2027-01-01 03:53:15,305 WARNING fetch 失敗 (2/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2027-01-01 03:53:17,377 WARNING fetch 失敗 (3/3) https://www3.nhk.or.jp/nhkworld/en/news/feeds/: HTTP Error 404: Not Found
+2027-01-01 03:53:17,377 ERROR 來源失敗 NHK WORLD: HTTP Error 404: Not Found
+2027-01-01 03:53:30,076 WARNING fetch 失敗 (1/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2027-01-01 03:53:42,908 WARNING fetch 失敗 (2/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2027-01-01 03:53:57,498 WARNING fetch 失敗 (3/3) https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20election%20OR%20economy%20OR: HTTP Error 429: Too Many Requests
+2027-01-01 03:53:57,498 ERROR 來源失敗 GDELT: HTTP Error 429: Too Many Requests
+2027-01-01 03:53:57,498 INFO 蒐集完成：542 篇，來源成功 12/14
+2027-01-01 03:53:57,644 INFO 事件 313 件，選出 10 則
+2027-01-01 03:54:05,360 WARNING fetch 失敗 (1/1) https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-i: HTTP Error 403: Forbidden
+2027-01-01 03:54:05,494 WARNING fetch 失敗 (1/1) https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800: HTTP Error 403: Forbidden
+2027-01-01 03:54:06,257 WARNING fetch 失敗 (1/1) https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1: HTTP Error 403: Forbidden
+2027-01-01 03:54:06,555 WARNING fetch 失敗 (1/1) https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1: HTTP Error 403: Forbidden
+2027-01-01 03:54:07,097 WARNING fetch 失敗 (1/1) https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-ne: HTTP Error 403: Forbidden
+2027-01-01 03:54:08,051 INFO 取得全文：10/10 則
+2027-01-01 03:54:08,158 ERROR AI 分析失敗 (1) Trump signs bill banning Chinese autos from US for at least : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:54:15,248 ERROR AI 分析失敗 (2) Trump signs bill banning Chinese autos from US for at least : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:54:29,332 ERROR AI 分析失敗 (1) Trump says 'nothing imminent' on Iran strikes as Tehran seek: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:54:36,413 ERROR AI 分析失敗 (2) Trump says 'nothing imminent' on Iran strikes as Tehran seek: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:54:50,510 ERROR AI 分析失敗 (1) Trump says EPA's Lee Zeldin will serve as acting US ambassad: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:54:57,604 ERROR AI 分析失敗 (2) Trump says EPA's Lee Zeldin will serve as acting US ambassad: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:55:11,684 ERROR AI 分析失敗 (1) Oil surges 7% as Trump weighs resuming Iran strikes: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:55:18,780 ERROR AI 分析失敗 (2) Oil surges 7% as Trump weighs resuming Iran strikes: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:55:32,854 ERROR AI 分析失敗 (1) Trump to hit Canadian cars with 35% tariff in escalation of : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:55:39,945 ERROR AI 分析失敗 (2) Trump to hit Canadian cars with 35% tariff in escalation of : HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:55:54,032 ERROR AI 分析失敗 (1) Trump raises US auto tariffs on Canada in trade war escalati: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:56:01,113 ERROR AI 分析失敗 (2) Trump raises US auto tariffs on Canada in trade war escalati: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:56:15,205 ERROR AI 分析失敗 (1) Iran warns it is 'locked and loaded', as Trump reportedly we: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:56:22,278 ERROR AI 分析失敗 (2) Iran warns it is 'locked and loaded', as Trump reportedly we: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:56:36,352 ERROR AI 分析失敗 (1) At least 65 dead in avalanche in Indian Kashmir amid worst s: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:56:43,423 ERROR AI 分析失敗 (2) At least 65 dead in avalanche in Indian Kashmir amid worst s: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:56:57,502 ERROR AI 分析失敗 (1) FAA finalizes deal for potential stake in AI startup Air Spa: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:57:04,585 ERROR AI 分析失敗 (2) FAA finalizes deal for potential stake in AI startup Air Spa: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:57:18,663 ERROR AI 分析失敗 (1) Man fatally shoots 9-year-old Roma girl in Hungary after all: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:57:25,738 ERROR AI 分析失敗 (2) Man fatally shoots 9-year-old Roma girl in Hungary after all: HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:57:39,823 ERROR AI 摘要失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:57:46,905 ERROR AI 摘要失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:57:53,999 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:58:01,064 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:58:15,140 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:58:22,215 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:58:36,320 ERROR 標題翻譯失敗 (1): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:58:43,395 ERROR 標題翻譯失敗 (2): HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the 
+2027-01-01 03:59:00,255 INFO Telegram 已傳送 2 則
+2027-01-01 03:59:00,257 INFO === 完成，狀態：ok ===
