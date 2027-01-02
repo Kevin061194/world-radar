@@ -1,59 +1,59 @@
 <b>WORLD RADAR</b>
 <b>GLOBAL DAILY BRIEFING</b>
 
-日期：2027/01/01
+日期：2027/01/02
 
 <b>一、今日全球局勢總覽</b>
 （今日未啟用 AI，僅提供程式篩選的原始新聞清單。）
 
 <b>二、全球十大重要新聞</b>
 
-<b>1. Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers</b>
-國家：中國｜重要性：10/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers
-<a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years">France 24</a>｜<a href="https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill">The Guardian</a>
+<b>1. The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news</b>
+國家：伊朗｜重要性：10/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news
+<a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5">Reuters</a>｜<a href="https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b">Financial Times</a>
 
-<b>2. Trump says &#x27;nothing imminent&#x27; on Iran strikes as Tehran seeks regional talks</b>
+<b>2. US, Israel launch airstrikes against Iran in major escalation of conflict</b>
 國家：伊朗｜重要性：9/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump says &#x27;nothing imminent&#x27; on Iran strikes as Tehran seeks regional talks
-<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800">Financial Times</a>｜<a href="https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss">Al Jazeera</a>
+摘要：（未翻譯）US, Israel launch airstrikes against Iran in major escalation of conflict
+<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump">The Guardian</a>｜<a href="https://www.channelnewsasia.com/world/us-israel-new-military-strikes-against-iran-6746186">CNA (Channel NewsAsia)</a>
 
-<b>3. Trump says EPA&#x27;s Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz</b>
-國家：美國｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump says EPA&#x27;s Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz
-<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5">原始新聞</a>｜<a href="https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations">The Guardian</a>｜<a href="https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html">CNBC</a>
+<b>3. Russia, Ukraine accuse each other of thousands of violations before New Year truce expires</b>
+國家：俄羅斯｜重要性：9/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Russia, Ukraine accuse each other of thousands of violations before New Year truce expires
+<a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5">原始新聞</a>｜<a href="https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends">France 24</a>｜<a href="https://www.channelnewsasia.com/world/russia-ukraine-accuse-each-other-thousands-new-year-truce-violations-6745686">CNA (Channel NewsAsia)</a>
 
-<b>4. Oil surges 7% as Trump weighs resuming Iran strikes</b>
-國家：美國｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Oil surges 7% as Trump weighs resuming Iran strikes
-<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5">原始新聞</a>｜<a href="https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1">Financial Times</a>｜<a href="https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html">CNBC</a>
-
-<b>5. Trump to hit Canadian cars with 35% tariff in escalation of trade war</b>
+<b>4. US raises tariff on Canadian autos, intensifying trade war</b>
 國家：加拿大｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Trump to hit Canadian cars with 35% tariff in escalation of trade war
-<a href="https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1">原始新聞</a>｜<a href="https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts">The Guardian</a>
+摘要：（未翻譯）US raises tariff on Canadian autos, intensifying trade war
+<a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5">原始新聞</a>｜<a href="https://www.taipeitimes.com/News/biz/archives/2027/01/02/2003870470">taipeitimes.com</a>
 
-<b>6. Trump raises US auto tariffs on Canada in trade war escalation</b>
-國家：美國｜重要性：8/10｜多來源報導（已交叉比對）
+<b>5. Trump raises US auto tariffs on Canada in trade war escalation</b>
+國家：加拿大｜重要性：8/10｜多來源報導（已交叉比對）
 摘要：（未翻譯）Trump raises US auto tariffs on Canada in trade war escalation
-<a href="https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html">CNBC</a>
+<a href="https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs">France 24</a>
 
-<b>7. Iran warns it is &#x27;locked and loaded&#x27;, as Trump reportedly weighs major US strikes</b>
-國家：伊朗｜重要性：8/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Iran warns it is &#x27;locked and loaded&#x27;, as Trump reportedly weighs major US strikes
-<a href="https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes">France 24</a>
+<b>6. DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups</b>
+國家：剛果｜重要性：7/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups
+<a href="https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire">原始新聞</a>｜<a href="https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups">The Guardian</a>
 
-<b>8. At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades</b>
-國家：印度｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades
-<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNbl9IRWtudU9LQk9zeWVlT2d6VkU3YllqNkdYMWFwYWdJQ19wZFhrOVprb3ozZWFZMVB1bU9odU9uTEJlWlFtNXBXMHBMN3VSb3VIMnBzc3ZiQVpJWVl4ak92Tk1tN3NRTXI1VnBUZ3BrLWdMdmJkb3dUaXJjR1g2SUdYbzNwMWl1d1R5a05jcW5RdEVyYm9RTXY2V0Zndw?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5">Reuters</a>｜<a href="https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&amp;at_campaign=rss">BBC</a>
+<b>7. France hit with travel disruptions as Storm Eric leaves half a million without power</b>
+國家：法國｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）France hit with travel disruptions as Storm Eric leaves half a million without power
+<a href="https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow">原始新聞</a>｜<a href="https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss">Al Jazeera</a>
 
-<b>9. FAA finalizes deal for potential stake in AI startup Air Space Intelligence</b>
-國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）FAA finalizes deal for potential stake in AI startup Air Space Intelligence
-<a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5">原始新聞</a>｜<a href="https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html">CNBC</a>｜<a href="https://www.channelnewsasia.com/business/faa-finalizes-deal-potential-stake-in-ai-startup-air-space-intelligence-6745221">CNA (Channel NewsAsia)</a>
+<b>8. Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports</b>
+國家：伊朗｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports
+<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5">原始新聞</a>｜<a href="https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss">Al Jazeera</a>
 
-<b>10. Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats</b>
-國家：全球｜重要性：7/10｜多來源報導（已交叉比對）
-摘要：（未翻譯）Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats
-<a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxOTVVwTXRMNGxTV0U5dGVxbHpaN1lRNEcxTkUxWF9yeEdQdUI5MkR3WG9ub1g0S0lwOUZXYjlrUmhLQXJVdkw1d2pwM3VBSWdRa2NWM1ZTMG1lMUdZbGhzVnlRcmk3cE40eElvMDRkemtacTE1UnFZS2FORnVEZmtIN3RKZk5nUXpWNkxtUTNmY0ZEMDBPNXBIWDhvaDI?oc=5">原始新聞</a>｜<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0kwTGpOdXFlVElLOHZtUHdrd0RWREFER2hEWXkzZG93TTYtRy0tOGdWenlkV1FwS0dNcnZkRkVnNkJpZkVIblc3RHVwY3gwSnUzUzdKWXNwTS1iTEE3ZWNQUEQwYUIxc0psUU9EQWlEQThaakhMUFlqai1yUUNmTHJibnRqRGY5T3c3aDZIbXdkb0I1M3BXSUo0T3F4R24zNHZ2UQ?oc=5">AP</a>｜<a href="https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf">DW</a>
+<b>9. Sundowns’ Brazilian forward Sales dies after training-ground injury</b>
+國家：巴西｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Sundowns’ Brazilian forward Sales dies after training-ground injury
+<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5">原始新聞</a>｜<a href="https://www.channelnewsasia.com/sport/sundowns-brazilian-forward-sales-dies-after-training-ground-injury-6746016">CNA (Channel NewsAsia)</a>
+
+<b>10. Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say</b>
+國家：以色列／加薩｜重要性：6/10｜多來源報導（已交叉比對）
+摘要：（未翻譯）Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say
+<a href="https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss">原始新聞</a>｜<a href="https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank">The Guardian</a>
